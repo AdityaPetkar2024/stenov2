@@ -73,6 +73,8 @@ def dept_of(case: dict) -> str:
     card = str(case.get("card_id") or "")
     if card.startswith("ration"):
         return "ration"
+    if card.startswith(("ekhata", "khata")):
+        return "khata"
     if card.startswith("elec"):
         return "electricity"
     return case.get("department") or "electricity"

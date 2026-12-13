@@ -9,9 +9,10 @@ DEPARTMENTS = {
     "electricity": {"en": "Electricity (BESCOM)", "kn": "ವಿದ್ಯುತ್ (ಬೆಸ್ಕಾಂ)", "hi": "बिजली (बेस्कॉम)", "icon": "⚡"},
     "ration": {"en": "Ration (PDS)", "kn": "ಪಡಿತರ (ರೇಷನ್)", "hi": "राशन (PDS)", "icon": "🌾"},
     "itr": {"en": "Income tax (ITR)", "kn": "ಆದಾಯ ತೆರಿಗೆ (ITR)", "hi": "आयकर (ITR)", "icon": "🧾"},
+    "khata": {"en": "Property e-Khata (GBA / BBMP)", "kn": "ಆಸ್ತಿ ಇ-ಖಾತಾ (ಜಿಬಿಎ / ಬಿಬಿಎಂಪಿ)", "hi": "संपत्ति ई-खाता (GBA / BBMP)", "icon": "🏠"},
     "other": {"en": "Something else", "kn": "ಬೇರೆ ಏನಾದರೂ", "hi": "कुछ और", "icon": "…"},
 }
-SUPPORTED_DEPARTMENTS = ("electricity", "ration")
+SUPPORTED_DEPARTMENTS = ("electricity", "ration", "khata")
 
 SAY = {
     "welcome": {
@@ -20,9 +21,9 @@ SAY = {
         "hi": "नमस्ते! मैं स्टेनो हूँ. मैं आपकी शिकायत लिखने और दर्ज करने में मदद करूँगा. आप किस भाषा में बात करेंगे? कन्नड़, हिंदी या अंग्रेज़ी?",
     },
     "welcome_dept": {
-        "en": "Namaste! I am Steno. I will help you write and file your complaint. Which department is your complaint about? Electricity, ration, or something else?",
-        "kn": "ನಮಸ್ಕಾರ! ನಾನು ಸ್ಟೆನೋ. ನಿಮ್ಮ ದೂರು ಬರೆದು ಸಲ್ಲಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತೇನೆ. ನಿಮ್ಮ ದೂರು ಯಾವ ಇಲಾಖೆಯ ಬಗ್ಗೆ? ವಿದ್ಯುತ್, ಪಡಿತರ, ಅಥವಾ ಬೇರೆ ಏನಾದರೂ?",
-        "hi": "नमस्ते! मैं स्टेनो हूँ. मैं आपकी शिकायत लिखने और दर्ज करने में मदद करूँगा. आपकी शिकायत किस विभाग के बारे में है? बिजली, राशन, या कुछ और?",
+        "en": "Namaste! I am Steno. Tell me your problem in your own words, and I will find the right office and file it for you.",
+        "kn": "ನಮಸ್ಕಾರ! ನಾನು ಸ್ಟೆನೋ. ನಿಮ್ಮ ಸಮಸ್ಯೆಯನ್ನು ನಿಮ್ಮ ಮಾತಿನಲ್ಲೇ ಹೇಳಿ. ಸರಿಯಾದ ಕಚೇರಿಯನ್ನು ಹುಡುಕಿ ನಾನೇ ದೂರು ಸಲ್ಲಿಸುತ್ತೇನೆ.",
+        "hi": "नमस्ते! मैं स्टेनो हूँ. अपनी समस्या अपने शब्दों में बताइए, मैं सही दफ़्तर ढूँढकर शिकायत दर्ज करूँगा.",
     },
     "photo_got": {
         "en": "I read your bill photo and noted: {what}.",
@@ -43,6 +44,11 @@ SAY = {
         "en": "That ration card number has {got} digits ({value}), which looks too {kind}. Please check the card and say the full number again.",
         "kn": "ಆ ಪಡಿತರ ಚೀಟಿ ಸಂಖ್ಯೆಯಲ್ಲಿ {got} ಅಂಕಿಗಳಿವೆ ({value}), ಇದು ಸರಿಯಾಗಿ ಕಾಣುತ್ತಿಲ್ಲ. ದಯವಿಟ್ಟು ಕಾರ್ಡ್ ನೋಡಿ ಪೂರ್ಣ ಸಂಖ್ಯೆಯನ್ನು ಮತ್ತೆ ಹೇಳಿ.",
         "hi": "इस राशन कार्ड नंबर में {got} अंक हैं ({value}), यह सही नहीं लगता. कृपया कार्ड देखकर पूरा नंबर फिर से बताइए.",
+    },
+    "id_bad_epid": {
+        "en": "That ePID / property application number has {got} digits ({value}), which looks too {kind}. A GBA/BBMP ePID or SAS property ID usually has 10 digits. Please check and say it again.",
+        "kn": "ಆ ePID / ಆಸ್ತಿ ಅರ್ಜಿ ಸಂಖ್ಯೆಯಲ್ಲಿ {got} ಅಂಕಿಗಳಿವೆ ({value}). ಜಿಬಿಎ/ಬಿಬಿಎಂಪಿ ePID ಅಥವಾ SAS ಸಂಖ್ಯೆ ಸಾಮಾನ್ಯವಾಗಿ 10 ಅಂಕಿಗಳಿರುತ್ತದೆ. ದಯವಿಟ್ಟು ಪರಿಶೀಲಿಸಿ ಮತ್ತೆ ಹೇಳಿ.",
+        "hi": "इस ePID / प्रॉपर्टी नंबर में {got} अंक हैं ({value}). GBA/BBMP ePID या SAS प्रॉपर्टी ID में आमतौर पर 10 अंक होते हैं. कृपया देखकर फिर से बताइए.",
     },
     "location_unknown": {
         "en": "Sorry, I could not find \"{place}\" in the areas Steno works in. Please tell me your area or locality, for example Jayanagar, Koramangala or Tumakuru.",
@@ -80,14 +86,14 @@ SAY = {
         "hi": "ठीक है, अब हिंदी में बात करते हैं.",
     },
     "ask_department": {
-        "en": "Which department is your complaint about? Electricity, ration, or something else?",
-        "kn": "ನಿಮ್ಮ ದೂರು ಯಾವ ಇಲಾಖೆಯ ಬಗ್ಗೆ? ವಿದ್ಯುತ್, ಪಡಿತರ, ಅಥವಾ ಬೇರೆ ಏನಾದರೂ?",
-        "hi": "आपकी शिकायत किस विभाग के बारे में है? बिजली, राशन, या कुछ और?",
+        "en": "What is the problem? Tell me in your own words — for example: high electricity bill, ration shop gave less rice, or BBMP e-Khata mutation rejected.",
+        "kn": "ಸಮಸ್ಯೆ ಏನು? ನಿಮ್ಮ ಮಾತಿನಲ್ಲೇ ಹೇಳಿ — ಉದಾಹರಣೆಗೆ: ಕರೆಂಟ್ ಬಿಲ್ ತುಂಬಾ ಬಂದಿದೆ, ರೇಷನ್ ಕಡಿಮೆ ಕೊಟ್ಟರು, ಅಥವಾ ಬಿಬಿಎಂಪಿ ಇ-ಖಾತಾ ತಿರಸ್ಕೃತವಾಗಿದೆ.",
+        "hi": "क्या समस्या है? अपने शब्दों में बताइए — जैसे: बिजली का बिल ज़्यादा आया, राशन कम मिला, या BBMP ई-खाता म्यूटेशन रिजेक्ट हुआ.",
     },
     "dept_unsupported": {
-        "en": "Sorry, Steno can file complaints only for Electricity (BESCOM) and Ration right now. {dept} is coming soon. Please choose Electricity or Ration.",
-        "kn": "ಕ್ಷಮಿಸಿ, ಸ್ಟೆನೋ ಈಗ ವಿದ್ಯುತ್ (ಬೆಸ್ಕಾಂ) ಮತ್ತು ಪಡಿತರ ದೂರುಗಳನ್ನು ಮಾತ್ರ ಸಲ್ಲಿಸುತ್ತದೆ. {dept} ಶೀಘ್ರದಲ್ಲೇ ಬರಲಿದೆ. ದಯವಿಟ್ಟು ವಿದ್ಯುತ್ ಅಥವಾ ಪಡಿತರ ಆಯ್ಕೆ ಮಾಡಿ.",
-        "hi": "माफ़ कीजिए, स्टेनो अभी सिर्फ़ बिजली (बेस्कॉम) और राशन की शिकायतें दर्ज करता है. {dept} जल्द आएगा. कृपया बिजली या राशन चुनें.",
+        "en": "I understood this is about {dept}. Filing for it is coming soon, but you can ask me any question about electricity, ration or property e-Khata right now.",
+        "kn": "ಇದು {dept} ಬಗ್ಗೆ ಎಂದು ಅರ್ಥವಾಯಿತು. ಇದಕ್ಕೆ ದೂರು ಸಲ್ಲಿಸುವುದು ಶೀಘ್ರದಲ್ಲೇ ಬರಲಿದೆ, ಆದರೆ ವಿದ್ಯುತ್, ಪಡಿತರ ಅಥವಾ ಆಸ್ತಿ ಇ-ಖಾತಾ ದೂರು ಇದ್ದರೆ ಈಗಲೇ ಹೇಳಿ.",
+        "hi": "मैं समझ गया कि यह {dept} के बारे में है. इसकी शिकायत दर्ज करना जल्द आ रहा है; बिजली, राशन या संपत्ति ई-खाता की समस्या हो तो अभी बताइए.",
     },
     "ask_describe_electricity": {
         "en": "Okay, electricity. Tell me your problem in your own words. For example: my bill is too high, there is no power, or my connection was cut.",
@@ -95,9 +101,14 @@ SAY = {
         "hi": "ठीक है, बिजली. अपनी समस्या अपने शब्दों में बताइए. जैसे: बिल बहुत ज़्यादा आया है, बिजली नहीं है, या कनेक्शन काट दिया.",
     },
     "ask_describe_ration": {
-        "en": "Okay, ration. Tell me your problem in your own words. For example: I did not get ration this month, or I got less rice.",
-        "kn": "ಸರಿ, ಪಡಿತರ. ನಿಮ್ಮ ಸಮಸ್ಯೆಯನ್ನು ನಿಮ್ಮದೇ ಮಾತಿನಲ್ಲಿ ಹೇಳಿ. ಉದಾಹರಣೆ: ಈ ತಿಂಗಳು ರೇಷನ್ ಸಿಕ್ಕಿಲ್ಲ, ಅಥವಾ ಅಕ್ಕಿ ಕಡಿಮೆ ಕೊಟ್ಟರು.",
-        "hi": "ठीक है, राशन. अपनी समस्या अपने शब्दों में बताइए. जैसे: इस महीने राशन नहीं मिला, या चावल कम दिया.",
+        "en": "Okay, ration. Tell me your problem in your own words. For example: I did not get ration this month, I got less rice, or my ration card needs an update.",
+        "kn": "ಸರಿ, ಪಡಿತರ. ನಿಮ್ಮ ಸಮಸ್ಯೆಯನ್ನು ನಿಮ್ಮದೇ ಮಾತಿನಲ್ಲಿ ಹೇಳಿ. ಉದಾಹರಣೆ: ಈ ತಿಂಗಳು ರೇಷನ್ ಸಿಕ್ಕಿಲ್ಲ, ಅಕ್ಕಿ ಕಡಿಮೆ ಕೊಟ್ಟರು, ಅಥವಾ ಪಡಿತರ ಚೀಟಿ ತಿದ್ದುಪಡಿ ಆಗಿಲ್ಲ.",
+        "hi": "ठीक है, राशन. अपनी समस्या अपने शब्दों में बताइए. जैसे: इस महीने राशन नहीं मिला, चावल कम दिया, या राशन कार्ड में नाम अपडेट नहीं हुआ.",
+    },
+    "ask_describe_khata": {
+        "en": "Okay, property e-Khata. Tell me your problem in your own words. For example: my final e-Khata is pending, my mutation was rejected, or my name is wrong on the draft e-Khata.",
+        "kn": "ಸರಿ, ಆಸ್ತಿ ಇ-ಖಾತಾ. ನಿಮ್ಮ ಸಮಸ್ಯೆಯನ್ನು ನಿಮ್ಮದೇ ಮಾತಿನಲ್ಲಿ ಹೇಳಿ. ಉದಾಹರಣೆ: ಅಂತಿಮ ಇ-ಖಾತಾ ಬಾಕಿ ಇದೆ, ಮ್ಯುಟೇಶನ್ ತಿರಸ್ಕೃತವಾಗಿದೆ, ಅಥವಾ ಕರಡು ಇ-ಖಾತಾದಲ್ಲಿ ಹೆಸರು ತಪ್ಪಾಗಿದೆ.",
+        "hi": "ठीक है, संपत्ति ई-खाता. अपनी समस्या अपने शब्दों में बताइए. जैसे: फ़ाइनल ई-खाता पेंडिंग है, म्यूटेशन रिजेक्ट हो गया, या ड्राफ़्ट ई-खाता में नाम ग़लत है.",
     },
     "here_is_letter": {
         "en": "Here is your complaint letter. Read it, then send it on WhatsApp or file it now.",
@@ -229,6 +240,15 @@ Q = {
     "ration_received_kg": {"en": "How many kilograms of grain did you get this month?",
                            "kn": "ಈ ತಿಂಗಳು ಎಷ್ಟು ಕೆಜಿ ಧಾನ್ಯ ಸಿಕ್ಕಿತು?", "hi": "इस महीने कितने किलो अनाज मिला?"},
     "ration_month": {"en": "For which month?", "kn": "ಯಾವ ತಿಂಗಳಿಗೆ?", "hi": "किस महीने का?"},
+    "epid": {"en": "What is your 10-digit Property ePID, SAS tax application number, or Sakala number?",
+             "kn": "ನಿಮ್ಮ 10 ಅಂಕಿಯ ಆಸ್ತಿ ePID, SAS ಆಸ್ತಿ ತೆರಿಗೆ ಅರ್ಜಿ ಸಂಖ್ಯೆ, ಅಥವಾ ಸಕಾಲ ಸಂಖ್ಯೆ ಏನು?",
+             "hi": "आपका 10 अंकों का प्रॉपर्टी ePID, SAS टैक्स आवेदन नंबर, या सकाला नंबर क्या है?"},
+    "khata_problem": {"en": "What is the e-Khata problem? Final e-Khata pending, mutation rejected, wrong name or area on draft e-Khata, or B-to-A Khata pending?",
+                      "kn": "ಇ-ಖಾತಾ ಸಮಸ್ಯೆ ಏನು? ಅಂತಿಮ ಇ-ಖಾತಾ ಬಾಕಿ, ಮ್ಯುಟೇಶನ್ ತಿರಸ್ಕೃತ, ಕರಡು ಇ-ಖಾತಾದಲ್ಲಿ ಹೆಸರು/ವಿಸ್ತೀರ್ಣ ತಪ್ಪು, ಅಥವಾ ಬಿ-ಇಂದ-ಎ ಖಾತಾ ಬಾಕಿ?",
+                      "hi": "ई-खाता में क्या समस्या है? फ़ाइनल ई-खाता पेंडिंग, म्यूटेशन रिजेक्ट, ड्राफ़्ट ई-खाता में नाम/एरिया ग़लत, या B-से-A खाता पेंडिंग?"},
+    "khata_applied_date": {"en": "When did you submit the e-Khata or mutation application? Say a date, or how many days ago.",
+                           "kn": "ಇ-ಖಾತಾ ಅಥವಾ ಮ್ಯುಟೇಶನ್ ಅರ್ಜಿ ಯಾವಾಗ ಸಲ್ಲಿಸಿದಿರಿ? ದಿನಾಂಕ ಅಥವಾ ಎಷ್ಟು ದಿನದ ಹಿಂದೆ ಹೇಳಿ.",
+                           "hi": "ई-खाता या म्यूटेशन का आवेदन कब जमा किया था? तारीख बताइए, या कितने दिन पहले."},
 }
 
 YES_NO = [{"kind": "answer", "value": "yes", "label": {"en": "Yes", "kn": "ಹೌದು", "hi": "हाँ"}},
@@ -241,10 +261,16 @@ FIELD_CHOICES = {
     "ration_problem": [
         {"kind": "answer", "value": "not_given", "label": {"en": "Not given", "kn": "ಕೊಡಲಿಲ್ಲ", "hi": "नहीं दिया"}},
         {"kind": "answer", "value": "less_given", "label": {"en": "Less given", "kn": "ಕಡಿಮೆ ಕೊಟ್ಟರು", "hi": "कम दिया"}},
-        {"kind": "answer", "value": "biometric", "label": {"en": "Fingerprint failed", "kn": "ಬೆರಳಚ್ಚು ಬರಲಿಲ್ಲ", "hi": "अंगूठा नहीं लगा"}}],
+        {"kind": "answer", "value": "biometric", "label": {"en": "Fingerprint failed", "kn": "ಬೆರಳಚ್ಚು ಬರಲಿಲ್ಲ", "hi": "अंगूठा नहीं लगा"}},
+        {"kind": "answer", "value": "card_modification", "label": {"en": "Card update / cancelled", "kn": "ಕಾರ್ಡ್ ತಿದ್ದುಪಡಿ / ರದ್ದು", "hi": "कार्ड अपडेट / रद्द"}}],
     "ration_card_type": [
         {"kind": "answer", "value": "phh", "label": {"en": "BPL / Priority", "kn": "ಬಿಪಿಎಲ್ / ಆದ್ಯತಾ", "hi": "बीपीएल / प्राथमिकता"}},
         {"kind": "answer", "value": "aay", "label": {"en": "Antyodaya (AAY)", "kn": "ಅಂತ್ಯೋದಯ", "hi": "अंत्योदय"}}],
+    "khata_problem": [
+        {"kind": "answer", "value": "final_stuck", "label": {"en": "Final e-Khata pending", "kn": "ಅಂತಿಮ ಇ-ಖಾತಾ ಬಾಕಿ", "hi": "फ़ाइनल ई-खाता पेंडिंग"}},
+        {"kind": "answer", "value": "mutation_rejected", "label": {"en": "Mutation rejected / delayed", "kn": "ಮ್ಯುಟೇಶನ್ ತಿರಸ್ಕೃತ / ವಿಳಂಬ", "hi": "म्यूटेशन रिजेक्ट / देरी"}},
+        {"kind": "answer", "value": "name_area_mismatch", "label": {"en": "Wrong name / area", "kn": "ಹೆಸರು / ವಿಸ್ತೀರ್ಣ ತಪ್ಪು", "hi": "नाम / एरिया ग़लत"}},
+        {"kind": "answer", "value": "b_to_a_pending", "label": {"en": "B-to-A / New Khata pending", "kn": "ಬಿ-ಇಂದ-ಎ / ಹೊಸ ಖಾತಾ ಬಾಕಿ", "hi": "B-से-A / नया खाता पेंडिंग"}}],
 }
 SKIP = {"kind": "skip", "value": "skip", "label": {"en": "Skip", "kn": "ಬಿಡಿ", "hi": "छोड़ें"}}
 
@@ -253,9 +279,25 @@ VALUE_LABELS = {
                        "less_given": {"en": "less ration given", "kn": "ಕಡಿಮೆ ಪಡಿತರ ಕೊಟ್ಟರು", "hi": "कम राशन दिया"},
                        "biometric": {"en": "refused, fingerprint failed", "kn": "ಬೆರಳಚ್ಚು ಬರದೆ ನಿರಾಕರಿಸಿದರು",
                                      "hi": "अंगूठा न लगने पर मना किया"},
+                       "card_modification": {"en": "ration card modification / cancellation issue",
+                                             "kn": "ಪಡಿತರ ಚೀಟಿ ತಿದ್ದುಪಡಿ / ರದ್ದತಿ ಸಮಸ್ಯೆ",
+                                             "hi": "राशन कार्ड संशोधन / रद्दीकरण समस्या"},
                        "other": {"en": "other problem", "kn": "ಬೇರೆ ಸಮಸ್ಯೆ", "hi": "अन्य समस्या"}},
     "ration_card_type": {"phh": {"en": "BPL / priority", "kn": "ಬಿಪಿಎಲ್ / ಆದ್ಯತಾ", "hi": "बीपीएल / प्राथमिकता"},
                          "aay": {"en": "Antyodaya", "kn": "ಅಂತ್ಯೋದಯ", "hi": "अंत्योदय"}},
+    "khata_problem": {"final_stuck": {"en": "final e-Khata application pending beyond timeframe",
+                                      "kn": "ಅಂತಿಮ ಇ-ಖಾತಾ ಅರ್ಜಿ ಬಾಕಿ ಉಳಿದಿದೆ",
+                                      "hi": "फ़ाइनल ई-खाता आवेदन लंबित है"},
+                      "mutation_rejected": {"en": "Khata transfer / mutation rejected or delayed",
+                                            "kn": "ಖಾತಾ ವರ್ಗಾವಣೆ / ಮ್ಯುಟೇಶನ್ ತಿರಸ್ಕೃತ ಅಥವಾ ವಿಳಂಬ",
+                                            "hi": "खाता ट्रांसफ़र / म्यूटेशन रिजेक्ट या लंबित"},
+                      "name_area_mismatch": {"en": "wrong owner name, spelling, or property dimension on draft e-Khata",
+                                             "kn": "ಕರಡು ಇ-ಖಾತಾದಲ್ಲಿ ಮಾಲೀಕರ ಹೆಸರು ಅಥವಾ ವಿಸ್ತೀರ್ಣ ತಪ್ಪಾಗಿದೆ",
+                                             "hi": "ड्राफ़्ट ई-खाता में मालिक का नाम या माप ग़लत है"},
+                      "b_to_a_pending": {"en": "B-Khata to A-Khata conversion or New Khata pending",
+                                         "kn": "ಬಿ-ಖಾತೆಯಿಂದ ಎ-ಖಾತೆ ಪರಿವರ್ತನೆ ಅಥವಾ ಹೊಸ ಖಾತಾ ಬಾಕಿ",
+                                         "hi": "B-खाता से A-खाता परिवर्तन या नया खाता लंबित"},
+                      "other": {"en": "other e-Khata grievance", "kn": "ಇತರೆ ಇ-ಖಾತಾ ದೂರು", "hi": "अन्य ई-खाता समस्या"}},
 }
 
 

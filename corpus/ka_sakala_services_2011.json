@@ -1,0 +1,55 @@
+{
+  "id": "ka_sakala_services_2011",
+  "title": "The Karnataka Guarantee of Services to Citizens (Sakala) Act, 2011",
+  "issuing_authority": "Karnataka Legislature / Government of Karnataka",
+  "jurisdiction": "karnataka",
+  "department": "khata",
+  "effective_from": "2012-04-02",
+  "effective_until": null,
+  "source_url": "https://sakala.kar.nic.in/",
+  "verified_at": "2026-12-13",
+  "chunks": [
+    {
+      "id": "sakala_2011_s3",
+      "parent_section_id": null,
+      "section_ref": "Karnataka Sakala Act 2011, Section 3",
+      "heading": "Right to obtain citizen related service within stipulated time limit",
+      "content": "(1) Every citizen shall have right to obtain citizen related services in the State in accordance with this Act within the stipulated time specified in the Schedule. (2) Every designated officer and his subordinate public servant of the Public Authority shall provide the citizen related services specified in the Schedule to the citizens eligible to obtain the service, within the stipulated time and also display the same on the notice board of their offices."
+    },
+    {
+      "id": "sakala_2011_s5",
+      "parent_section_id": null,
+      "section_ref": "Karnataka Sakala Act 2011, Section 5",
+      "heading": "Providing services within stipulated time and mandatory written reasons on rejection",
+      "content": "(1) The stipulated time shall start from the date when required application for scheduled service is submitted to the designated officer or to a person subordinate to him authorized to receive the application in such manner as may be prescribed. Such application shall be duly acknowledged. (2) The designated officer on receipt of an application under sub-section (1) shall within the stipulated time either directly provide the service or through an officer duly authorized by him or reject the application and in case of rejection of application, shall record the reasons in writing and intimate to the applicant, the information about the period of making appeal against the decision and all the details of the competent officer to whom the first appeal lies."
+    },
+    {
+      "id": "sakala_2011_s6",
+      "parent_section_id": null,
+      "section_ref": "Karnataka Sakala Act 2011, Section 6",
+      "heading": "Application number and online monitoring of application status",
+      "content": "(1) Every citizen having applied for any citizen related services shall be provided an application number by the concerned Public Authority, or local Authority, as the case may be, and shall be entitled to obtain and monitor status of his application online in accordance with such procedure as may be prescribed. (2) Every public authority or local Authority, as the case may be, shall maintain status of all applications governing citizen related services online and shall be duty bound to update the status thereof from time to time."
+    },
+    {
+      "id": "sakala_2011_s9",
+      "parent_section_id": null,
+      "section_ref": "Karnataka Sakala Act 2011, Section 9",
+      "heading": "Liability to pay compensatory cost of twenty rupees per day for delay (up to Rs 500)",
+      "content": "Every Appellate Authority or Competent Officer or designated officer or his subordinate public servant who fails to deliver or dispose the citizen related services or appeals of a citizen within the stipulated time shall be liable to pay compensatory cost at the rate of twenty rupees per day for the period of delay subject to a maximum of five hundred rupees per application, in aggregate, if there is no ban or restriction from the Government to provide the same."
+    },
+    {
+      "id": "sakala_2011_s10",
+      "parent_section_id": null,
+      "section_ref": "Karnataka Sakala Act 2011, Section 10(1)",
+      "heading": "Appointment of competent officer to impose cost for delay or default",
+      "content": "(1) The Government shall appoint by notification an officer not below the rank of Group B or C Officer of the Government or its equivalent rank, in case of other public authority to act as competent officer to impose cost against designated officer or his subordinate public servant defaulting or delaying the delivery of services in accordance with this Act."
+    },
+    {
+      "id": "sakala_2011_s12",
+      "parent_section_id": null,
+      "section_ref": "Karnataka Sakala Act 2011, Section 12",
+      "heading": "Appeal to appellate authority within thirty days",
+      "content": "(1) Any public servant aggrieved by the order passed by the competent officer in accordance with sections 10 and 11 shall be entitled to file an appeal to the appellate authority against such order within a period not exceeding thirty days of the receipt of the impugned order. The order of the appellate authority shall be final and binding. (2) For the purpose of this Act, the Government shall appoint an officer to be the appellate authority to hear and decide appeals against the order passed by the competent officer. The appellate authority shall be an officer not below the rank of the Deputy Secretary to Government or its equivalent rank."
+    }
+  ]
+}

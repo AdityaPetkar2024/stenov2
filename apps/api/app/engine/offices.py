@@ -148,8 +148,96 @@ def food_office(locality: str | None) -> dict | None:
     return None
 
 
+_ARO_RE = re.compile(
+    r"^Assistant Revenue Officer \(ARO\) office (?P<aro>.+?) in (?P<zone>.+?) Zone serves the following "
+    r"GBA/BBMP wards for e-Khata and property tax: (?P<wards>.*?)\.$"
+)
+
+
+@lru_cache
+def _khata_aros() -> list[dict]:
+    p = CORPUS / "gba_ekhata_offices.json"
+    if not p.exists():
+        return []
+    d = json.loads(p.read_text(encoding="utf-8"))
+    out = []
+    for c in d["chunks"]:
+        if not c["id"].startswith("gba_aro_"):
+            continue
+        m = _ARO_RE.match(c["content"])
+        if not m:
+            continue
+        g = m.groupdict()
+        wards = []
+        for wm in re.finditer(r"Ward\s+(\d+)\s*\(([^)]+)\)", g["wards"]):
+            wards.append((wm.group(1), wm.group(2).strip()))
+        g["ward_items"] = wards
+        g["chunk_id"] = c["id"]
+        g["source_url"] = d.get("source_url")
+        out.append(g)
+    return out
+
+
+def khata_office(locality: str | None) -> dict | None:
+    hit = _match_aro(locality)
+    if hit is None and locality:
+        try:
+            from . import locations
+            place = locations.check(locality, "khata").get("place")
+        except Exception:
+            place = None
+        if place and _norm(place) != _norm(locality):
+            hit = _match_aro(place)
+    return hit
+
+
+def _match_aro(locality: str | None) -> dict | None:
+    raw = locality or ""
+    q = _norm(raw)
+    if len(q) < 2:
+        return None
+    ward_num_m = re.search(r"\bward\s*(?:no\.?\s*)?(\d{1,3})\b", q)
+    ward_num = ward_num_m.group(1) if ward_num_m else None
+    if not ward_num and re.sub(r"\b(bengaluru|bangalore|blr|city|urban|karnataka)\b", "", q).strip(" ,") == "":
+        return None
+    best, best_score = None, 0.0
+    for a in _khata_aros():
+        aro_n = _norm(a["aro"].replace(".", " "))
+        score = 0.0
+        if ward_num and any(wn == ward_num for wn, _ in a["ward_items"]):
+            score = 4.0
+        names = [aro_n] + [_norm(wname) for _, wname in a["ward_items"]]
+        for i, n in enumerate(names):
+            if not n or _generic_name(n):
+                continue
+            if n == q:
+                score = max(score, 3.0 if i == 0 else 2.5)
+            elif len(n) >= 4 and _wb(n).search(q):
+                score = max(score, (1.6 if i == 0 else 1.2) + min(len(n), 30) / 100)
+            elif len(q) >= 4 and _wb(q).search(n):
+                score = max(score, 0.9 + (0.05 if i == 0 else 0))
+        if score > best_score:
+            best, best_score = a, score
+    if not best:
+        return None
+    return {
+        "kind": "khata",
+        "designation": "The Assistant Revenue Officer (ARO)",
+        "office": f"ARO Office {best['aro'].title()}, {best['zone']} Zone",
+        "lines": ["Greater Bengaluru Authority (GBA) / Bengaluru City Corporation, Bengaluru", "e-Khata Helpline: 9480683695"],
+        "division": f"{best['zone']} Zone",
+        "chunk_id": best["chunk_id"],
+        "source_url": best["source_url"],
+        "match": "exact" if best_score >= 2 else "partial",
+    }
+
+
 def lookup(card_id: str, locality: str | None) -> dict | None:
     try:
-        return food_office(locality) if card_id.startswith("ration") else bescom_office(locality)
+        if card_id.startswith("ration"):
+            return food_office(locality)
+        if card_id.startswith("ekhata") or card_id.startswith("khata"):
+            return khata_office(locality)
+        return bescom_office(locality)
     except (OSError, ValueError, KeyError):
         return None

@@ -63,6 +63,10 @@ def directory():
               for u in offices._bescom_units()]
     food = [{"title": o["title"], "address": o["address"], "phone": o["phone"], "source_url": o["source_url"]}
             for o in offices._food_offices()]
+    khata = [{"aro": a["aro"].title(), "zone": a["zone"],
+              "wards": [f"Ward {wn} ({nm})" for wn, nm in a["ward_items"]], "source_url": a["source_url"]}
+             for a in offices._khata_aros()]
     return {"helplines": [{"department": "electricity", "name": "BESCOM helpline", "phone": "1912"},
-                          {"department": "ration", "name": "Food & Civil Supplies helpline", "phone": "1967"}],
-            "bescom": bescom, "food": food}
+                          {"department": "ration", "name": "Food & Civil Supplies helpline", "phone": "1967"},
+                          {"department": "khata", "name": "GBA / BBMP e-Khata helpline", "phone": "9480683695"}],
+            "bescom": bescom, "food": food, "khata": khata}

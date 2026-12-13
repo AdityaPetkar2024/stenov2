@@ -23,8 +23,8 @@ router = APIRouter(prefix="/chat", tags=["chat"])
 Lang = Literal["kn", "hi", "en"]
 OPEN = ("draft",)
 READBACK_TPL = {"account_id": "readback_account", "application_number": "readback_application",
-                "ration_card_number": "readback_ration", "disputed_amount": "readback_amount",
-                "previous_avg_amount": "readback_avg"}
+                "ration_card_number": "readback_ration", "epid": "readback_epid",
+                "disputed_amount": "readback_amount", "previous_avg_amount": "readback_avg"}
 NEVER_ASK = {"bill_paid"}
 PHOTO_LABELS = {
     "consumer_name": {"en": "name", "kn": "ಹೆಸರು", "hi": "नाम"},
@@ -123,6 +123,8 @@ def _set_title(case_id: str) -> None:
             break
     if f.get("ration_month"):
         bits.append(f["ration_month"].title())
+    if f.get("epid"):
+        bits.append(f["epid"])
     get_store().update_case(case_id, {"title": " · ".join(bits)[:80]})
 
 
@@ -175,8 +177,7 @@ def _resume(case_id: str, st: dict, lang: str) -> None:
     if step == "language":
         _say(case_id, Qs.say("welcome", lang), lang, "intake", {"choices": Qs.LANG_CHOICES})
     elif step == "department":
-        _say(case_id, Qs.say("resume", lang, question=Qs.say("ask_department", lang)), lang, "intake",
-             {"choices": Qs.dept_options(lang)})
+        _say(case_id, Qs.say("resume", lang, question=Qs.say("ask_department", lang)), lang, "intake")
     elif step == "describe":
         _say(case_id, Qs.say("resume", lang, question=Qs.say(f"ask_describe_{c.get('department') or 'electricity'}", lang)),
              lang)
@@ -271,7 +272,7 @@ def process(case_id: str, text: Optional[str] = None, choice: Optional[Choice] =
         s.update_case(case_id, {"language": l})
         st.update(step="department")
         _save_st(case_id, st)
-        _say(case_id, Qs.say("ask_department", l), l, "intake", {"choices": Qs.dept_options(l)})
+        _say(case_id, Qs.say("ask_department", l), l, "intake")
         return
 
     # ---- 2. department
@@ -283,28 +284,26 @@ def process(case_id: str, text: Optional[str] = None, choice: Optional[Choice] =
             cp, qp = intent.split(text, Qs.say("ask_department", "en"))
             if qp:  # a question about rules is answered in the chat; it does not pick the department
                 _rag(case_id, qp, lang, answers.pick_department(qp))
-            d = answers.pick_department(cp) if cp else None
+            d = (answers.pick_department(cp) or ("electricity" if classify.classify(cp) else None)) if cp else None
             text = cp
         if not d:
             if qp:
                 _resume(case_id, st, lang)
                 return
-            _say(case_id, Qs.say("didnt_get", lang, question=Qs.say("ask_department", lang)), lang, "intake",
-                 {"choices": Qs.dept_options(lang)})
+            _say(case_id, Qs.say("didnt_get", lang, question=Qs.say("ask_department", lang)), lang, "intake")
             return
         if d not in Qs.SUPPORTED_DEPARTMENTS:
-            _say(case_id, Qs.say("dept_unsupported", lang, dept=Qs.DEPARTMENTS[d][lang]), lang, "intake",
-                 {"choices": [o for o in Qs.dept_options(lang) if o["value"] in Qs.SUPPORTED_DEPARTMENTS]})
+            _say(case_id, Qs.say("dept_unsupported", lang, dept=Qs.DEPARTMENTS[d][lang]), lang, "intake")
             return
-        card_id = "ration_pds_ka" if d == "ration" else classify.DEFAULT
+        card_id = {"ration": "ration_pds_ka", "khata": "ekhata_gba_ka"}.get(d, classify.DEFAULT)
         card = load_card(card_id)
         s.update_case(case_id, {"department": d, "card_id": card_id, "authority_name": card["authority"]["name"],
                                 "missing_evidence": ["bill_photo"] if card.get("needs_bill_photo") else [],
-                                "title": _label(card, lang) if d == "ration" else Qs.DEPARTMENTS[d][lang]})
+                                "title": _label(card, lang) if d in ("ration", "khata") else Qs.DEPARTMENTS[d][lang]})
         st.update(step="describe")
         _save_st(case_id, st)
         # a department named together with the problem ("bijli ka bill 8000 aaya") goes straight on
-        if text and len(text.split()) > 3 and (d == "ration" or _names_problem(text)):
+        if text and len(text.split()) > 3 and (d in ("ration", "khata") or _names_problem(text)):
             return _describe(case_id, text, st)
         _say(case_id, Qs.say(f"ask_describe_{d}", lang), lang)
         return
@@ -668,8 +667,7 @@ def new_chat(body: NewChat, user: dict = Depends(auth.require_citizen)):
     if user.get("name"):
         s.upsert_field(c["id"], "consumer_name", user["name"], "typed")
     if body.language_chosen:
-        _say(c["id"], Qs.say("welcome_dept", body.language), body.language, "intake",
-             {"choices": Qs.dept_options(body.language)})
+        _say(c["id"], Qs.say("welcome_dept", body.language), body.language, "intake")
     else:
         _say(c["id"], Qs.say("welcome", body.language), body.language, "intake", {"choices": Qs.LANG_CHOICES})
     return conversation(c["id"])

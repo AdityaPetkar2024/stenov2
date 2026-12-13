@@ -5,9 +5,10 @@ import re
 
 from .common import numbers_in, parse_amount, fmt_amount, normalize_digits
 
-DATE_FIELDS = ("bill_date", "due_date", "outage_since", "disconnection_date", "complaint_date", "application_date")
+DATE_FIELDS = ("bill_date", "due_date", "outage_since", "disconnection_date", "complaint_date", "application_date",
+               "khata_applied_date")
 NUMERIC_FIELDS = ("account_id", "disputed_amount", "previous_avg_amount", "revised_amount", "application_number",
-                  "ration_card_number", "family_members", "ration_received_kg",
+                  "ration_card_number", "family_members", "ration_received_kg", "epid",
                   *DATE_FIELDS)
 
 # Phrases an LLM-written narrative may not introduce unless the verified card supplies them.

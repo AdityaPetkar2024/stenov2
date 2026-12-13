@@ -65,6 +65,16 @@ FORMS = {
         _f("quantity_kg", "Quantity supplied (kg)", "amount", when=("outcome", "ration supplied")),
         REF,
     ],
+    "ekhata_gba_ka": [
+        _f("records_verified", "Property & deed records verified", min_len=15,
+           hint="e.g. Sale Deed, SAS tax paid receipt, EC and Aadhaar e-KYC checked against e-Aasthi register"),
+        _f("action_taken", "Revenue / ARO action taken", min_len=20,
+           hint="e.g. Draft record corrected and Final e-Khata digitally signed by ARO"),
+        _f("outcome", "Outcome", "choice",
+           options=["final ekhata issued", "mutation approved", "draft record corrected", "b-to-a approved", "rejected with written reasons"]),
+        _f("reference", "e-Aasthi order / Sakala GSC reference", "ref",
+           hint="Approved ePID / Sakala disposal order or written endorsement reference"),
+    ],
 }
 
 

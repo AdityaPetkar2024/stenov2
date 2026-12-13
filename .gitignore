@@ -6,3 +6,4 @@ dist/
 apps/web/.env
 __pycache__/
 *.pyc
+corpus/sources/ekhata/raw/

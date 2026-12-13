@@ -10,7 +10,7 @@ SCHEMA = {
     "properties": {
         "canonical_english_query": {"type": "string"},
         "lexical_keywords": {"type": "array", "items": {"type": "string"}},
-        "department_hint": {"type": "string", "enum": ["electricity", "ration", "general", "none"]},
+        "department_hint": {"type": "string", "enum": ["electricity", "ration", "khata", "general", "none"]},
         "is_in_domain": {"type": "boolean"},
         "plain_english_query": {"type": "string"},
         "sample_answer": {"type": "string"},
@@ -24,9 +24,11 @@ SYSTEM = (
     "Rewrite a citizen's legal-rights question (Kannada, Hindi, English or code-mixed) into a short canonical "
     "English query phrased the way Indian statutes are worded (e.g. 'disconnection of supply for non-payment, "
     "notice period'). lexical_keywords: 3-8 statutory terms for full-text search. department_hint: electricity, "
-    "ration (food security / PDS), general (RTI / right to information), or none. is_in_domain is true only for "
-    "questions about electricity consumer rights and billing, ration / food security entitlements, or the right to "
-    "information, or which BESCOM / food-and-civil-supplies office or sub-division serves an area of Bengaluru. "
+    "ration (food security / PDS), khata (BBMP / GBA property e-Khata, mutation, A-Khata / B-Khata, ARO office), "
+    "general (RTI / right to information), or none. is_in_domain is true only for "
+    "questions about electricity consumer rights and billing, ration / food security entitlements, BBMP / GBA property "
+    "e-Khata / mutation / A-Khata / B-Khata rules and documents, or the right to "
+    "information, or which BESCOM / food-and-civil-supplies / GBA ARO office serves an area of Bengaluru. "
     "Keep Bengaluru place names (Jayanagar, Koramangala, Whitefield ...) in the query and keywords, in English "
     "spelling. plain_english_query: the same question in simple everyday English, the way a citizen would say it. "
     "sample_answer: one sentence shaped like the statutory provision that would answer it (e.g. 'The licensee shall "
@@ -103,6 +105,14 @@ GLOSSARY = {
     "food civil supplies office deputy director zone tahsildar": [
         "ration office", "food office", "food inspector", "ಆಹಾರ ಇಲಾಖೆ", "ಆಹಾರ ಕಚೇರಿ", "ಪಡಿತರ ಕಚೇರಿ", "राशन ऑफिस",
         "राशन दफ्तर", "राशन दफ़्तर", "खाद्य विभाग", "tahsildar", "ತಹಶೀಲ್ದಾರ್", "तहसीलदार", "deputy director"],
+    "ekhata khata property gba bbmp eaasthi": [
+        "ekhata", "e-khata", "e khata", "khata", "khatha", "e-khatha", "a-khata", "b-khata", "a khata", "b khata",
+        "b to a", "b-to-a", "eaasthi", "e-aasthi", "epid", "bbmp", "gba", "aro office", "mutation", "sale deed",
+        "encumbrance certificate", "ಇ-ಖಾತಾ", "ಖಾತಾ", "ಇ-ಆಸ್ತಿ", "ಬಿಬಿಎಂಪಿ", "ई-खाता", "ई खाता", "बीबीएमपी",
+        "sakala", "ಸಕಾಲ", "सकाला", "transfer of title", "kathadar", "khatadar", "compensatory cost", "twenty rupees"],
+    "tpds ration card modification installment notice board": [
+        "installment", "instalment", "retain ration card", "keep my ration card", "notice board", "modification",
+        "cancel ration card", "cancelled ration card", "name addition", "fair price shop licence"],
     # Bengaluru localities: native-script and common spellings -> the spelling the BESCOM area list uses
     "Jayanagar Jaya Nagar": ["jayanagar", "jaya nagar", "ಜಯನಗರ", "जयनगर"],
     "Koramangala": ["koramangala", "ಕೋರಮಂಗಲ", "कोरमंगला"],
@@ -137,14 +147,17 @@ DEPT = {"electricity": "electricity", "bill": "electricity", "due date bill date
         "food security act ration": "ration", "district grievance redressal officer": "ration",
         "licensee distribution": "electricity", "vacation of premises special reading": "electricity",
         "bescom office sub-division o&m unit service station area serves": "electricity",
-        "food civil supplies office deputy director zone tahsildar": "ration"}
+        "food civil supplies office deputy director zone tahsildar": "ration",
+        "tpds ration card modification installment notice board": "ration",
+        "ekhata khata property gba bbmp eaasthi": "khata"}
 
 # Bills and complaints about services Steno does not cover. A generic word like "bill" alone must not pull them in.
 OUT_OF_SCOPE = ["water", "mobile", "phone bill", "recharge", "telephone", "broadband", "internet", "wifi", "dth",
                 "gas", "cylinder", "lpg", "credit card", "loan", "emi", "property tax", "hospital", "school fee",
                 "ನೀರು", "ಮೊಬೈಲ್", "पानी", "मोबाइल", "फ़ोन", "फोन"]
 STRONG = {"electricity", "food security act ration", "foodgrains entitlement priority household", "antyodaya anna yojana household",
-          "right to information request", "forum cgrf", "disconnection of supply cut off"}
+          "right to information request", "forum cgrf", "disconnection of supply cut off",
+          "ekhata khata property gba bbmp eaasthi"}
 
 # In scope, but no verified text for them is in the corpus yet: refuse plainly instead of quoting something unrelated.
 NOT_COVERED = {
@@ -187,8 +200,7 @@ def _known_sections() -> set[str]:
     from .retriever import _index
     out = set()
     for c in _index()["chunks"]:
-        m = re.search(r"(\d+(?:\.\d+)*)", c.get("section_ref", ""))
-        if m:
+        for m in re.finditer(r"(\d+(?:\.\d+)*)", c.get("section_ref", "")):
             out.add(m.group(1))
             out.add(m.group(1).split(".")[0])
     return out
@@ -218,10 +230,10 @@ def _fallback(query: str) -> dict:
     ascii_words = re.findall(r"[a-z]{3,}", low)
     canonical = " ".join(dict.fromkeys(terms + ascii_words))
     dept = depts[0] if depts else "none"
-    if "electricity" in depts and "ration" in depts:
+    if len(set(depts)) > 1:
         strong = [DEPT[t] for t in terms if t in STRONG and t in DEPT]
         pool = strong or depts
-        dept = "electricity" if pool.count("electricity") >= pool.count("ration") else "ration"
+        dept = max(("khata", "ration", "electricity"), key=lambda d: pool.count(d))
     return {"canonical_english_query": canonical or query, "lexical_keywords": terms,
             "department_hint": dept, "is_in_domain": bool(depts), "method": "glossary"}
 

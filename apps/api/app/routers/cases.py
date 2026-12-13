@@ -76,6 +76,10 @@ def _ingest_text(case_id: str, text: str, language: str, allow_reclassify: bool 
         from ..engine.answers import ration_extract
         for k, v in ration_extract(text).items():
             found.setdefault(k, v)
+    elif card_id == "ekhata_gba_ka":
+        from ..engine.answers import khata_extract
+        for k, v in khata_extract(text).items():
+            found.setdefault(k, v)
     date_fields = card.get("date_fields", [])
     rel = found.pop("_relative_date", None)
     for k in ("complaint_type", "complaint_type_confidence", "complaint_type_evidence"):
@@ -121,9 +125,11 @@ def _normalise_field(key: str, value: str, department: Optional[str]) -> Optiona
         if v and answers.check_id(key, v):
             return None  # wrong length for this id: never save it
         return v or None
-    if key == "ration_card_number":
+    if key in ("ration_card_number", "epid"):
         v = answers.parse_for_field(key, value)
         return v if v and not answers.check_id(key, v) else None
+    if key == "khata_applied_date":
+        return answers.parse_for_field(key, value) or None
     return value.strip() or None
 
 

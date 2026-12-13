@@ -1,0 +1,304 @@
+{
+ "source": "https://gbaeaasthi.karnataka.gov.in",
+ "retrieved": "2026-12-13",
+ "publisher": "Bengaluru City Corporations / Greater Bengaluru Authority",
+ "services": [
+  {
+   "id": "ekhata",
+   "title": "eKhata",
+   "description": "Explore and apply for various citizen-focused services like eKhata, New Khata, Khata Bifurcation, Khata Amalgamation and property-related utilities",
+   "url": "https://gbaeaasthi.karnataka.gov.in/citizen/ekhata-sub-services",
+   "group": "citizen"
+  },
+  {
+   "id": "ekhataStatusByEpid",
+   "title": "eKhata status based on Property ePID",
+   "description": "Check Your e-Khata status using your Property ePID number.",
+   "url": "https://gbaeaasthi.karnataka.gov.in/citizen/ekhata-epid-status",
+   "group": "citizen"
+  },
+  {
+   "id": "withdrawApplication",
+   "title": "Click here to Withdraw Your eKhata Application",
+   "description": "Withdraw your submitted eKhata application request from the system.",
+   "url": "https://gbaeaasthi.karnataka.gov.in/citizen/ekhata-withdrawals",
+   "group": null
+  },
+  {
+   "id": "invalidateEkhata",
+   "title": "Click here to Invalidate Your Approved eKhata",
+   "description": "Request cancellation of your approved final eKhata if you no longer want it.",
+   "url": "https://gbaeaasthi.karnataka.gov.in/citizen/ekhata-invalidation",
+   "group": null
+  },
+  {
+   "id": "bToAConversion",
+   "title": "B to A Khata Conversion Plot New A Khata",
+   "description": "Apply for B to A Khata Conversion.",
+   "url": "https://bbmp.karnataka.gov.in/BtoAKhata/",
+   "group": "citizen"
+  },
+  {
+   "id": "bToAStatusByEpid",
+   "title": "B to A khata status based on Property ePID",
+   "description": "Check the current status of your B to A Khata conversion request using your EPID.",
+   "url": "https://bbmp.karnataka.gov.in/btoakhataReport/",
+   "group": "citizen"
+  },
+  {
+   "id": "downloadEkhata",
+   "title": "Download eKhata",
+   "description": "Download your issued e-Khata document.",
+   "url": "https://gbaeaasthi.karnataka.gov.in/citizen/citizenIntroduction",
+   "group": "citizen"
+  },
+  {
+   "id": "scannedTaxRegisters",
+   "title": "Click here to View Scanned Property Tax Registers of GBA",
+   "description": "View digitized GBA property tax register records for your property details and verification.",
+   "url": "https://gbaeaasthi.karnataka.gov.in/citizen/scanned-property-tax-registers",
+   "group": "citizen"
+  },
+  {
+   "id": "ekhataByWard",
+   "title": "Click Here for eKhata if you know your ward",
+   "description": "Check e-Khata records if your property is missing.",
+   "url": "https://gbaeaasthi.karnataka.gov.in/citizen/citizenIntroduction",
+   "group": "citizen"
+  },
+  {
+   "id": "knowYourWard",
+   "title": "Click here to know your ward & see eKhata",
+   "description": "Check e-Khata records if your property is missing.",
+   "url": "https://gbaeaasthi.karnataka.gov.in/citizen/check-ekhata-coordinates",
+   "group": "citizen"
+  },
+  {
+   "id": "completeEkhataCorrections",
+   "title": "Apply for Complete e-Khata corrections",
+   "description": "Apply for corrections to the Complete e-Khata.",
+   "url": "https://gbaeaasthi.karnataka.gov.in/citizen/correctionDashboard",
+   "group": "citizen"
+  },
+  {
+   "id": "uploadEc",
+   "title": "Upload Encumbrance Certificate (EC) to make your property transactable",
+   "description": "Upload Encumbrance Certificate on the Complete e-Khata to Make Property Transactable.",
+   "url": "https://gbaeaasthi.karnataka.gov.in/citizen/uploadEC",
+   "group": "citizen"
+  },
+  {
+   "id": "inheritanceMutation",
+   "title": "Inheritance Mutation",
+   "description": "Inheritance mutation will be processed based on the legal heir certificate.",
+   "url": "https://gbaeaasthi.karnataka.gov.in/citizen/inheritence-mutation",
+   "group": null
+  },
+  {
+   "id": "completeEkhataByEpid",
+   "title": "Click Here for Complete ekhata If You Know your PropertyId ePID",
+   "description": "Check to See Your Complete Ekhata with Your PropertyId",
+   "url": "https://gbaeaasthi.karnataka.gov.in/citizen/citizenIntroduction",
+   "group": "citizen"
+  },
+  {
+   "id": "faqs",
+   "title": "FAQs on eKhata, New Khata, Bulk Khata & B to A Khata",
+   "description": "Find answers to common questions about e-Khata.",
+   "url": "https://gbaeaasthi.karnataka.gov.in/citizen/faqs",
+   "group": "citizen"
+  },
+  {
+   "id": "videoTutorials",
+   "title": "Video Tutorials",
+   "description": "Explore training videos on various e-Khata services.",
+   "url": "https://gbaeaasthi.karnataka.gov.in/citizen/video-tutorials",
+   "group": null
+  },
+  {
+   "id": "oneMinReel",
+   "title": "1 Min Reel",
+   "description": "Watch quick informative reels on e-Khata services.",
+   "url": "https://gbaeaasthi.karnataka.gov.in/citizen/ekhata-quick-reels",
+   "group": null
+  },
+  {
+   "id": "localYouthEntrepreneur",
+   "title": "Local Youth Entrepreneur",
+   "description": "Apply for ekhata via Local Youth Entrepreneur @ Rs 45/Khata",
+   "url": "https://bbmp.karnataka.gov.in/localprivateentrepreneur/",
+   "group": "citizen"
+  },
+  {
+   "id": "siteBifurcation",
+   "title": "New A-eKhata for approved bifurcation",
+   "description": "Apply to get ekhata for already approved bifurcation by GBA/BDA/KIADB",
+   "url": "https://bbmp.karnataka.gov.in/sitebifurcation/",
+   "group": "citizen"
+  },
+  {
+   "id": "subDivisionAKhata",
+   "title": "Sub-Division or Bifurcation of Existing A-Khata",
+   "description": "Apply for Sub-Division or Bifurcation of Existing A-Khata.",
+   "url": "https://bbmp.karnataka.gov.in/SubDivisionOfAKhata/",
+   "group": "citizen"
+  },
+  {
+   "id": "automaticMutations",
+   "title": "eKhata Automatic Mutations - Get Your Mutation",
+   "description": "Apply for Automatic Mutation to get you Mutation Automatically Approved",
+   "url": "https://gbaeaasthi.karnataka.gov.in/citizen/ekhata-automatic-mutations",
+   "group": "citizen"
+  },
+  {
+   "id": "amalgamationCitizen",
+   "title": "Amalgamation",
+   "description": "Combine multiple Khatas into one record.",
+   "url": "https://gbaeaasthi.karnataka.gov.in/citizen/amalgamation",
+   "group": null
+  },
+  {
+   "id": "updateOwnerShare",
+   "title": "Click here to Update Owner Share on Ekhata",
+   "description": "Update the ownership share details of a property in the eKhata system.",
+   "url": "https://gbaeaasthi.karnataka.gov.in/citizen/update-OwnerShare",
+   "group": "citizen"
+  },
+  {
+   "id": "instantCompleteEkhata",
+   "title": "Instantaneous Complete eKhatha from eKhatha",
+   "description": "Enter your Property Tax ID to instantly access the complete eKhata details of your property.",
+   "url": "https://gbaeaasthi.karnataka.gov.in/citizen/instant-khata",
+   "group": "citizen"
+  },
+  {
+   "id": "officerContacts",
+   "title": "City Corp Officer Contact Numbers",
+   "description": "Find official contact details and phone numbers of City Corporation officers.",
+   "url": "https://gbaeaasthi.karnataka.gov.in/citizen/officer-contacts",
+   "group": "citizen"
+  },
+  {
+   "id": "fileObjections",
+   "title": "File Objections On Final eKhata",
+   "description": "Submit objections regarding your Final e-Khata.",
+   "url": "https://gbaeaasthi.karnataka.gov.in/citizen/ekhata-automatic-mutations",
+   "group": "citizen"
+  },
+  {
+   "id": "eswathuUpdateEkyc",
+   "title": "Click here to Update Ekyc For E-Swathu Owners",
+   "description": "Update your Aadhaar-based eKYC details for E-Swathu property ownership verification.",
+   "url": "https://gbaeaasthi.karnataka.gov.in/citizen/eswathu-update-ekyc",
+   "group": null
+  },
+  {
+   "id": "aadhaarSeeding",
+   "title": "Aadhaar Seeding",
+   "description": "Link the Aadhaar of every owner of your Final eKhata using ePID, mobile OTP and Aadhaar eKYC.",
+   "url": "https://gbaeaasthi.karnataka.gov.in/citizen/aadhaar-seeding",
+   "group": "citizen"
+  },
+  {
+   "id": "kaveri",
+   "title": "Kaveri",
+   "description": "Go to the Kaveri property registration portal.",
+   "url": "https://kaveri.karnataka.gov.in/",
+   "group": "links"
+  },
+  {
+   "id": "bhoomi",
+   "title": "Bhoomi",
+   "description": "Access the Bhoomi land records system.",
+   "url": "https://landrecords.karnataka.gov.in/service2/RTC.aspx",
+   "group": "links"
+  },
+  {
+   "id": "dms",
+   "title": "Documents Management System",
+   "description": "View Documents details in the dms system.",
+   "url": "https://dms.bbmpgov.in/ddmspublic/",
+   "group": "links"
+  },
+  {
+   "id": "propertyTax",
+   "title": "Property Tax",
+   "description": "Pay and manage property tax online.",
+   "url": "https://bbmptax.karnataka.gov.in/",
+   "group": "links"
+  },
+  {
+   "id": "bangaloreOne",
+   "title": "Bangalore-One Center",
+   "description": "Locate and use Bangalore-One service centers.",
+   "url": "https://www.karnatakaone.gov.in/Info/Public/BangaloreOne",
+   "group": "links"
+  },
+  {
+   "id": "howToGetFinalEkhata",
+   "title": "How to get Final eKhata?",
+   "description": "Understand the complete process flow of services.",
+   "url": "https://gbaeaasthi.karnataka.gov.in/citizen/video-tutorials",
+   "group": null
+  },
+  {
+   "id": "janasevaka",
+   "title": "Janasevaka",
+   "description": "Janasevaka",
+   "url": "https://janasevaka.karnataka.gov.in/",
+   "group": "links"
+  },
+  {
+   "id": "ekhataVerification",
+   "title": "eKhata Verification",
+   "description": "Verify the details of FORM A or FORM B online.",
+   "url": "https://gbaeaasthi.karnataka.gov.in/citizen/ekhata-verification",
+   "group": "verification"
+  },
+  {
+   "id": "propertyRegistrability",
+   "title": "Verify Whether the Property can be Registered",
+   "description": "Check whether a property is eligible for registration.",
+   "url": "https://gbaeaasthi.karnataka.gov.in/citizen/property-registrability",
+   "group": "verification"
+  },
+  {
+   "id": "reportsDashboard",
+   "title": "Reports Dashboard",
+   "description": "Access the main dashboard for all reports.",
+   "url": "https://gbaeaasthi.karnataka.gov.in/citizen/reports",
+   "group": "reports"
+  },
+  {
+   "id": "eswathuDraftReport",
+   "title": "eSwathu Draft Report",
+   "description": "Download and view eSwathu draft reports.",
+   "url": "https://gbaeaasthi.karnataka.gov.in#",
+   "group": "reports"
+  },
+  {
+   "id": "pendencyReports",
+   "title": "EKhata - Pendancy Reports",
+   "description": "View pending applications by City Corporation, Zone, Division, Sub-Division and Ward.",
+   "url": "https://gbaeaasthi.karnataka.gov.in/citizen/reports?tab=pendency",
+   "group": "reports"
+  },
+  {
+   "id": "bToAConsolidatedReport",
+   "title": "BtoA Khata & Single Plot Approval(NewKhata) Reports",
+   "description": "Click here to see BtoA Khata & Single Plot Approval(NewKhata) Corporation and Zone wise Reports",
+   "url": "https://bbmp.karnataka.gov.in/btoaConsolidatedReport/ApplicationDetails",
+   "group": "reports"
+  }
+ ],
+ "final_ekhata_documents": {
+  "docRegisteredDeed": "Registered Deed",
+  "docEkycAadhaar": "eKYC based on Aadhaar",
+  "docSasTaxAppNumber": "SAS Property Tax Application Number",
+  "docProveAKhata": "Documents to prove A-Khata",
+  "docEncumbranceCertificate": "Encumbrance Certificate (needed only when immediate sale/transfer is planned)",
+  "draftEkhataHasBeenIssued": "Draft eKhata has been issued as per existing BBMP Property Tax Register.",
+  "citizenCanFileObjectionNot": "Citizen can file Objection not to issue Final eKhata as well on any property.",
+  "loginUsingMobileOtpTo": "Login using mobile & OTP to see & download Draft eKhata of any/your property."
+ }
+}

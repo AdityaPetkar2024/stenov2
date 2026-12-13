@@ -46,7 +46,11 @@ CORS_ORIGINS = os.getenv("STENO_CORS_ORIGINS", "*").split(",")
 # Officer login: the officer desk (/admin) opens only with this PIN. Unset = officer login is switched off.
 OFFICER_PIN = os.getenv("STENO_OFFICER_PIN", "")  # central login: every department
 # Department logins: an officer who signs in with a department's PIN sees and acts on that department only.
-DEPARTMENTS = {"electricity": "Electricity · BESCOM", "ration": "Food & Civil Supplies · Ration"}
+DEPARTMENTS = {
+    "electricity": "Electricity · BESCOM",
+    "ration": "Food & Civil Supplies · Ration",
+    "khata": "Property e-Khata · GBA / BBMP",
+}
 DEPARTMENT_PINS = {d: os.getenv(f"STENO_OFFICER_PIN_{d.upper()}", "") for d in DEPARTMENTS}
 TOKEN_DAYS = int(os.getenv("STENO_TOKEN_DAYS", "30"))
 

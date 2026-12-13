@@ -1,0 +1,517 @@
+{
+ "id": "gba_ekhata_offices",
+ "title": "GBA / BBMP e-Khata Helpline, City Corporations & ARO Ward Directory",
+ "issuing_authority": "Greater Bengaluru Authority (GBA) / Bengaluru City Corporations",
+ "jurisdiction": "karnataka",
+ "department": "khata",
+ "effective_from": "2026-12-13",
+ "effective_until": null,
+ "source_url": "https://gbaeaasthi.karnataka.gov.in/citizen/officer-contacts",
+ "verified_at": "2026-12-13",
+ "chunks": [
+  {
+   "id": "gba_ekhata_helpline",
+   "parent_section_id": null,
+   "section_ref": "GBA e-Khata Helpline & Head Office",
+   "heading": "GBA e-Khata Helpline, Email and Revenue Head Office",
+   "content": "GBA (Greater Bengaluru Authority / erstwhile BBMP) e-Khata official helpline number is 9480683695. Head office: Joint Commissioner of Revenue, NR Square, Bengaluru City Corporations, Bengaluru. Official email: dcrev@bbmp.gov.in. Portal: https://gbaeaasthi.karnataka.gov.in."
+  },
+  {
+   "id": "gba_corp_central_city_corporation",
+   "parent_section_id": null,
+   "section_ref": "GBA Revenue Officers: Central City Corporation",
+   "heading": "Revenue & Zonal Officers for Central City Corporation",
+   "content": "Central City Corporation official revenue and zonal contacts for e-Khata: Commissioner: Sri. Jagadeesha G I.A.S., Phone: 9480685577, Email: commissionerbccc@gmail.com; Additional Commissioner (Development): Sri Venkatachalapthy R, IAS, Phone: 9513322144, Email: adcdevelopmentbccc@gmail.com; Additional Commissioner (Revenue): Sri. Ranganath K, K.A.S., Phone: 9620630581, Email: bcccjccvr@gmail.com; Joint Commissioner (ZONE-1): Sri. Ranganath K, K.A.S., Phone: 9480685619; Chief Engineer (ZONE-1): Sri. Vijayakumar Haridas, Phone: 9480683059; Deputy Commissioner (Revenue) (ZONE-1): Sri. Abdul Rub, Phone: 9945286379, Email: dceastbbmp@gmail.com; Joint Commissioner (ZONE-2): Sri. Hemanth Sharan, K.M.A.S., Phone: 9845816773, Email: bcccjcgdn@gmail.com; Chief Engineer (ZONE-2): Sri. Vijayakumar Haridas, Phone: 9480683059; Deputy Commissioner (Revenue) (ZONE-2): Sri. Shrinivas, Phone: 9480685197, Email: dceastbbmp@gmail.com."
+  },
+  {
+   "id": "gba_corp_east_city_corporation",
+   "parent_section_id": null,
+   "section_ref": "GBA Revenue Officers: East City Corporation",
+   "heading": "Revenue & Zonal Officers for East City Corporation",
+   "content": "East City Corporation official revenue and zonal contacts for e-Khata: Commissioner: Sri. Ramesh D S, I.A.S., Phone: 9480683901, Email: commissioner.becc@gmail.com; Additional Commissioner (Development): Sri. Lokhande Snehal Sudhakar, I.A.S., Phone: 9480683831, Email: acdbecc@gmail.com; Additional Commissioner (Revenue): Dr. Prajna Ammembala, K.A.S., Phone: 8050899833, Email: adcrbecc@gmail.com; Joint Commissioner (ZONE-1): Dr. Dakshayini, K.A.S., Phone: 9845925372, Email: bbmpjcmahadevapura@gmail.com; Chief Engineer (ZONE-1): Sri. M Lokesh, Phone: 9480683176; Deputy Commissioner (Revenue) (ZONE-1): Sri. Shashikumar, Phone: 9740860806, Email: bbmp.dcmdpura@gmail.com; Joint Commissioner (ZONE-2): Smt. Sudha, K.A.S., Phone: 9901575664, Email: jckrpuram@gmail.com; Chief Engineer (ZONE-2): Sri. M Krishnamurthy, Phone: 9480683822; Deputy Commissioner (Revenue) (ZONE-2): Sri. Shashikumar, Phone: 9740860806, Email: dckrpuram.becc@gmail.com."
+  },
+  {
+   "id": "gba_corp_north_city_corporation",
+   "parent_section_id": null,
+   "section_ref": "GBA Revenue Officers: North City Corporation",
+   "heading": "Revenue & Zonal Officers for North City Corporation",
+   "content": "North City Corporation official revenue and zonal contacts for e-Khata: Commissioner: Sri. Pommala Sunil Kumar, I.A.S., Phone: 9480684949, Email: bengalurunorthcitycorporation@gmail.com; Additional Commissioner (Development): Smt. Latha R, I.A.S., Phone: 9845200485, Email: additionalcommissionerbncc@gmail.com; Additional Commissioner (Revenue): I/C Smt. K R Pallavi, K.M.A.S., Phone: 9591860887, Email: addlcomm.rev.bncc@gmail.com; Joint Commissioner (ZONE-1): Sri. Mohammed Naeem Momin, K.A.S., Phone: 9620757186, Email: jcyel.bbmp@gmail.com; Chief Engineer (ZONE-1): Dr. B G Raghavendra Prasad, Phone: 9110289696; Deputy Commissioner (Revenue) (ZONE-1): Sri. Amaregowda Patil, Phone: 8867488804, Email: dcyel.bbmp@gmail.com; Joint Commissioner (ZONE-2): Smt. K R Pallavi, K.M.A.S., Phone: 9480685855, Email: jcdasarahalli1@gmail.com; Chief Engineer (ZONE-2): Smt. Yamuna, Phone: 9480683126; Deputy Commissioner (Revenue) (ZONE-2): Smt. Mangala Gowri, Phone: 8095743299, Email: dcdasarahalli1@gmail.com."
+  },
+  {
+   "id": "gba_corp_south_city_corporation",
+   "parent_section_id": null,
+   "section_ref": "GBA Revenue Officers: South City Corporation",
+   "heading": "Revenue & Zonal Officers for South City Corporation",
+   "content": "South City Corporation official revenue and zonal contacts for e-Khata: Commissioner: Sri. K N Ramesh, I.A.S., Phone: 9972769549, Email: comm.south.gba@gmail.com; Additional Commissioner (Development): Sri. Naveen Kumar Raju S, IAS, Phone: 9187232732, Email: gbaadditionalcommissionersouth@gmail.com; Additional Commissioner (Revenue): Sri. Rachappa, K.A.S., Phone: 9187232733, Email: addl.comm.rev.bscc@gmail.com; Joint Commissioner (ZONE-1): Smt. Madhu N.N, K.A.S., Phone: 9480683969, Email: bbmpacs@gmail.com; Chief Engineer (ZONE-1): Sri. Basavaraj Kabade, Phone: 9480683040; Deputy Commissioner (Revenue) (ZONE-1): Smt. Gagana, Phone: 9916536036, Email: dcsouth.bbmp@gmail.com; Joint Commissioner (ZONE-2): Sri. Satish Babu, K.A.S., Phone: 8762716711, Email: report.jcbom@rediffmail.com; Chief Engineer (ZONE-2): Sri. K V Ravi, Phone: 9480683818; Deputy Commissioner (Revenue) (ZONE-2): Sri. D K Babu, Phone: 9480684353."
+  },
+  {
+   "id": "gba_corp_west_city_corporation",
+   "parent_section_id": null,
+   "section_ref": "GBA Revenue Officers: West City Corporation",
+   "heading": "Revenue & Zonal Officers for West City Corporation",
+   "content": "West City Corporation official revenue and zonal contacts for e-Khata: Commissioner: Dr. Rajendra K V, I.A.S., Phone: 9972246800, Email: commissioner.bwcc@gmail.com; Additional Commissioner (Development): Smt. Kavitha Rajaram, K.A.S., Phone: 9844120212, Email: addl.commbwcc2025@gmail.com; Additional Commissioner (Revenue): Smt. Kavitha Rajaram, K.A.S., Phone: 9844120212, Email: addl.commbwcc2025@gmail.com; Joint Commissioner (ZONE-1): Smt. Arathi Anand, K.A.S., Phone: 9480683192, Email: jcrrnagar@gmail.com; Chief Engineer (ZONE-1): Sri. Svayamprabha, Phone: 9480685321; Deputy Commissioner (Revenue) (ZONE-1): Shankarappa Vanikyala, Phone: 9972589798, Email: dcrrnagarzone01@gmail.com; Joint Commissioner (ZONE-2): Sri. Sangappa, K.A.S., Phone: 9902602220, Email: report.jcwest@gmail.com; Chief Engineer (ZONE-2): I/C Sri. Basavaraj Kabade, Phone: 9480683040; Deputy Commissioner (Revenue) (ZONE-2): Sri. Manjunatha Swamy L, Phone: 9480683467, Email: bbmp.dcwest@gmail.com."
+  },
+  {
+   "id": "gba_aro_1_bommanahalli_arakere",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: ARAKERE (Bommanahalli Zone)",
+   "heading": "Assistant Revenue Officer (ARO) ARAKERE, Bommanahalli Zone",
+   "content": "Assistant Revenue Officer (ARO) office ARAKERE in Bommanahalli Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 186 (Jaraganahalli), Ward 187 (Puttenahalli), Ward 193 (Arakere)."
+  },
+  {
+   "id": "gba_aro_2_bommanahalli_b_t_m_layout",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: B.T.M.LAYOUT (Bommanahalli Zone)",
+   "heading": "Assistant Revenue Officer (ARO) B.T.M.LAYOUT, Bommanahalli Zone",
+   "content": "Assistant Revenue Officer (ARO) office B.T.M.LAYOUT in Bommanahalli Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 146 (Lakkasandra), Ward 152 (Sudduguntepalya), Ward 172 (Madiwala), Ward 176 (BTM Layout)."
+  },
+  {
+   "id": "gba_aro_3_bommanahalli_bommanahalli",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: BOMMANAHALLI (Bommanahalli Zone)",
+   "heading": "Assistant Revenue Officer (ARO) BOMMANAHALLI, Bommanahalli Zone",
+   "content": "Assistant Revenue Officer (ARO) office BOMMANAHALLI in Bommanahalli Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 175 (Bommanahalli), Ward 188 (Bilekahalli), Ward 189 (Hongasandra)."
+  },
+  {
+   "id": "gba_aro_4_bommanahalli_hsr_layout",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: HSR LAYOUT (Bommanahalli Zone)",
+   "heading": "Assistant Revenue Officer (ARO) HSR LAYOUT, Bommanahalli Zone",
+   "content": "Assistant Revenue Officer (ARO) office HSR LAYOUT in Bommanahalli Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 174 (HSR Layout), Ward 190 (Mangammanapalya)."
+  },
+  {
+   "id": "gba_aro_5_bommanahalli_koramangala",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: KORAMANGALA (Bommanahalli Zone)",
+   "heading": "Assistant Revenue Officer (ARO) KORAMANGALA, Bommanahalli Zone",
+   "content": "Assistant Revenue Officer (ARO) office KORAMANGALA in Bommanahalli Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 147 (Adugodi), Ward 148 (Ejipura), Ward 151 (Koramangala), Ward 173 (Jakkasandra)."
+  },
+  {
+   "id": "gba_aro_6_byatarayanapura_byatarayanpura",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: BYATARAYANPURA (Byatarayanapura Zone)",
+   "heading": "Assistant Revenue Officer (ARO) BYATARAYANPURA, Byatarayanapura Zone",
+   "content": "Assistant Revenue Officer (ARO) office BYATARAYANPURA in Byatarayanapura Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 5 (Jakkur), Ward 6 (Thanisandra)."
+  },
+  {
+   "id": "gba_aro_7_byatarayanapura_h_b_r_layout",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: H.B.R.LAYOUT (Byatarayanapura Zone)",
+   "heading": "Assistant Revenue Officer (ARO) H.B.R.LAYOUT, Byatarayanapura Zone",
+   "content": "Assistant Revenue Officer (ARO) office H.B.R.LAYOUT in Byatarayanapura Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 23 (Nagavara), Ward 24 (HBR Layout), Ward 29 (Kacharakanahalli), Ward 30 (Kadugondanahalli)."
+  },
+  {
+   "id": "gba_aro_8_byatarayanapura_k_g_halli",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: K.G. HALLI (Byatarayanapura Zone)",
+   "heading": "Assistant Revenue Officer (ARO) K.G. HALLI, Byatarayanapura Zone",
+   "content": "Assistant Revenue Officer (ARO) office K.G. HALLI in Byatarayanapura Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 31 (Kushalnagar), Ward 32 (Kavalbyrasandra), Ward 48 (Muneshwaranagar), Ward 60 (Sagayapuram)."
+  },
+  {
+   "id": "gba_aro_9_byatarayanapura_kodigehalli",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: KODIGEHALLI (Byatarayanapura Zone)",
+   "heading": "Assistant Revenue Officer (ARO) KODIGEHALLI, Byatarayanapura Zone",
+   "content": "Assistant Revenue Officer (ARO) office KODIGEHALLI in Byatarayanapura Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 7 (Byatarayanapura), Ward 8 (Kodigehalli)."
+  },
+  {
+   "id": "gba_aro_10_byatarayanapura_maruthisevanagar",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: MARUTHISEVANAGAR (Byatarayanapura Zone)",
+   "heading": "Assistant Revenue Officer (ARO) MARUTHISEVANAGAR, Byatarayanapura Zone",
+   "content": "Assistant Revenue Officer (ARO) office MARUTHISEVANAGAR in Byatarayanapura Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 27 (Banasawadi), Ward 28 (Kammanahalli), Ward 49 (Lingarajapura), Ward 59 (Maruthiseva Nagar)."
+  },
+  {
+   "id": "gba_aro_11_byatarayanapura_pulikeshinagar",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: PULIKESHINAGAR (Byatarayanapura Zone)",
+   "heading": "Assistant Revenue Officer (ARO) PULIKESHINAGAR, Byatarayanapura Zone",
+   "content": "Assistant Revenue Officer (ARO) office PULIKESHINAGAR in Byatarayanapura Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 47 (Devarajeevanahalli), Ward 61 (S.K. Garden), Ward 78 (Pulikeshinagar)."
+  },
+  {
+   "id": "gba_aro_12_byatarayanapura_vidyaranyapura",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: VIDYARANYAPURA (Byatarayanapura Zone)",
+   "heading": "Assistant Revenue Officer (ARO) VIDYARANYAPURA, Byatarayanapura Zone",
+   "content": "Assistant Revenue Officer (ARO) office VIDYARANYAPURA in Byatarayanapura Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 9 (Vidyaranyapura), Ward 10 (Doddabommasandra), Ward 11 (Kuvempunagar)."
+  },
+  {
+   "id": "gba_aro_13_c_v_raman_nagar_c_v_raman_nagar",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: C.V.RAMAN NAGAR (C V Raman Nagar Zone)",
+   "heading": "Assistant Revenue Officer (ARO) C.V.RAMAN NAGAR, C V Raman Nagar Zone",
+   "content": "Assistant Revenue Officer (ARO) office C.V.RAMAN NAGAR in C V Raman Nagar Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 50 (Benniganahalli), Ward 57 (C.V. Ramannagar), Ward 58 (Hosathippasandra), Ward 79 (Sarvagnanagar)."
+  },
+  {
+   "id": "gba_aro_14_c_v_raman_nagar_domlur",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: DOMLUR (C V Raman Nagar Zone)",
+   "heading": "Assistant Revenue Officer (ARO) DOMLUR, C V Raman Nagar Zone",
+   "content": "Assistant Revenue Officer (ARO) office DOMLUR in C V Raman Nagar Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 89 (Jogupalya), Ward 112 (Domlur), Ward 114 (Agaram), Ward 115 (Vannarpet)."
+  },
+  {
+   "id": "gba_aro_15_c_v_raman_nagar_jeevanbhimanagar",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: JEEVANBHIMANAGAR (C V Raman Nagar Zone)",
+   "heading": "Assistant Revenue Officer (ARO) JEEVANBHIMANAGAR, C V Raman Nagar Zone",
+   "content": "Assistant Revenue Officer (ARO) office JEEVANBHIMANAGAR in C V Raman Nagar Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 80 (Hoysalanagar), Ward 88 (Jeevanbhimanagar), Ward 113 (Konena Agrahara)."
+  },
+  {
+   "id": "gba_aro_16_c_v_raman_nagar_shanthinagar",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: SHANTHINAGAR (C V Raman Nagar Zone)",
+   "heading": "Assistant Revenue Officer (ARO) SHANTHINAGAR, C V Raman Nagar Zone",
+   "content": "Assistant Revenue Officer (ARO) office SHANTHINAGAR in C V Raman Nagar Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 111 (Shanthala Nagar), Ward 116 (Neelasandra), Ward 117 (Shanthinagar)."
+  },
+  {
+   "id": "gba_aro_17_gandhinagar_chamarajpet",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: CHAMARAJPET (Gandhinagar Zone)",
+   "heading": "Assistant Revenue Officer (ARO) CHAMARAJPET, Gandhinagar Zone",
+   "content": "Assistant Revenue Officer (ARO) office CHAMARAJPET in Gandhinagar Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 139 (K.R. Market), Ward 140 (Chamrajpet), Ward 141 (Azadnagar)."
+  },
+  {
+   "id": "gba_aro_18_gandhinagar_chickpet",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: CHICKPET (Gandhinagar Zone)",
+   "heading": "Assistant Revenue Officer (ARO) CHICKPET, Gandhinagar Zone",
+   "content": "Assistant Revenue Officer (ARO) office CHICKPET in Gandhinagar Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 109 (Chikpet), Ward 120 (Cottonpet), Ward 121 (Binnypet)."
+  },
+  {
+   "id": "gba_aro_19_gandhinagar_gandhinagar",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: GANDHINAGAR (Gandhinagar Zone)",
+   "heading": "Assistant Revenue Officer (ARO) GANDHINAGAR, Gandhinagar Zone",
+   "content": "Assistant Revenue Officer (ARO) office GANDHINAGAR in Gandhinagar Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 77 (Dattathreya Temple), Ward 94 (Gandhinagar), Ward 95 (Subhashnagar), Ward 96 (Okalipuram)."
+  },
+  {
+   "id": "gba_aro_20_gandhinagar_hombegowda_nagar",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: HOMBEGOWDA NAGAR (Gandhinagar Zone)",
+   "heading": "Assistant Revenue Officer (ARO) HOMBEGOWDA NAGAR, Gandhinagar Zone",
+   "content": "Assistant Revenue Officer (ARO) office HOMBEGOWDA NAGAR in Gandhinagar Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 144 (Siddapura), Ward 145 (Hombegowdanagar), Ward 153 (Jayanagar)."
+  },
+  {
+   "id": "gba_aro_21_gandhinagar_jagajeevanram_nagar",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: JAGAJEEVANRAM NAGAR (Gandhinagar Zone)",
+   "heading": "Assistant Revenue Officer (ARO) JAGAJEEVANRAM NAGAR, Gandhinagar Zone",
+   "content": "Assistant Revenue Officer (ARO) office JAGAJEEVANRAM NAGAR in Gandhinagar Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 135 (Padarayanapura), Ward 136 (Jagareevanram Nagar), Ward 137 (Rayapuram), Ward 138 (Chalavadipalya)."
+  },
+  {
+   "id": "gba_aro_22_gandhinagar_kempegowda_nagar",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: KEMPEGOWDA NAGAR (Gandhinagar Zone)",
+   "heading": "Assistant Revenue Officer (ARO) KEMPEGOWDA NAGAR, Gandhinagar Zone",
+   "content": "Assistant Revenue Officer (ARO) office KEMPEGOWDA NAGAR in Gandhinagar Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 118 (Sudham Nagara), Ward 119 (Dharmaraya Swamy Temple Ward), Ward 142 (Sunkenahalli), Ward 143 (Vishveshwarapuram)."
+  },
+  {
+   "id": "gba_aro_23_gandhinagar_shivajinagar",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: SHIVAJINAGAR (Gandhinagar Zone)",
+   "heading": "Assistant Revenue Officer (ARO) SHIVAJINAGAR, Gandhinagar Zone",
+   "content": "Assistant Revenue Officer (ARO) office SHIVAJINAGAR in Gandhinagar Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 90 (Ulsoor), Ward 91 (Bharathinagar), Ward 92 (Shivajinagar)."
+  },
+  {
+   "id": "gba_aro_24_gandhinagar_vasanthanagar",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: VASANTHANAGAR (Gandhinagar Zone)",
+   "heading": "Assistant Revenue Officer (ARO) VASANTHANAGAR, Gandhinagar Zone",
+   "content": "Assistant Revenue Officer (ARO) office VASANTHANAGAR in Gandhinagar Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 62 (Ramaswamy palya), Ward 63 (Jayamahal), Ward 93 (Vasanthnagar), Ward 110 (Sampangiramnagar)."
+  },
+  {
+   "id": "gba_aro_25_jayanagar_anjanapura",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: ANJANAPURA (Jayanagar Zone)",
+   "heading": "Assistant Revenue Officer (ARO) ANJANAPURA, Jayanagar Zone",
+   "content": "Assistant Revenue Officer (ARO) office ANJANAPURA in Jayanagar Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 194 (Gottigere), Ward 196 (Anjanapura)."
+  },
+  {
+   "id": "gba_aro_26_jayanagar_banashnkari",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: BANASHNKARI (Jayanagar Zone)",
+   "heading": "Assistant Revenue Officer (ARO) BANASHNKARI, Jayanagar Zone",
+   "content": "Assistant Revenue Officer (ARO) office BANASHNKARI in Jayanagar Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 180 (Banashankari Temple Ward)."
+  },
+  {
+   "id": "gba_aro_27_jayanagar_begur",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: BEGUR (Jayanagar Zone)",
+   "heading": "Assistant Revenue Officer (ARO) BEGUR, Jayanagar Zone",
+   "content": "Assistant Revenue Officer (ARO) office BEGUR in Jayanagar Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 191 (Singasandra), Ward 192 (Begur)."
+  },
+  {
+   "id": "gba_aro_28_jayanagar_j_p_nagar",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: J.P. NAGAR (Jayanagar Zone)",
+   "heading": "Assistant Revenue Officer (ARO) J.P. NAGAR, Jayanagar Zone",
+   "content": "Assistant Revenue Officer (ARO) office J.P. NAGAR in Jayanagar Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 177 (J.P.Nagar), Ward 178 (Sarakki), Ward 179 (Shakambarinagar)."
+  },
+  {
+   "id": "gba_aro_29_jayanagar_jayanagar",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: JAYANAGAR (Jayanagar Zone)",
+   "heading": "Assistant Revenue Officer (ARO) JAYANAGAR, Jayanagar Zone",
+   "content": "Assistant Revenue Officer (ARO) office JAYANAGAR in Jayanagar Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 168 (Pattabhiramnagar), Ward 169 (Byrasandra), Ward 170 (Jayanagar East), Ward 171 (Gurappanapalya)."
+  },
+  {
+   "id": "gba_aro_30_jayanagar_padmanabhanagar",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: PADMANABHANAGAR (Jayanagar Zone)",
+   "heading": "Assistant Revenue Officer (ARO) PADMANABHANAGAR, Jayanagar Zone",
+   "content": "Assistant Revenue Officer (ARO) office PADMANABHANAGAR in Jayanagar Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 181 (Kumaraswamylayout), Ward 182 (Padmanabhanagar)."
+  },
+  {
+   "id": "gba_aro_31_jayanagar_uttarahalli",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: UTTARAHALLI (Jayanagar Zone)",
+   "heading": "Assistant Revenue Officer (ARO) UTTARAHALLI, Jayanagar Zone",
+   "content": "Assistant Revenue Officer (ARO) office UTTARAHALLI in Jayanagar Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 184 (Uttarahalli), Ward 197 (Vasanthapura)."
+  },
+  {
+   "id": "gba_aro_32_jayanagar_yelachenahalli",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: YELACHENAHALLI (Jayanagar Zone)",
+   "heading": "Assistant Revenue Officer (ARO) YELACHENAHALLI, Jayanagar Zone",
+   "content": "Assistant Revenue Officer (ARO) office YELACHENAHALLI in Jayanagar Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 185 (Yelachenahalli), Ward 195 (Konanakunte)."
+  },
+  {
+   "id": "gba_aro_33_k_r_pura_hal_airport",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: HAL AIRPORT (K R Pura Zone)",
+   "heading": "Assistant Revenue Officer (ARO) HAL AIRPORT, K R Pura Zone",
+   "content": "Assistant Revenue Officer (ARO) office HAL AIRPORT in K R Pura Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 56 (A. Narayanapura), Ward 81 (Vignananagar), Ward 87 (HAL Airport)."
+  },
+  {
+   "id": "gba_aro_34_k_r_pura_horamavu",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: HORAMAVU (K R Pura Zone)",
+   "heading": "Assistant Revenue Officer (ARO) HORAMAVU, K R Pura Zone",
+   "content": "Assistant Revenue Officer (ARO) office HORAMAVU in K R Pura Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 25 (Horamavu), Ward 26 (Ramamurthynagar), Ward 51 (Vijinapura)."
+  },
+  {
+   "id": "gba_aro_35_k_r_pura_k_r_puram",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: K.R.PURAM (K R Pura Zone)",
+   "heading": "Assistant Revenue Officer (ARO) K.R.PURAM, K R Pura Zone",
+   "content": "Assistant Revenue Officer (ARO) office K.R.PURAM in K R Pura Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 52 (K.R.Puram), Ward 53 (Basavanapura), Ward 55 (Devasandra)."
+  },
+  {
+   "id": "gba_aro_36_mahadevapura_hoodi",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: HOODI (Mahadevapura Zone)",
+   "heading": "Assistant Revenue Officer (ARO) HOODI, Mahadevapura Zone",
+   "content": "Assistant Revenue Officer (ARO) office HOODI in Mahadevapura Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 54 (Hoodi), Ward 82 (Garudacharpalya), Ward 85 (Doddanekkundi)."
+  },
+  {
+   "id": "gba_aro_37_mahadevapura_marath_halli",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: MARATH HALLI (Mahadevapura Zone)",
+   "heading": "Assistant Revenue Officer (ARO) MARATH HALLI, Mahadevapura Zone",
+   "content": "Assistant Revenue Officer (ARO) office MARATH HALLI in Mahadevapura Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 86 (Marathalli), Ward 150 (Bellandur)."
+  },
+  {
+   "id": "gba_aro_38_mahadevapura_white_field",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: WHITE FIELD (Mahadevapura Zone)",
+   "heading": "Assistant Revenue Officer (ARO) WHITE FIELD, Mahadevapura Zone",
+   "content": "Assistant Revenue Officer (ARO) office WHITE FIELD in Mahadevapura Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 83 (Kadugodi), Ward 84 (Hagadooru), Ward 149 (Varthur)."
+  },
+  {
+   "id": "gba_aro_39_malleshwaram_banashnkari",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: BANASHNKARI (Malleshwaram Zone)",
+   "heading": "Assistant Revenue Officer (ARO) BANASHNKARI, Malleshwaram Zone",
+   "content": "Assistant Revenue Officer (ARO) office BANASHNKARI in Malleshwaram Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 165 (Ganeshmandira Ward), Ward 166 (Karisandra), Ward 167 (Yadiyuru)."
+  },
+  {
+   "id": "gba_aro_40_malleshwaram_basavanagudi",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: BASAVANAGUDI (Malleshwaram Zone)",
+   "heading": "Assistant Revenue Officer (ARO) BASAVANAGUDI, Malleshwaram Zone",
+   "content": "Assistant Revenue Officer (ARO) office BASAVANAGUDI in Malleshwaram Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 154 (Basavanagudi), Ward 155 (Hanumanthanagar), Ward 164 (Vidyapeetha Ward)."
+  },
+  {
+   "id": "gba_aro_41_malleshwaram_chandralayout",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: CHANDRALAYOUT (Malleshwaram Zone)",
+   "heading": "Assistant Revenue Officer (ARO) CHANDRALAYOUT, Malleshwaram Zone",
+   "content": "Assistant Revenue Officer (ARO) office CHANDRALAYOUT in Malleshwaram Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 126 (Maruthi Mandira Ward), Ward 127 (Moodalapalya), Ward 128 (Nagarabhavi), Ward 131 (Nayandanahalli)."
+  },
+  {
+   "id": "gba_aro_42_malleshwaram_gali_anjaneyaswamy_temple",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: GALI ANJANEYASWAMY TEMPLE (Malleshwaram Zone)",
+   "heading": "Assistant Revenue Officer (ARO) GALI ANJANEYASWAMY TEMPLE, Malleshwaram Zone",
+   "content": "Assistant Revenue Officer (ARO) office GALI ANJANEYASWAMY TEMPLE in Malleshwaram Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 132 (Attiguppe), Ward 133 (Hampinagar), Ward 157 (Gali Anjaneya swamy Temple Ward), Ward 158 (Deepanjali Nagar)."
+  },
+  {
+   "id": "gba_aro_43_malleshwaram_girinagar",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: GIRINAGAR (Malleshwaram Zone)",
+   "heading": "Assistant Revenue Officer (ARO) GIRINAGAR, Malleshwaram Zone",
+   "content": "Assistant Revenue Officer (ARO) office GIRINAGAR in Malleshwaram Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 156 (Srinagar), Ward 162 (Girinagar), Ward 163 (Katriguppe)."
+  },
+  {
+   "id": "gba_aro_44_malleshwaram_govindaraj_nagar",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: GOVINDARAJ NAGAR (Malleshwaram Zone)",
+   "heading": "Assistant Revenue Officer (ARO) GOVINDARAJ NAGAR, Malleshwaram Zone",
+   "content": "Assistant Revenue Officer (ARO) office GOVINDARAJ NAGAR in Malleshwaram Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 103 (Kaveripura), Ward 104 (Govindrajnagara), Ward 105 (Agrahara Dasarahalli), Ward 106 (Dr. Rajkumar Ward), Ward 125 (Marenahalli)."
+  },
+  {
+   "id": "gba_aro_45_malleshwaram_malleshwaram",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: MALLESHWARAM (Malleshwaram Zone)",
+   "heading": "Assistant Revenue Officer (ARO) MALLESHWARAM, Malleshwaram Zone",
+   "content": "Assistant Revenue Officer (ARO) office MALLESHWARAM in Malleshwaram Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 64 (Rajmahal), Ward 65 (Kadumalleshwara), Ward 66 (Subramanyanagar), Ward 76 (Gayathrinagar)."
+  },
+  {
+   "id": "gba_aro_46_malleshwaram_mathikere",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: MATHIKERE (Malleshwaram Zone)",
+   "heading": "Assistant Revenue Officer (ARO) MATHIKERE, Malleshwaram Zone",
+   "content": "Assistant Revenue Officer (ARO) office MATHIKERE in Malleshwaram Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 35 (Aramane Nagar), Ward 36 (Mathikere), Ward 45 (Malleshwaram)."
+  },
+  {
+   "id": "gba_aro_47_malleshwaram_rajajinagar",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: RAJAJINAGAR (Malleshwaram Zone)",
+   "heading": "Assistant Revenue Officer (ARO) RAJAJINAGAR, Malleshwaram Zone",
+   "content": "Assistant Revenue Officer (ARO) office RAJAJINAGAR in Malleshwaram Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 99 (Rajajinagar), Ward 100 (Basaveshwaranagar), Ward 101 (Kamakshipalya), Ward 107 (Shivanagar)."
+  },
+  {
+   "id": "gba_aro_48_malleshwaram_srirammandira",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: SRIRAMMANDIRA (Malleshwaram Zone)",
+   "heading": "Assistant Revenue Officer (ARO) SRIRAMMANDIRA, Malleshwaram Zone",
+   "content": "Assistant Revenue Officer (ARO) office SRIRAMMANDIRA in Malleshwaram Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 97 (Dayanandanagar), Ward 98 (Prakashnagar), Ward 108 (Srirammandira ward)."
+  },
+  {
+   "id": "gba_aro_49_malleshwaram_vijayanagar",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: VIJAYANAGAR (Malleshwaram Zone)",
+   "heading": "Assistant Revenue Officer (ARO) VIJAYANAGAR, Malleshwaram Zone",
+   "content": "Assistant Revenue Officer (ARO) office VIJAYANAGAR in Malleshwaram Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 122 (Kempapura Agrahara), Ward 123 (Vijaynagar), Ward 124 (Hosahalli), Ward 134 (Bapujinagar)."
+  },
+  {
+   "id": "gba_aro_50_rajarajeshwari_nagar_hegganhalli",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: HEGGANHALLI (Rajarajeshwari Nagar Zone)",
+   "heading": "Assistant Revenue Officer (ARO) HEGGANHALLI, Rajarajeshwari Nagar Zone",
+   "content": "Assistant Revenue Officer (ARO) office HEGGANHALLI in Rajarajeshwari Nagar Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 70 (Rajagopalanagar), Ward 71 (Hegganahalli)."
+  },
+  {
+   "id": "gba_aro_51_rajarajeshwari_nagar_herohalli",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: HEROHALLI (Rajarajeshwari Nagar Zone)",
+   "heading": "Assistant Revenue Officer (ARO) HEROHALLI, Rajarajeshwari Nagar Zone",
+   "content": "Assistant Revenue Officer (ARO) office HEROHALLI in Rajarajeshwari Nagar Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 40 (Doddabidarakallu), Ward 72 (Herohalli)."
+  },
+  {
+   "id": "gba_aro_52_rajarajeshwari_nagar_kengeri",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: KENGERI (Rajarajeshwari Nagar Zone)",
+   "heading": "Assistant Revenue Officer (ARO) KENGERI, Rajarajeshwari Nagar Zone",
+   "content": "Assistant Revenue Officer (ARO) office KENGERI in Rajarajeshwari Nagar Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 130 (Ullalu), Ward 159 (Kengeri), Ward 198 (Hemmigepura)."
+  },
+  {
+   "id": "gba_aro_53_rajarajeshwari_nagar_laggere",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: LAGGERE (Rajarajeshwari Nagar Zone)",
+   "heading": "Assistant Revenue Officer (ARO) LAGGERE, Rajarajeshwari Nagar Zone",
+   "content": "Assistant Revenue Officer (ARO) office LAGGERE in Rajarajeshwari Nagar Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 69 (Laggere), Ward 73 (Kottigepalya)."
+  },
+  {
+   "id": "gba_aro_54_rajarajeshwari_nagar_lakshmidevinagar",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: LAKSHMIDEVINAGAR (Rajarajeshwari Nagar Zone)",
+   "heading": "Assistant Revenue Officer (ARO) LAKSHMIDEVINAGAR, Rajarajeshwari Nagar Zone",
+   "content": "Assistant Revenue Officer (ARO) office LAKSHMIDEVINAGAR in Rajarajeshwari Nagar Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 38 (H.M.T), Ward 42 (Lakshmidevinagar)."
+  },
+  {
+   "id": "gba_aro_55_rajarajeshwari_nagar_mahalakshmi_layout",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: MAHALAKSHMI LAYOUT (Rajarajeshwari Nagar Zone)",
+   "heading": "Assistant Revenue Officer (ARO) MAHALAKSHMI LAYOUT, Rajarajeshwari Nagar Zone",
+   "content": "Assistant Revenue Officer (ARO) office MAHALAKSHMI LAYOUT in Rajarajeshwari Nagar Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 43 (Nandini Layout), Ward 44 (Marappana Palya), Ward 68 (Mahalakshmipuram), Ward 74 (Shakthiganapathi nagar)."
+  },
+  {
+   "id": "gba_aro_56_rajarajeshwari_nagar_nagapura",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: NAGAPURA (Rajarajeshwari Nagar Zone)",
+   "heading": "Assistant Revenue Officer (ARO) NAGAPURA, Rajarajeshwari Nagar Zone",
+   "content": "Assistant Revenue Officer (ARO) office NAGAPURA in Rajarajeshwari Nagar Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 67 (Nagapura), Ward 75 (Shankaramata), Ward 102 (Vrushabhavathinagar)."
+  },
+  {
+   "id": "gba_aro_57_rajarajeshwari_nagar_padmanabhanagar",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: PADMANABHANAGAR (Rajarajeshwari Nagar Zone)",
+   "heading": "Assistant Revenue Officer (ARO) PADMANABHANAGAR, Rajarajeshwari Nagar Zone",
+   "content": "Assistant Revenue Officer (ARO) office PADMANABHANAGAR in Rajarajeshwari Nagar Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 161 (Hosakerehalli), Ward 183 (Chikkallasandra)."
+  },
+  {
+   "id": "gba_aro_58_rajarajeshwari_nagar_peenya_industrial_area",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: PEENYA INDUSTRIAL AREA (Rajarajeshwari Nagar Zone)",
+   "heading": "Assistant Revenue Officer (ARO) PEENYA INDUSTRIAL AREA, Rajarajeshwari Nagar Zone",
+   "content": "Assistant Revenue Officer (ARO) office PEENYA INDUSTRIAL AREA in Rajarajeshwari Nagar Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 39 (Chokkasandra), Ward 41 (Peenya Industrial Area)."
+  },
+  {
+   "id": "gba_aro_59_rajarajeshwari_nagar_rajarajeshwarinagar",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: RAJARAJESHWARINAGAR (Rajarajeshwari Nagar Zone)",
+   "heading": "Assistant Revenue Officer (ARO) RAJARAJESHWARINAGAR, Rajarajeshwari Nagar Zone",
+   "content": "Assistant Revenue Officer (ARO) office RAJARAJESHWARINAGAR in Rajarajeshwari Nagar Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 129 (Jnanabharathi ward), Ward 160 (Rajarajeshwarinagar)."
+  },
+  {
+   "id": "gba_aro_60_yelahanka_hebbal",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: HEBBAL (Yelahanka Zone)",
+   "heading": "Assistant Revenue Officer (ARO) HEBBAL, Yelahanka Zone",
+   "content": "Assistant Revenue Officer (ARO) office HEBBAL in Yelahanka Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 18 (Radhakrishna Temple Ward), Ward 19 (Sanjaynagar), Ward 20 (Ganganagar), Ward 21 (Hebbal)."
+  },
+  {
+   "id": "gba_aro_61_yelahanka_j_c_nagar",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: J.C. NAGAR (Yelahanka Zone)",
+   "heading": "Assistant Revenue Officer (ARO) J.C. NAGAR, Yelahanka Zone",
+   "content": "Assistant Revenue Officer (ARO) office J.C. NAGAR in Yelahanka Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 22 (Vishwanatha Nagenahalli), Ward 33 (Manorayanapalya), Ward 34 (Gangenahalli), Ward 46 (Jayachamarajendra Nagar)."
+  },
+  {
+   "id": "gba_aro_62_yelahanka_shetty_halli",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: SHETTY HALLI (Yelahanka Zone)",
+   "heading": "Assistant Revenue Officer (ARO) SHETTY HALLI, Yelahanka Zone",
+   "content": "Assistant Revenue Officer (ARO) office SHETTY HALLI in Yelahanka Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 12 (SHETTY HALLI), Ward 13 (Mallasandra)."
+  },
+  {
+   "id": "gba_aro_63_yelahanka_t_dasarahalli",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: T-DASARAHALLI (Yelahanka Zone)",
+   "heading": "Assistant Revenue Officer (ARO) T-DASARAHALLI, Yelahanka Zone",
+   "content": "Assistant Revenue Officer (ARO) office T-DASARAHALLI in Yelahanka Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 14 (Bagalagunte), Ward 15 (T. Dasarahalli)."
+  },
+  {
+   "id": "gba_aro_64_yelahanka_yelahanka",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: YELAHANKA (Yelahanka Zone)",
+   "heading": "Assistant Revenue Officer (ARO) YELAHANKA, Yelahanka Zone",
+   "content": "Assistant Revenue Officer (ARO) office YELAHANKA in Yelahanka Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 1 (Kempegowda Ward), Ward 2 (Chowdeshwari Ward)."
+  },
+  {
+   "id": "gba_aro_65_yelahanka_yelahanka_satellite_town",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: YELAHANKA SATELLITE TOWN (Yelahanka Zone)",
+   "heading": "Assistant Revenue Officer (ARO) YELAHANKA SATELLITE TOWN, Yelahanka Zone",
+   "content": "Assistant Revenue Officer (ARO) office YELAHANKA SATELLITE TOWN in Yelahanka Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 3 (Attur), Ward 4 (Yelahanka Satellite town)."
+  },
+  {
+   "id": "gba_aro_66_yelahanka_yeshwanthpura",
+   "parent_section_id": null,
+   "section_ref": "ARO Office: YESHWANTHPURA (Yelahanka Zone)",
+   "heading": "Assistant Revenue Officer (ARO) YESHWANTHPURA, Yelahanka Zone",
+   "content": "Assistant Revenue Officer (ARO) office YESHWANTHPURA in Yelahanka Zone serves the following GBA/BBMP wards for e-Khata and property tax: Ward 16 (Jalahalli), Ward 17 (J.P.Park), Ward 37 (Yeshwanthpur)."
+  }
+ ]
+}

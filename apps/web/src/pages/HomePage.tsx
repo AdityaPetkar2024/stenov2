@@ -11,11 +11,6 @@ export default function HomePage() {
   const role = activeRole()
   const start = () => (role === 'officer' ? window.location.assign('/admin') : nav(role === 'citizen' ? '/app' : '/login?as=citizen'))
   const steps = [1, 2, 3].map((i) => ({ n: i, title: t(lang, `home.step${i}`), body: t(lang, `home.step${i}_body`) }))
-  const depts = [
-    { icon: '⚡', key: 'electricity', live: true },
-    { icon: '🍚', key: 'ration', live: true },
-    { icon: '🧾', key: 'itr', live: false },
-  ]
   return (
     <div className="min-h-full">
       <SiteHeader />
@@ -61,24 +56,6 @@ export default function HomePage() {
               </li>
             ))}
           </ol>
-        </section>
-
-        <section id="departments" className="mx-auto max-w-6xl scroll-mt-20 px-4 py-10">
-          <h2 className="text-3xl font-extrabold text-ink">{t(lang, 'home.depts_title')}</h2>
-          <div className="mt-6 grid gap-4 md:grid-cols-3">
-            {depts.map((d) => (
-              <div key={d.key} className={`rounded-3xl p-6 ring-1 ring-rule ${d.live ? 'bg-sheet' : 'bg-paper-deep/60'}`}>
-                <div className="flex items-center justify-between">
-                  <span className="text-4xl" aria-hidden>{d.icon}</span>
-                  <span className={`rounded-full px-3 py-1 text-sm font-bold ${d.live ? 'bg-leaf/15 text-leaf' : 'bg-ink/10 text-ink-soft'}`}>
-                    {d.live ? t(lang, 'home.live') : t(lang, 'home.soon')}
-                  </span>
-                </div>
-                <h3 className="mt-3 text-xl font-extrabold text-stamp">{t(lang, `home.dept_${d.key}`)}</h3>
-                <p className="mt-1 text-ink-soft">{t(lang, `home.dept_${d.key}_body`)}</p>
-              </div>
-            ))}
-          </div>
         </section>
 
         <section id="rights" className="mx-auto max-w-6xl scroll-mt-20 px-4 py-10">

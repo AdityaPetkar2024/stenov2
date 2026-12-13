@@ -91,7 +91,7 @@ def _matches_query(c: dict, q: str) -> bool:
     digits = "".join(ch for ch in q if ch.isdigit())
     f = c.get("_f") or {}
     hay = " ".join(str(x or "") for x in (c.get("docket_number"), c.get("citizen_name"), f.get("account_id"),
-                                          f.get("ration_card_number"), c.get("location"), c.get("title"))).lower()
+                                          f.get("ration_card_number"), f.get("epid"), c.get("location"), c.get("title"))).lower()
     return q in hay or (len(digits) >= 4 and digits in (c.get("_phone") or ""))
 
 
@@ -204,7 +204,7 @@ def export_csv(scope: str = "all", department: Optional[str] = None, location: O
     for c in list_cases(user, scope, department, location, None, q, sort):
         f = fields_dict(c["id"])
         w.writerow({**{k: c.get(k) for k in CSV_COLS}, "complaint": c.get("card_id"),
-                    "account_or_card": f.get("account_id") or f.get("ration_card_number") or "",
+                    "account_or_card": f.get("account_id") or f.get("ration_card_number") or f.get("epid") or "",
                     "amount": f.get("disputed_amount") or ""})
     return Response("\ufeff" + buf.getvalue(), media_type="text/csv; charset=utf-8",
                     headers={"Content-Disposition": 'attachment; filename="steno-cases.csv"'})
@@ -338,6 +338,8 @@ def _voice_back(c: dict, form: dict, note: str) -> str:
         return messages.render("voice_back_connection", lang, when=form.get("released_on", ""), ref=ref, reason=reason)
     if card.startswith("ration"):
         return messages.render("voice_back_ration", lang, ref=ref, reason=reason)
+    if card.startswith(("ekhata", "khata")):
+        return messages.render("voice_back_khata", lang, ref=ref, reason=reason)
     return messages.render("voice_back_inspection", lang, ref=ref, reason=reason)
 
 

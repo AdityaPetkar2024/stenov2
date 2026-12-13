@@ -40,6 +40,11 @@ T = {
         "kn": "ನಿಮ್ಮ ಪಡಿತರ ಚೀಟಿ ಸಂಖ್ಯೆ {digits}. ಸರಿಯೇ?",
         "hi": "आपका राशन कार्ड नंबर {digits} है. क्या यह सही है?",
     },
+    "readback_epid": {
+        "en": "Your Property ePID or application number is {digits}. Is that right?",
+        "kn": "ನಿಮ್ಮ ಆಸ್ತಿ ePID ಅಥವಾ ಅರ್ಜಿ ಸಂಖ್ಯೆ {digits}. ಸರಿಯೇ?",
+        "hi": "आपका प्रॉपर्टी ePID या आवेदन नंबर {digits} है. क्या यह सही है?",
+    },
     "readback_avg": {
         "en": "Your usual monthly bill is about {amount} rupees. Is that right?",
         "kn": "ನಿಮ್ಮ ಸಾಮಾನ್ಯ ತಿಂಗಳ ಬಿಲ್ ಸುಮಾರು {amount} ರೂಪಾಯಿ. ಸರಿಯೇ?",
@@ -74,15 +79,23 @@ T = {
         "hi": "खाद्य एवं नागरिक आपूर्ति कार्यालय से अपडेट: आपकी शिकायत की जाँच हुई. संख्या {ref}. टिप्पणी: {reason}. "
               "सहमत हों तो स्वीकार, नहीं तो विवाद दबाएँ.",
     },
+    "voice_back_khata": {
+        "en": "Update from the GBA / City Corporation Revenue (ARO) office on your e-Khata complaint: {reason}. Order / e-Aasthi reference {ref}. "
+              "Press Accept if your e-Khata issue is resolved, or Dispute to escalate to the Deputy Commissioner (Revenue).",
+        "kn": "ನಿಮ್ಮ ಇ-ಖಾತಾ ದೂರಿನ ಬಗ್ಗೆ ಜಿಬಿಎ / ನಗರ ಪಾಲಿಕೆ ಕಂದಾಯ (ARO) ಕಚೇರಿಯಿಂದ ಮಾಹಿತಿ: {reason}. ಆದೇಶ / ಇ-ಆಸ್ತಿ ಸಂಖ್ಯೆ {ref}. "
+              "ಸಮಸ್ಯೆ ಬಗೆಹರಿದಿದ್ದರೆ ಸ್ವೀಕರಿಸಿ ಒತ್ತಿ, ಇಲ್ಲದಿದ್ದರೆ ಉಪ ಆಯುಕ್ತರಿಗೆ (ಕಂದಾಯ) ಮೇಲ್ಮನವಿ ಸಲ್ಲಿಸಲು ಆಕ್ಷೇಪಿಸಿ ಒತ್ತಿ.",
+        "hi": "आपकी ई-खाता शिकायत पर GBA / नगर निगम राजस्व (ARO) कार्यालय से अपडेट: {reason}. आदेश / ई-आस्थि संदर्भ {ref}. "
+              "समस्या हल हो गई है तो स्वीकार दबाएँ, नहीं तो उपायुक्त (राजस्व) को आगे भेजने के लिए विवाद दबाएँ.",
+    },
     "status_filed": {
-        "en": "Your complaint is filed with BESCOM. Docket number {docket}. Waiting on BESCOM.",
-        "kn": "ನಿಮ್ಮ ದೂರು ಬೆಸ್ಕಾಂಗೆ ಸಲ್ಲಿಸಲಾಗಿದೆ. ಡಾಕೆಟ್ ಸಂಖ್ಯೆ {docket}. ಬೆಸ್ಕಾಂ ಉತ್ತರಕ್ಕಾಗಿ ಕಾಯಲಾಗುತ್ತಿದೆ.",
-        "hi": "आपकी शिकायत बेस्कॉम में दर्ज है. डॉकेट नंबर {docket}. बेस्कॉम के जवाब का इंतज़ार है.",
+        "en": "Your complaint is filed. Docket number {docket}. Waiting on the department officer.",
+        "kn": "ನಿಮ್ಮ ದೂರು ಸಲ್ಲಿಸಲಾಗಿದೆ. ಡಾಕೆಟ್ ಸಂಖ್ಯೆ {docket}. ಇಲಾಖೆ ಅಧಿಕಾರಿಯ ಉತ್ತರಕ್ಕಾಗಿ ಕಾಯಲಾಗುತ್ತಿದೆ.",
+        "hi": "आपकी शिकायत दर्ज हो गई है. डॉकेट नंबर {docket}. विभाग के अधिकारी के जवाब का इंतज़ार है.",
     },
     "status_ready": {
-        "en": "Your complaint is ready to file, but not filed yet. Submit it at the BESCOM office and add the receipt number here.",
-        "kn": "ನಿಮ್ಮ ದೂರು ಸಲ್ಲಿಸಲು ಸಿದ್ಧವಿದೆ, ಇನ್ನೂ ಸಲ್ಲಿಸಿಲ್ಲ. ಬೆಸ್ಕಾಂ ಕಚೇರಿಯಲ್ಲಿ ಸಲ್ಲಿಸಿ ರಸೀದಿ ಸಂಖ್ಯೆ ಸೇರಿಸಿ.",
-        "hi": "आपकी शिकायत दर्ज करने के लिए तैयार है, अभी दर्ज नहीं हुई. बेस्कॉम दफ्तर में जमा कर रसीद नंबर डालें.",
+        "en": "Your complaint is ready to file, but not filed yet. Submit it at the office and add the receipt number here.",
+        "kn": "ನಿಮ್ಮ ದೂರು ಸಲ್ಲಿಸಲು ಸಿದ್ಧವಿದೆ, ಇನ್ನೂ ಸಲ್ಲಿಸಿಲ್ಲ. ಕಚೇರಿಯಲ್ಲಿ ಸಲ್ಲಿಸಿ ರಸೀದಿ ಸಂಖ್ಯೆ ಸೇರಿಸಿ.",
+        "hi": "आपकी शिकायत दर्ज करने के लिए तैयार है, अभी दर्ज नहीं हुई. दफ्तर में जमा कर रसीद नंबर डालें.",
     },
     "status_escalated": {
         "en": "Your case has moved to the Consumer Grievance Redressal Forum (CGRF), Form A. Waiting on the forum.",
@@ -131,10 +144,10 @@ def render_card_summary(card: dict, lang: str, fields: dict) -> str:
         if k in ("disputed_amount", "previous_avg_amount"):
             a = parse_amount(v)
             v = fmt_amount(a) if a is not None else v
-        elif k in ("ration_problem", "ration_card_type"):
+        elif k in ("ration_problem", "ration_card_type", "khata_problem"):
             from .questions import VALUE_LABELS
             v = VALUE_LABELS[k].get(v, {}).get(lang, v)
-        elif k in ("account_id", "application_number", "ration_card_number"):
+        elif k in ("account_id", "application_number", "ration_card_number", "epid"):
             v = spaced_digits(v) or v
         elif k in ("notice_received", "bill_paid"):
             v = YESNO.get(v, {}).get(lang, v)

@@ -135,6 +135,8 @@ def _audit_other(fields: dict, today: date, card_id: str) -> dict:
                               "rule": "Consumer Rules 2020 r.5(7)"})
     elif card_id == "ration_pds_ka":
         _audit_ration(fields, inputs, metrics, flags, notes)
+    elif card_id == "ekhata_gba_ka":
+        _audit_khata(fields, today, inputs, metrics, flags, notes)
     elif card_id == "elec_new_connection_bescom_ka":
         ad = parse_date(fields.get("application_date"))
         area = (fields.get("area_type") or "rural").lower()
@@ -181,7 +183,11 @@ def _audit_ration(fields, inputs, metrics, flags, notes):
         flags.append({"code": "ration_biometric_denial",
                       "detail": "Citizen reports ration was refused because fingerprint authentication failed"
                                 + (f" (entitled {entitled} kg per month)." if entitled else "."),
-                      "rule": "NFSA s.3(1) entitlement"})
+                      "rule": "NFSA s.3(1) entitlement; Aadhaar Act s.7 alternate identification"})
+    elif problem == "card_modification":
+        flags.append({"code": "ration_card_modification_issue",
+                      "detail": "Citizen reports an unresolved ration card modification, addition, or cancellation grievance.",
+                      "rule": "TPDS (Control) Order 2015 cl.4(8) modification & cl.15 appeal within 30 days"})
     if got is not None and entitled is not None and 0 < got < entitled:
         inputs["ration_received_kg"] = got
         metrics["shortfall_kg"] = entitled - got
@@ -196,3 +202,55 @@ def _audit_ration(fields, inputs, metrics, flags, notes):
     if not flags:
         flags.append({"code": "ration_grievance", "detail": "Citizen reports a problem with ration distribution.",
                       "rule": "NFSA s.15 District Grievance Redressal Officer"})
+
+
+SAKALA_KHATA_DAYS = 30
+SAKALA_COST_PER_DAY = 20
+SAKALA_MAX_COST = 500
+
+
+def _audit_khata(fields, today: date, inputs, metrics, flags, notes):
+    problem = (fields.get("khata_problem") or "").lower()
+    ad = parse_date(fields.get("khata_applied_date"))
+    if ad:
+        days = (today - ad).days
+        inputs["khata_applied_date"] = ad.isoformat()
+        metrics["days_since_application"] = days
+        metrics["sakala_limit_days"] = SAKALA_KHATA_DAYS
+        if days > SAKALA_KHATA_DAYS:
+            delay = days - SAKALA_KHATA_DAYS
+            comp = min(SAKALA_MAX_COST, delay * SAKALA_COST_PER_DAY)
+            metrics["sakala_delay_days"] = delay
+            metrics["sakala_compensatory_cost_rs"] = comp
+            flags.append({
+                "code": "khata_sakala_delay_30d",
+                "detail": (f"e-Khata / mutation application submitted {days} days ago ({delay} days past the "
+                           f"{SAKALA_KHATA_DAYS}-day Sakala limit; accrued compensatory cost Rs {comp} at Rs 20/day)."),
+                "rule": "Karnataka Sakala Act 2011 s.5 & s.9 (Rs 20/day up to Rs 500)",
+            })
+    else:
+        notes.append("Sakala delay check skipped: application date not confirmed.")
+    if problem == "mutation_rejected":
+        flags.append({
+            "code": "khata_mutation_rejected",
+            "detail": "Citizen reports Khata transfer / mutation was rejected or stalled; written reasons and appeal authority details are mandatory.",
+            "rule": "BBMP Act 2020 s.149; Karnataka Sakala Act 2011 s.5(2)",
+        })
+    elif problem == "name_area_mismatch":
+        flags.append({
+            "code": "khata_record_mismatch",
+            "detail": "Citizen reports owner name, spelling, or property area mismatch on the digitized Draft e-Khata requiring ARO correction.",
+            "rule": "GBA e-Aasthi Draft-to-Final Correction & BBMP Act 2020 s.149",
+        })
+    elif problem == "b_to_a_pending":
+        flags.append({
+            "code": "khata_b_to_a_pending",
+            "detail": "Citizen reports B-Khata to A-Khata conversion or New Khata application is pending.",
+            "rule": "BBMP Act 2020 s.144(6) & GBA e-Aasthi B-to-A Guidelines",
+        })
+    elif not flags:
+        flags.append({
+            "code": "khata_final_pending",
+            "detail": "Citizen reports Final e-Khata issuance is pending on GBA e-Aasthi.",
+            "rule": "Karnataka Sakala Act 2011 s.3 & s.5",
+        })

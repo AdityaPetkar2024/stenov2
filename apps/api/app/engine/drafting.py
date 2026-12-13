@@ -28,6 +28,9 @@ LABELS = {
     "ration_problem": ("Problem", "ಸಮಸ್ಯೆ"),
     "ration_received_kg": ("Foodgrains received (kg)", "ಸಿಕ್ಕ ಧಾನ್ಯ (ಕೆಜಿ)"),
     "ration_month": ("Month", "ತಿಂಗಳು"),
+    "epid": ("Property ePID / Application No.", "ಆಸ್ತಿ ePID / ಅರ್ಜಿ ಸಂಖ್ಯೆ"),
+    "khata_problem": ("e-Khata issue", "ಇ-ಖಾತಾ ಸಮಸ್ಯೆ"),
+    "khata_applied_date": ("e-Khata application date", "ಇ-ಖಾತಾ ಅರ್ಜಿ ದಿನಾಂಕ"),
 }
 
 
@@ -105,6 +108,14 @@ def _facts(card_id: str, f: dict[str, str]) -> list[str]:
                        + _val("ration_problem", f["ration_problem"]) + ".")
         if f.get("ration_received_kg"):
             out.append(f"Foodgrains actually received: {f['ration_received_kg']} kg.")
+    if card_id.startswith("ekhata") or card_id.startswith("khata"):
+        epid = f.get("epid")
+        s = "I submitted / hold a municipal property e-Khata record on GBA e-Aasthi" + (f" (Property ePID / Application No. {epid})" if epid else "")
+        if f.get("khata_applied_date"):
+            s += f", applied on {f['khata_applied_date']}"
+        out.append(s + ".")
+        if f.get("khata_problem"):
+            out.append("Nature of the e-Khata grievance: " + _val("khata_problem", f["khata_problem"]) + ".")
     return out
 
 
@@ -126,6 +137,9 @@ def _evidence(card_id: str, f: dict[str, str], has_bill_photo: bool) -> list[str
         ev.append("Receipt for the bill payment")
     if card_id.startswith("ration"):
         ev.append("Copy of the ration card")
+    if card_id.startswith("ekhata") or card_id.startswith("khata"):
+        ev.append("Copy of Registered Title / Sale Deed and current SAS Property Tax Paid Receipt")
+        ev.append("GBA e-Aasthi Draft e-Khata / Application Acknowledgement showing Property ePID")
     return ev
 
 
@@ -157,7 +171,7 @@ def build_letter(fields: dict[str, str], audit: dict, narrative: str, card: dict
             to_lines.append(f"(office serving {locality}, Bengaluru)")
     id_label, id_val = None, None
     for k, lab in (("account_id", "Account ID / RR No."), ("application_number", "Application No."),
-                   ("ration_card_number", "Ration Card No.")):
+                   ("ration_card_number", "Ration Card No."), ("epid", "Property ePID / Application No.")):
         if fields.get(k):
             id_label, id_val = lab, fields[k]
             break

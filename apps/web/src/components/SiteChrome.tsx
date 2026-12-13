@@ -20,7 +20,6 @@ export function SiteHeader() {
         </Link>
         <nav className="ml-4 hidden items-center gap-1 lg:flex" aria-label="Sections">
           <a href="/#how" className="rounded-lg px-3 py-2 font-semibold text-ink-soft hover:text-stamp">{t(lang, 'home.nav_how')}</a>
-          <a href="/#departments" className="rounded-lg px-3 py-2 font-semibold text-ink-soft hover:text-stamp">{t(lang, 'home.nav_departments')}</a>
           <a href="/#rights" className="rounded-lg px-3 py-2 font-semibold text-ink-soft hover:text-stamp">{t(lang, 'home.nav_rights')}</a>
         </nav>
         <div className="ml-auto flex items-center gap-2">

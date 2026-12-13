@@ -14,7 +14,9 @@ PROOF_FLAGS = ("high_bill_discrepancy", "due_date_violation_15d", "supply_interr
                "disconnection_without_notice", "disconnection_disputed", "meter_fault_reported",
                "meter_test_overdue_30d", "new_connection_delay", "new_connection_pending",
                "disconnected_despite_payment", "ration_not_given", "ration_short_supply",
-               "ration_biometric_denial", "ration_grievance")
+               "ration_biometric_denial", "ration_card_modification_issue", "ration_grievance",
+               "khata_sakala_delay_30d", "khata_mutation_rejected", "khata_record_mismatch",
+               "khata_b_to_a_pending", "khata_final_pending")
 
 
 class ClosureChecklist(BaseModel):
@@ -79,7 +81,13 @@ FLAG_KEYWORDS = {
     "ration_not_given": ["supplied", "distributed", "given", "issued", "kg", "allowance", "stock"],
     "ration_short_supply": ["supplied", "balance", "kg", "given", "issued", "distributed", "stock"],
     "ration_biometric_denial": ["otp", "override", "manual", "supplied", "given", "authenticat", "kg"],
-    "ration_grievance": ["supplied", "given", "kg", "issued", "action", "shop"],
+    "ration_card_modification_issue": ["updated", "added", "corrected", "restored", "card", "modified", "approved"],
+    "ration_grievance": ["supplied", "given", "kg", "issued", "action", "shop", "card"],
+    "khata_sakala_delay_30d": ["issued", "approved", "disposed", "signed", "ekhata", "e-khata", "khata", "sakala", "order"],
+    "khata_mutation_rejected": ["mutation", "approved", "recorded", "reason", "endorsement", "deed", "transfer", "ekhata", "e-khata"],
+    "khata_record_mismatch": ["corrected", "rectified", "name", "area", "dimension", "updated", "draft", "final", "ekhata", "e-khata"],
+    "khata_b_to_a_pending": ["converted", "approved", "a-khata", "a khata", "issued", "endorsement", "order"],
+    "khata_final_pending": ["issued", "approved", "signed", "final", "ekhata", "e-khata", "order"],
     "disconnection_disputed": ["reconnected", "reconnect", "notice", "restored", "dues"],
     "meter_fault_reported": ["meter", "tested", "test report", "replaced", "accuracy", "calibrat"],
     "meter_test_overdue_30d": ["tested", "test report", "replaced", "test"],
@@ -167,9 +175,17 @@ def evaluate(audit_result: dict, resolution_note: str, revised_amount=None, insp
         warning = "Proof of Resolution complete. Closure allowed; citizen will be asked to accept or dispute."
         preview = None
     else:
-        warning = ("Closure blocked: " + "; ".join(missing) +
-                   ". Closing without proof may be disputed by the citizen and moved to CGRF (Form A) review.")
         preview = "Consumer Grievance Redressal Forum (CGRF - Form A)"
+        if card_id:
+            try:
+                from .interview_state import load_card
+                route = load_card(card_id).get("escalation_route") or []
+                if len(route) > 1:
+                    preview = route[1]["forum"]
+            except Exception:
+                pass
+        warning = ("Closure blocked: " + "; ".join(missing) +
+                   f". Closing without proof may be disputed by the citizen and escalated to {preview}.")
     return ClosureDecision(allowed=allowed, risk_level="pass" if allowed else "blocked", checklist=checklist,
                            officer_warning=warning, next_escalation_preview=preview, coverage=coverage,
                            field_errors=field_errors, missing=missing)

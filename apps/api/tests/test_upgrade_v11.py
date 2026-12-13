@@ -23,7 +23,7 @@ def turn(cid, text=None, **choice):
 def test_language_chosen_skips_the_language_question():
     conv = citizen.post("/chat/new", json={"language": "hi", "language_chosen": True}).json()
     assert conv["intake_state"]["step"] == "department"
-    assert last(conv)["options"]["choices"][0]["kind"] == "department"
+    assert not (last(conv).get("options") or {}).get("choices")
 
 
 def test_language_switch_mid_chat_resumes_the_same_question():

@@ -33,7 +33,13 @@ const BUCKETS: [string, string, 'todo' | 'waiting' | 'done' | 'total'][] = [
 const TYPE_LABEL: Record<string, string> = {
   elec_billing_bescom_ka: 'Wrong / high bill', elec_no_supply_bescom_ka: 'No power supply',
   elec_disconnection_bescom_ka: 'Disconnected', elec_meter_fault_bescom_ka: 'Faulty meter',
-  elec_new_connection_bescom_ka: 'New connection delayed', ration_pds_ka: 'Ration not given / less ration',
+  elec_new_connection_bescom_ka: 'New connection delayed', ration_pds_ka: 'Ration / PDS grievance',
+  ekhata_gba_ka: 'Property e-Khata / mutation grievance',
+}
+const DEPT_BADGE: Record<string, { label: string; cls: string }> = {
+  electricity: { label: '⚡ BESCOM', cls: 'bg-amber-500/15 text-amber-800' },
+  ration: { label: '🌾 Ration · PDS', cls: 'bg-emerald-600/15 text-emerald-800' },
+  khata: { label: '🏠 e-Khata · GBA', cls: 'bg-blue-600/15 text-blue-800' },
 }
 const FIELD_LABEL: Record<string, string> = {
   account_id: 'Account no.', consumer_name: 'Consumer name', taluk: 'Taluk / area', disputed_amount: 'Bill amount (₹)',
@@ -42,7 +48,8 @@ const FIELD_LABEL: Record<string, string> = {
   complaint_date: 'Complained on', meter_problem: 'Meter problem', application_number: 'Application no.',
   application_date: 'Applied on', area_type: 'Area type', ration_card_number: 'Ration card no.',
   ration_card_type: 'Card type', family_members: 'Family members', ration_month: 'Month', ration_problem: 'Problem',
-  ration_received_kg: 'Received (kg)',
+  ration_received_kg: 'Received (kg)', epid: 'Property ePID / Application no.', khata_problem: 'e-Khata issue',
+  khata_applied_date: 'e-Khata applied on',
 }
 const FLAG_LABEL: Record<string, string> = {
   high_bill_discrepancy: 'Bill much higher than usual', due_date_violation_15d: 'Less than 15 days given to pay',
@@ -50,8 +57,14 @@ const FLAG_LABEL: Record<string, string> = {
   disconnection_disputed: 'Disconnection disputed', disconnection_without_notice: 'Disconnected without notice',
   meter_fault_reported: 'Meter fault reported', meter_test_overdue_30d: 'Meter test overdue (30 days)',
   new_connection_delay: 'New connection later than the time limit', new_connection_pending: 'New connection pending',
-  ration_biometric_denial: 'Ration refused: fingerprint failed', ration_grievance: 'Ration problem reported',
-  ration_not_given: 'Ration not given', ration_short_supply: 'Less ration than entitled', supply_interruption: 'Power supply interrupted',
+  ration_biometric_denial: 'Ration refused: fingerprint failed', ration_card_modification_issue: 'Ration card modification / cancellation issue',
+  ration_grievance: 'Ration problem reported', ration_not_given: 'Ration not given',
+  ration_short_supply: 'Less ration than entitled', supply_interruption: 'Power supply interrupted',
+  khata_sakala_delay_30d: 'e-Khata delayed past 30-day Sakala limit (₹20/day penalty)',
+  khata_mutation_rejected: 'Khata transfer / mutation rejected or stalled',
+  khata_record_mismatch: 'Draft e-Khata owner name / area mismatch',
+  khata_b_to_a_pending: 'B-to-A Khata conversion / New Khata pending',
+  khata_final_pending: 'Final e-Khata issuance pending',
 }
 const LANG_NAME: Record<string, string> = { en: 'English', hi: 'Hindi', kn: 'Kannada' }
 const label = (k: string, map: Record<string, string>) => map[k] ?? k.replace(/_/g, ' ').replace(/^./, (c) => c.toUpperCase())
@@ -266,8 +279,9 @@ export default function OfficerDashboard() {
             <select value={filter.department ?? ''} onChange={(e) => setFilter({ ...filter, department: e.target.value || undefined })} aria-label="Department"
               className="mt-2 w-full rounded-lg border border-rule bg-paper px-2 py-1.5 text-sm">
               <option value="">All departments</option>
-              <option value="electricity">Electricity · BESCOM</option>
-              <option value="ration">Ration · PDS</option>
+              <option value="electricity">⚡ Electricity · BESCOM</option>
+              <option value="ration">🌾 Food & Civil Supplies · Ration</option>
+              <option value="khata">🏠 Property e-Khata · GBA / BBMP</option>
             </select>
           )}
         </div>
@@ -284,6 +298,11 @@ export default function OfficerDashboard() {
                 </div>
                 <div className="mt-0.5 truncate text-xs text-ink-soft">{q.citizen_name ?? 'Citizen'}{q.location ? ` · ${q.location}` : ''}</div>
                 <div className="mt-1 flex flex-wrap items-center gap-1">
+                  {DEPT_BADGE[q.department] && (
+                    <span className={`rounded-full px-2 py-0.5 text-[11px] font-bold ${DEPT_BADGE[q.department].cls}`}>
+                      {DEPT_BADGE[q.department].label}
+                    </span>
+                  )}
                   <span className="rounded-full bg-ink/5 px-2 py-0.5 text-[11px] font-semibold">{STATUS_LABEL[q.status] ?? q.status}</span>
                   <SlaBadge c={q} />
                 </div>

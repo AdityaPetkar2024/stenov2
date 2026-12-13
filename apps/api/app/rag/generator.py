@@ -66,7 +66,7 @@ def _clauses(text: str) -> list[str]:
     spans = []
     for sent in re.split(r"(?<=[.;:])\s+(?=[A-Z(\-a-z])|\n+", text):
         sent = sent.strip()
-        if 15 <= len(sent) <= 300:
+        if 15 <= len(sent) <= 420:
             spans.append(sent)
         if len(sent) > 160:
             parts = [p.strip() for p in re.split(r"(?<=[,;:])\s+|\s+(?=\([a-z]\)\s)|\s+(?=[a-z]\)\s)", sent)]
@@ -79,8 +79,10 @@ def _clauses(text: str) -> list[str]:
                     if a < 0 or b < 0:
                         continue
                     span = text[a:b + len(last)].strip(" ,;")
-                    if 25 <= len(span) <= 300:
+                    if 25 <= len(span) <= 420:
                         spans.append(span)
+        if not spans and 15 <= len(sent) <= 600:
+            spans.append(sent)
     return list(dict.fromkeys(spans))
 
 
@@ -117,7 +119,7 @@ def _best_span(c: dict, q: dict, idf: dict, quant: bool) -> tuple[str | None, fl
     return spans, best_s
 
 
-OFFICE_PREFIX = ("bescom_blr_", "pds_blr_")
+OFFICE_PREFIX = ("bescom_blr_", "pds_blr_", "gba_aro_", "gba_corp_", "gba_ekhata_helpline")
 
 
 def _extractive(question: str, query: str, lexical_terms: list[str], top: list[dict], lang: str) -> dict:

@@ -2,6 +2,7 @@
 const RULES: Record<string, { digits: [number, number]; alnum: [number, number] | null }> = {
   account_id: { digits: [10, 10], alnum: [5, 15] },
   ration_card_number: { digits: [10, 15], alnum: null },
+  epid: { digits: [8, 14], alnum: [6, 18] },
 }
 export function idProblem(field: string | null | undefined, raw: string): { got: number; want: string } | null {
   const rule = field ? RULES[field] : undefined

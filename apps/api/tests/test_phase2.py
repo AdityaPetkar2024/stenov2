@@ -58,6 +58,7 @@ def test_me_needs_a_citizen_token():
 
 def test_directory_lists_official_offices_without_personal_contacts():
     d = TestClient(app).get("/directory").json()
-    assert {h["phone"] for h in d["helplines"]} == {"1912", "1967"}
+    assert {h["phone"] for h in d["helplines"]} == {"1912", "1967", "9480683695"}
     assert d["bescom"] and all(u["unit"] and u["source_url"] for u in d["bescom"])
     assert d["food"] and all(o["source_url"] for o in d["food"])
+    assert d["khata"] and all(a["aro"] and a["source_url"] for a in d["khata"])

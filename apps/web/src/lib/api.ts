@@ -68,7 +68,8 @@ export type Grievance = { id: string; title: string; docket_number?: string | nu
 export type Notice = { case_id: string; title: string; docket_number?: string | null; text: string; at: string; status: string }
 export type Directory = { helplines: { department: string; name: string; phone: string }[]
   bescom: { unit: string; subdivision: string; division: string; circle: string; areas: string[]; station?: string | null; source_url?: string }[]
-  food: { title: string; address: string; phone: string; source_url?: string }[] }
+  food: { title: string; address: string; phone: string; source_url?: string }[]
+  khata?: { aro: string; zone: string; wards: string[]; source_url?: string }[] }
 export type DocMeta = { id: string; case_id: string; doc_type: 'complaint_letter' | 'resolution_notice'; language: Lang; title: string
   version: number; created_at: string; docket_number?: string | null; official: boolean }
 export type Notice2 = { labels: Record<string, string>; docket_number?: string | null; complaint: string; officer: string; date?: string

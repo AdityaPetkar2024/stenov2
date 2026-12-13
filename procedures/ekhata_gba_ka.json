@@ -1,0 +1,95 @@
+{
+  "card_id": "ekhata_gba_ka",
+  "version": "1.0",
+  "jurisdiction": "karnataka",
+  "department": "khata",
+  "provider": "GBA",
+  "label": {
+    "en": "Property e-Khata / mutation grievance",
+    "kn": "ಆಸ್ತಿ ಇ-ಖಾತಾ / ಮ್ಯುಟೇಶನ್ ದೂರು",
+    "hi": "संपत्ति ई-खाता / म्यूटेशन शिकायत"
+  },
+  "required_fields": [
+    {
+      "key": "consumer_name",
+      "readback": false
+    },
+    {
+      "key": "epid",
+      "readback": true,
+      "digit_by_digit": true
+    },
+    {
+      "key": "khata_problem",
+      "readback": false
+    },
+    {
+      "key": "khata_applied_date",
+      "readback": false
+    },
+    {
+      "key": "taluk",
+      "readback": false
+    }
+  ],
+  "ask_order": [
+    "epid",
+    "khata_problem",
+    "khata_applied_date",
+    "taluk",
+    "consumer_name"
+  ],
+  "ready_fields": [
+    "epid",
+    "khata_problem"
+  ],
+  "show_missing": [
+    "epid",
+    "khata_problem",
+    "taluk"
+  ],
+  "needs_bill_photo": false,
+  "date_fields": [
+    "khata_applied_date"
+  ],
+  "authority": {
+    "name": "Assistant Revenue Officer (ARO), Greater Bengaluru Authority (GBA) / Bengaluru City Corporation",
+    "helpline": "9480683695",
+    "ipgrs_taxonomy": "Urban Development -> GBA / BBMP Revenue -> e-Khata Finalization, Mutation & Correction",
+    "name_kn": "ಸಹಾಯಕ ಕಂದಾಯ ಅಧಿಕಾರಿ (ARO), ಗ್ರೇಟರ್ ಬೆಂಗಳೂರು ಪ್ರಾಧಿಕಾರ (GBA) / ಬೆಂಗಳೂರು ನಗರ ಪಾಲಿಕೆ"
+  },
+  "escalation_route": [
+    {
+      "stage": "utility",
+      "forum": "Assistant Revenue Officer (ARO), GBA / City Corporation",
+      "days": 30
+    },
+    {
+      "stage": "competent_officer",
+      "forum": "Deputy Commissioner (Revenue) / Sakala Competent Officer (Sakala Act s.10)",
+      "days": 30
+    },
+    {
+      "stage": "tribunal",
+      "forum": "Joint Commissioner (Revenue) / Karnataka Appellate Tribunal (BBMP Act s.179)",
+      "days": 30
+    }
+  ],
+  "rights_shield": {
+    "en": "Under Section 5 and Section 9 of the Karnataka Sakala Services Act, 2011, the designated officer must either deliver the notified service within the stipulated time or give written reasons for rejection with appeal details, failing which Rs 20 per day compensatory cost (up to Rs 500) applies.",
+    "kn": "ಕರ್ನಾಟಕ ಸಕಾಲ ಸೇವೆಗಳ ಕಾಯ್ದೆ, 2011 ರ ಸೆಕ್ಷನ್ 5 ಮತ್ತು 9 ರ ಪ್ರಕಾರ, ನಿಗದಿತ ಸಮಯದೊಳಗೆ ಸೇವೆ ನೀಡಬೇಕು ಅಥವಾ ತಿರಸ್ಕರಿಸಿದರೆ ಲಿಖಿತ ಕಾರಣ ನೀಡಬೇಕು; ವಿಳಂಬಕ್ಕೆ ದಿನಕ್ಕೆ ರೂ. 20 (ಗರಿಷ್ಠ ರೂ. 500) ಪರಿಹಾರ ಅನ್ವಯಿಸುತ್ತದೆ.",
+    "hi": "कर्नाटक सकाला सेवा अधिनियम, 2011 की धारा 5 और 9 के तहत निर्धारित समय में सेवा देनी होगी या अस्वीकृति का लिखित कारण देना होगा; देरी होने पर 20 रुपये प्रतिदिन (अधिकतम 500 रुपये) मुआवज़ा लागू होता है।"
+  },
+  "verified_at": "2026-12-13",
+  "summary": {
+    "en": "Your complaint: Property ePID / Application {epid}.[[ Issue: {khata_problem}.]][[ Applied on: {khata_applied_date}.]][[ Area / Ward: {taluk}.]] We will ask the GBA Assistant Revenue Officer (ARO) to process or rectify your e-Khata and give a written order.",
+    "kn": "ನಿಮ್ಮ ದೂರು: ಆಸ್ತಿ ePID / ಅರ್ಜಿ ಸಂಖ್ಯೆ {epid}.[[ ಸಮಸ್ಯೆ: {khata_problem}.]][[ ಅರ್ಜಿ ದಿನಾಂಕ: {khata_applied_date}.]][[ ಪ್ರದೇಶ / ವಾರ್ಡ್: {taluk}.]] ನಿಮ್ಮ ಇ-ಖಾತಾ ಪ್ರಕ್ರಿಯೆ ಅಥವಾ ತಿದ್ದುಪಡಿ ಮಾಡಿ ಲಿಖಿತ ಆದೇಶ ನೀಡಲು ARO ಕಚೇರಿಗೆ ಕೇಳುತ್ತೇವೆ.",
+    "hi": "आपकी शिकायत: संपत्ति ePID / आवेदन {epid}.[[ समस्या: {khata_problem}.]][[ आवेदन तारीख: {khata_applied_date}.]][[ इलाका / वार्ड: {taluk}.]] हम GBA सहायक राजस्व अधिकारी (ARO) से आपके ई-खाता पर कार्रवाई कर लिखित आदेश देने को कहेंगे."
+  },
+  "draft": {
+    "subject_en": "Complaint regarding e-Khata / mutation application on GBA e-Aasthi",
+    "request_en": "Request: please verify the submitted property records on e-Aasthi, resolve the pending/rejected e-Khata or correction issue, and communicate the decision in writing as required under Section 5 of the Karnataka Sakala Act, 2011.",
+    "subject_kn": "ವಿಷಯ: ಜಿಬಿಎ ಇ-ಆಸ್ತಿಯಲ್ಲಿ ಇ-ಖಾತಾ / ಮ್ಯುಟೇಶನ್ ಅರ್ಜಿಯ ಕುರಿತು ದೂರು",
+    "request_kn": "ಮನವಿ: ಇ-ಆಸ್ತಿಯಲ್ಲಿ ಸಲ್ಲಿಸಿದ ಆಸ್ತಿ ದಾಖಲೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ, ಬಾಕಿ/ತಿರಸ್ಕೃತ ಇ-ಖಾತಾ ಅಥವಾ ತಿದ್ದುಪಡಿ ಸಮಸ್ಯೆಯನ್ನು ಬಗೆಹರಿಸಿ ಲಿಖಿತ ಆದೇಶ ನೀಡಿ."
+  }
+}

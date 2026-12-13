@@ -55,6 +55,12 @@ T = {
         "ev_recent": "ಖಾತೆ ಸಂಖ್ಯೆ ಇರುವ ಇತ್ತೀಚಿನ ವಿದ್ಯುತ್ ಬಿಲ್‌ನ ಪ್ರತಿ", "ev_earlier": "{d} ರಂದು ನೀಡಿದ ಹಿಂದಿನ ದೂರಿನ ಉಲ್ಲೇಖ",
         "ev_ack": "ಸಂಪರ್ಕ ಅರ್ಜಿಯ ಸ್ವೀಕೃತಿ", "ev_notice": "ಬಂದ ನೋಟಿಸ್‌ನ ಪ್ರತಿ", "ev_receipt": "ಬಿಲ್ ಪಾವತಿಯ ರಸೀದಿ",
         "ev_card": "ಪಡಿತರ ಚೀಟಿಯ ಪ್ರತಿ",
+        "khata_rec": "ನಾನು ಜಿಬಿಎ ಇ-ಆಸ್ತಿಯಲ್ಲಿ ಆಸ್ತಿ ಇ-ಖಾತಾ ದಾಖಲೆ / ಅರ್ಜಿ ಹೊಂದಿದ್ದೇನೆ{no}{on}.",
+        "khata_no": " (ಆಸ್ತಿ ePID / ಅರ್ಜಿ ಸಂಖ್ಯೆ {v})",
+        "khata_on": ", ಅರ್ಜಿ ದಿನಾಂಕ {v}",
+        "khata_prob": "ಇ-ಖಾತಾ ದೂರಿನ ಸ್ವರೂಪ: {v}.",
+        "ev_deed": "ನೋಂದಾಯಿತ ಕ್ರಯಪತ್ರ ಮತ್ತು ಪ್ರಸ್ತುತ SAS ಆಸ್ತಿ ತೆರಿಗೆ ಪಾವತಿ ರಸೀದಿಯ ಪ್ರತಿ",
+        "ev_ekhata": "ಆಸ್ತಿ ePID ಇರುವ ಜಿಬಿಎ ಇ-ಆಸ್ತಿ ಕರಡು ಇ-ಖಾತಾ / ಅರ್ಜಿ ಸ್ವೀಕೃತಿ",
         "timeline_note": "ಆದಷ್ಟು ಬೇಗ ಲಿಖಿತ ಉತ್ತರ ನೀಡಬೇಕೆಂದು ಕೋರುತ್ತೇನೆ. {days} ದಿನಗಳಲ್ಲಿ ಪರಿಹಾರವಾಗದಿದ್ದರೆ {forum} ಅನ್ನು ಸಂಪರ್ಕಿಸುತ್ತೇನೆ.",
         "timeline": "ದೂರನ್ನು {days} ದಿನಗಳೊಳಗೆ ಪರಿಹರಿಸಿ ಲಿಖಿತ ಉತ್ತರ ನೀಡಬೇಕೆಂದು ಕೋರುತ್ತೇನೆ; ಇಲ್ಲದಿದ್ದರೆ {forum} ಅನ್ನು ಸಂಪರ್ಕಿಸುತ್ತೇನೆ.",
     },
@@ -89,6 +95,12 @@ T = {
         "ev_recent": "अकाउंट आईडी वाले हाल के बिजली बिल की प्रति", "ev_earlier": "{d} को की गई पिछली शिकायत का संदर्भ",
         "ev_ack": "कनेक्शन आवेदन की पावती", "ev_notice": "मिले नोटिस की प्रति", "ev_receipt": "बिल भुगतान की रसीद",
         "ev_card": "राशन कार्ड की प्रति",
+        "khata_rec": "मेरा GBA ई-आस्थि पोर्टल पर संपत्ति ई-खाता रिकॉर्ड / आवेदन है{no}{on}।",
+        "khata_no": " (प्रॉपर्टी ePID / आवेदन संख्या {v})",
+        "khata_on": ", आवेदन दिनांक {v}",
+        "khata_prob": "ई-खाता शिकायत का विवरण: {v}।",
+        "ev_deed": "पंजीकृत विक्रय विलेख (Sale Deed) और चालू SAS संपत्ति कर रसीद की प्रति",
+        "ev_ekhata": "प्रॉपर्टी ePID दर्शाने वाली GBA ई-आस्थि ड्राफ़्ट ई-खाता / आवेदन पावती",
         "timeline_note": "कृपया जल्द से जल्द लिखित उत्तर दें। यदि {days} दिनों में शिकायत हल नहीं होती, तो मैं {forum} से संपर्क करूँगा/करूँगी।",
         "timeline": "कृपया शिकायत {days} दिनों के भीतर हल करके लिखित उत्तर दें, अन्यथा मैं {forum} से संपर्क करूँगा/करूँगी।",
     },
@@ -108,19 +120,25 @@ CARD_HI = {
                                       "कनेक्शन दें, या देरी का कारण और कनेक्शन देने की तारीख लिखित में बताएँ।"),
     "ration_pds_ka": ("राष्ट्रीय खाद्य सुरक्षा अधिनियम के तहत हक़ का पूरा अनाज न मिलने की शिकायत",
                       "बताए गए महीने/महीनों का पूरा हक़ का अनाज दें और की गई कार्रवाई की लिखित जानकारी दें।"),
+    "ekhata_gba_ka": ("GBA ई-आस्थि पर संपत्ति ई-खाता / म्यूटेशन आवेदन के संबंध में शिकायत",
+                      "ई-आस्थि पर जमा संपत्ति दस्तावेज़ों की जाँच करें, लंबित/अस्वीकृत ई-खाता या संशोधन समस्या का समाधान करें और कर्नाटक सकाला अधिनियम की धारा 5 के तहत लिखित आदेश दें।"),
 }
 FORUM = {  # the official name stays in brackets so the office can still be identified
     "kn": {"Consumer Grievance Redressal Forum (CGRF - Form A)": "ಗ್ರಾಹಕ ಕುಂದುಕೊರತೆ ನಿವಾರಣಾ ವೇದಿಕೆ (CGRF - Form A)",
-           "District Grievance Redressal Officer (NFSA s.15)": "ಜಿಲ್ಲಾ ಕುಂದುಕೊರತೆ ನಿವಾರಣಾ ಅಧಿಕಾರಿ (NFSA s.15)"},
+           "District Grievance Redressal Officer (NFSA s.15)": "ಜಿಲ್ಲಾ ಕುಂದುಕೊರತೆ ನಿವಾರಣಾ ಅಧಿಕಾರಿ (NFSA s.15)",
+           "Deputy Commissioner (Revenue) / Sakala Competent Officer (Sakala Act s.10)": "ಉಪ ಆಯುಕ್ತರು (ಕಂದಾಯ) / ಸಕಾಲ ಸಕ್ಷಮ ಅಧಿಕಾರಿ (Sakala Act s.10)"},
     "hi": {"Consumer Grievance Redressal Forum (CGRF - Form A)": "उपभोक्ता शिकायत निवारण फ़ोरम (CGRF - Form A)",
-           "District Grievance Redressal Officer (NFSA s.15)": "ज़िला शिकायत निवारण अधिकारी (NFSA s.15)"},
+           "District Grievance Redressal Officer (NFSA s.15)": "ज़िला शिकायत निवारण अधिकारी (NFSA s.15)",
+           "Deputy Commissioner (Revenue) / Sakala Competent Officer (Sakala Act s.10)": "उपायुक्त (राजस्व) / सकाला सक्षम अधिकारी (Sakala Act s.10)"},
 }
 
 
 import re  # noqa: E402
 
-ID_LABEL = {"kn": {"Account ID / RR No.": "ಖಾತೆ ಸಂಖ್ಯೆ", "Application No.": "ಅರ್ಜಿ ಸಂಖ್ಯೆ", "Ration Card No.": "ಪಡಿತರ ಚೀಟಿ ಸಂಖ್ಯೆ"},
-            "hi": {"Account ID / RR No.": "अकाउंट आईडी", "Application No.": "आवेदन संख्या", "Ration Card No.": "राशन कार्ड संख्या"}}
+ID_LABEL = {"kn": {"Account ID / RR No.": "ಖಾತೆ ಸಂಖ್ಯೆ", "Application No.": "ಅರ್ಜಿ ಸಂಖ್ಯೆ", "Ration Card No.": "ಪಡಿತರ ಚೀಟಿ ಸಂಖ್ಯೆ",
+                   "Property ePID / Application No.": "ಆಸ್ತಿ ePID / ಅರ್ಜಿ ಸಂಖ್ಯೆ"},
+            "hi": {"Account ID / RR No.": "अकाउंट आईडी", "Application No.": "आवेदन संख्या", "Ration Card No.": "राशन कार्ड संख्या",
+                   "Property ePID / Application No.": "प्रॉपर्टी ePID / आवेदन संख्या"}}
 # Steno's own check notes, by their fixed English wording; numbers are copied from the match, never re-typed.
 FLAG_T = [
     (re.compile(r"^Bill of Rs ([\d,.]+) is ([\d.]+)x the previous average of Rs ([\d,.]+)\.$"),
@@ -203,6 +221,12 @@ def facts(card_id: str, f: dict[str, str], lang: str) -> list[str]:
             out.append(s["shop"].format(m=m, v=_value("ration_problem", f["ration_problem"], lang)))
         if f.get("ration_received_kg"):
             out.append(s["kg"].format(v=f["ration_received_kg"]))
+    if card_id.startswith("ekhata") or card_id.startswith("khata"):
+        no = s["khata_no"].format(v=f["epid"]) if f.get("epid") else ""
+        on = s["khata_on"].format(v=f["khata_applied_date"]) if f.get("khata_applied_date") else ""
+        out.append(s["khata_rec"].format(no=no, on=on))
+        if f.get("khata_problem"):
+            out.append(s["khata_prob"].format(v=_value("khata_problem", f["khata_problem"], lang)))
     return out
 
 
@@ -224,6 +248,9 @@ def evidence(card_id: str, f: dict[str, str], has_photo: bool, lang: str) -> lis
         ev.append(s["ev_receipt"])
     if card_id.startswith("ration"):
         ev.append(s["ev_card"])
+    if card_id.startswith("ekhata") or card_id.startswith("khata"):
+        ev.append(s["ev_deed"])
+        ev.append(s["ev_ekhata"])
     return ev
 
 

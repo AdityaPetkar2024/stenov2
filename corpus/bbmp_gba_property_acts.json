@@ -1,0 +1,83 @@
+{
+  "id": "bbmp_gba_property_acts",
+  "title": "BBMP Act, 2020 & Greater Bengaluru Governance Act, 2024 (Property Tax, Khata & Transfer of Title)",
+  "issuing_authority": "Karnataka Legislature / Government of Karnataka",
+  "jurisdiction": "karnataka",
+  "department": "khata",
+  "effective_from": "2021-01-11",
+  "effective_until": null,
+  "source_url": "https://prsindia.org/files/bills_acts/acts_states/karnataka/2020/Act53of2020Karnataka.pdf",
+  "verified_at": "2026-12-13",
+  "chunks": [
+    {
+      "id": "bbmp_2020_s144_6",
+      "parent_section_id": null,
+      "section_ref": "BBMP Act 2020, Section 144(6)",
+      "heading": "Levy of property tax on unauthorized or unlawful buildings and revenue land (Register B)",
+      "content": "The Bruhat Bengaluru Mahanagara Palike may levy and collect the property tax from every building, vacant land or both including a building constructed in violation of the provisions of building byelaw or in an unauthorized layout or in a revenue land or from a building occupied without issuance of occupancy or completion certificate."
+    },
+    {
+      "id": "bbmp_2020_s149_1",
+      "parent_section_id": null,
+      "section_ref": "BBMP Act 2020, Section 149(1)",
+      "heading": "Obligation of transferor and transferee to give notice of transfer within three months (Khata mutation)",
+      "content": "(1) Whenever the title of any person primarily liable for the payment of the tax on any premises to or over such premises is transferred, the person whose title is transferred and the person to whom the same is transferred shall, within three months after the execution of the instrument of transfer or after its registration, if it be registered, or after the transfer is effected, if no instrument be executed, give notice of such transfer to the Chief Commissioner."
+    },
+    {
+      "id": "bbmp_2020_s149_2",
+      "parent_section_id": "bbmp_2020_s149_1",
+      "section_ref": "BBMP Act 2020, Section 149(2)",
+      "heading": "Notice of transfer of title on death / inheritance within one year",
+      "content": "(2) In the event of the death of any person primarily liable as aforesaid, the person to whom legal title of the premises is transferred as heir or otherwise shall give notice of such transfer to the Chief Commissioner within one year from the date of the death."
+    },
+    {
+      "id": "bbmp_2020_s149_3",
+      "parent_section_id": "bbmp_2020_s149_1",
+      "section_ref": "BBMP Act 2020, Section 149(3)",
+      "heading": "Production of instrument of transfer or evidence for Khata transfer",
+      "content": "(3) Whenever notice of the transfer of the title of any premises has been given under this section, the Chief Commissioner may, if he deems it necessary, require the production of the instrument of transfer, if any, or such other evidence as may be necessary to prove the transfer."
+    },
+    {
+      "id": "bbmp_2020_s149_4",
+      "parent_section_id": "bbmp_2020_s149_1",
+      "section_ref": "BBMP Act 2020, Section 149(4)",
+      "heading": "Continued tax liability until transfer is recorded in Corporation Khata registers",
+      "content": "(4) Every person who makes a transfer as aforesaid without giving such notice to the Chief Commissioner shall, in addition to any other liability which he may incur through such neglect, continue to be liable for the payment of the property tax assessed on the premises transferred until he gives notice or until the transfer shall have been recorded in the corporation registers, but nothing in this section shall be held to affect: (a) The liability of the transferee for the payment of the said tax, or (b) The prior charge of the corporation."
+    },
+    {
+      "id": "bbmp_2020_s149_6",
+      "parent_section_id": "bbmp_2020_s149_1",
+      "section_ref": "BBMP Act 2020, Section 149(6)",
+      "heading": "Confirmation required for transfer of title of BDA or KHB allotted property",
+      "content": "(6) Notwithstanding anything contained in this Act, in respect of any building or land belonging to the Bengaluru Development Authority or the Karnataka Housing Board or any local authority the possession of which has been delivered to any person in pursuance of any grant, allotment or lease by the Board or local authority concerned, the transfer of title of any person primarily liable to the payment of property tax shall not be recorded in the corporation registers without confirmation of order of transfer of such a building or land by the said Board or local authority concerned."
+    },
+    {
+      "id": "bbmp_2020_s150",
+      "parent_section_id": null,
+      "section_ref": "BBMP Act 2020, Section 150",
+      "heading": "Review of Khata / transfer of title by Chief Commissioner within five years and right to be heard",
+      "content": "Where the Chief Commissioner, either suo motu or otherwise, after such enquiry as he considers necessary is satisfied that any transfer of title under section 149 was got recorded in the Corporation register by fraud, misrepresentation, or suppression of facts or by furnishing false, incorrect or incomplete material, he may within a period of five years from the date of such recording of transfer of title reopen the case and pass such order with respect thereto as he thinks fit: Provided that, no such order shall be made except after giving the person likely to be affected thereby a reasonable opportunity of being heard."
+    },
+    {
+      "id": "bbmp_2020_s179",
+      "parent_section_id": null,
+      "section_ref": "BBMP Act 2020, Section 179",
+      "heading": "Appeal before the Karnataka Appellate Tribunal within thirty days",
+      "content": "(1) Any person aggrieved by the order of re-assessment, demand for payment of tax or cess or any other order passed by Chief Commissioner or any officer duly authorized by him on matters provided for may file an appeal before the tribunal in such manner as may be provided for under the Karnataka Appellate Tribunal Act, 1976 (Karnataka Act NO. 10 of 1976). (2) Any person seeking to file an appeal shall do so within thirty days from the date of receipt of order or demand."
+    },
+    {
+      "id": "gba_2024_s149_1",
+      "parent_section_id": null,
+      "section_ref": "Greater Bengaluru Governance Act 2024, Section 149(1)",
+      "heading": "Obligation of transferor and transferee of Kathadar title to give notice within three months",
+      "content": "(1) Whenever the title of Kathadar is transferred, the kathadar whose title is transferred and the person to whom the same is transferred shall, within three months after the execution of the instrument of transfer or after its registration, if it be registered or after the transfer is effected, if no instrument be executed, give notice of such transfer to the Commissioner or the officer authorized in this regard in such format as may be prescribed."
+    },
+    {
+      "id": "gba_2024_s150_1",
+      "parent_section_id": null,
+      "section_ref": "Greater Bengaluru Governance Act 2024, Section 150(1)",
+      "heading": "Scrutiny of property tax return and inspection after one week notice to khatadar",
+      "content": "(1) For the purpose of scrutiny of the return filed or in cases where returns are not filed as required under the provisions of this chapter in respect of any buildings or lands or both, the Commissioner or any person authorised by him in this behalf may enter, inspect, survey or measure any land or building after giving notice of one week to the khatadar or occupier and the khatadar or occupier shall be bound to furnish necessary assistance and information to the Commissioner or such authorised person."
+    }
+  ]
+}

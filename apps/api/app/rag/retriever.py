@@ -277,7 +277,7 @@ def _local_rerank(query: str, question: str, cands: list[dict], lexical: list[st
     idf_all = lexical_mod.idf_for(corpus)
     # statutes are weighed against statutes only, so adding office lists does not shift how laws rank
     idf_law = lexical_mod.idf_for([f"{c['contextual_header']} {c['content']}" for c in idx["chunks"]
-                                   if not c["id"].startswith(("bescom_blr_", "pds_blr_"))])
+                                   if not c["id"].startswith(("bescom_blr_", "pds_blr_", "gba_aro_", "gba_corp_"))])
     q = lexical_mod.query_weights(question, query, lexical)
     quant = lexical_mod.wants_quantity(f"{question} {' '.join(lexical)}")
     semantic = idx["fingerprint"]["embedding"]["provider"] != "local_hash"
@@ -310,7 +310,7 @@ def _local_rerank(query: str, question: str, cands: list[dict], lexical: list[st
                 t[:1].isupper() and not t.startswith("Bengaluru") for t in lexical):
             # a ration question naming a locality: the honest answer is that the list does not map localities
             bonus += 0.3
-        idf = idf_all if c["chunk_id"].startswith(("bescom_blr_", "pds_blr_")) else idf_law
+        idf = idf_all if c["chunk_id"].startswith(("bescom_blr_", "pds_blr_", "gba_aro_", "gba_corp_")) else idf_law
         cov = lexical_mod.coverage(q, body | title, idf)
         tcov = lexical_mod.coverage(q, title, idf)
         bonus += 0.15 if quant and lexical_mod.has_quantity(c["content"]) else 0.0

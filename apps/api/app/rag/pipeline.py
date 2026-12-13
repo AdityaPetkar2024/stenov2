@@ -11,18 +11,18 @@ from .. import config
 from . import answerability, embeddings, generator, query_rewriter, rag_verifier, retriever
 
 # Bump when the stage logic changes, so cached answers made by older logic are not served.
-PIPELINE_VERSION = "v21.2"
+PIPELINE_VERSION = "v22.0"
 
 REFUSAL = {
     "out_of_domain": {
-        "en": "Sorry, I can only answer questions about electricity bills, ration entitlements and the right to information.",
-        "kn": "ಕ್ಷಮಿಸಿ, ನಾನು ವಿದ್ಯುತ್ ಬಿಲ್, ಪಡಿತರ ಮತ್ತು ಮಾಹಿತಿ ಹಕ್ಕು ಕುರಿತ ಪ್ರಶ್ನೆಗಳಿಗೆ ಮಾತ್ರ ಉತ್ತರಿಸಬಲ್ಲೆ.",
-        "hi": "माफ़ कीजिए, मैं केवल बिजली बिल, राशन और सूचना के अधिकार से जुड़े सवालों का जवाब दे सकता हूँ.",
+        "en": "Sorry, I can only answer questions about electricity (BESCOM), ration (PDS), and GBA / BBMP property e-Khata rules.",
+        "kn": "ಕ್ಷಮಿಸಿ, ನಾನು ವಿದ್ಯುತ್ (ಬೆಸ್ಕಾಂ), ಪಡಿತರ (ರೇಷನ್) ಮತ್ತು ಜಿಬಿಎ / ಬಿಬಿಎಂಪಿ ಇ-ಖಾತಾ ನಿಯಮಗಳ ಕುರಿತ ಪ್ರಶ್ನೆಗಳಿಗೆ ಮಾತ್ರ ಉತ್ತರಿಸಬಲ್ಲೆ.",
+        "hi": "माफ़ कीजिए, मैं केवल बिजली (BESCOM), राशन (PDS) और GBA / BBMP संपत्ति ई-खाता नियमों से जुड़े सवालों का जवाब दे सकता हूँ.",
     },
     "not_in_corpus": {
-        "en": "That topic is not in the verified law I have loaded yet, so I will not guess. Please ask at the BESCOM office or call 1912.",
-        "kn": "ಈ ವಿಷಯದ ಪರಿಶೀಲಿತ ಕಾನೂನು ನನ್ನ ಬಳಿ ಇನ್ನೂ ಇಲ್ಲ, ಆದ್ದರಿಂದ ನಾನು ಊಹಿಸುವುದಿಲ್ಲ. ಬೆಸ್ಕಾಂ ಕಚೇರಿಯಲ್ಲಿ ಕೇಳಿ ಅಥವಾ 1912 ಗೆ ಕರೆ ಮಾಡಿ.",
-        "hi": "इस विषय का सत्यापित कानून अभी मेरे पास नहीं है, इसलिए मैं अनुमान नहीं लगाऊँगा. बेस्कॉम दफ्तर में पूछें या 1912 पर कॉल करें.",
+        "en": "That topic is not in the verified law I have loaded yet, so I will not guess. Please call the official helpline (BESCOM 1912 · Ration 1967 · GBA e-Khata 9480683695).",
+        "kn": "ಈ ವಿಷಯದ ಪರಿಶೀಲಿತ ಕಾನೂನು ನನ್ನ ಬಳಿ ಇನ್ನೂ ಇಲ್ಲ, ಆದ್ದರಿಂದ ನಾನು ಊಹಿಸುವುದಿಲ್ಲ. ಅಧಿಕೃತ ಸಹಾಯವಾಣಿಗೆ ಕರೆ ಮಾಡಿ (ಬೆಸ್ಕಾಂ 1912 · ಪಡಿತರ 1967 · ಇ-ಖಾತಾ 9480683695).",
+        "hi": "इस विषय का सत्यापित कानून अभी मेरे पास नहीं है, इसलिए मैं अनुमान नहीं लगाऊँगा. आधिकारिक हेल्पलाइन पर कॉल करें (BESCOM 1912 · राशन 1967 · ई-खाता 9480683695).",
     },
     "insufficient_evidence": {
         "en": "The verified law I have does not clearly state that, so I will not guess. Please ask at the BESCOM office or call 1912.",
@@ -137,8 +137,8 @@ def _ask(question: str, language: str = "en", department: str | None = None) -> 
     if qtype["type"] == "named_office_holder":
         return _refuse("not_in_corpus", lang, trace, "corpus_names_no_office_holders")
 
-    dept = rw["department_hint"] if rw["department_hint"] in ("electricity", "ration") else (
-        department if department in ("electricity", "ration") else None)
+    dept = rw["department_hint"] if rw["department_hint"] in ("electricity", "ration", "khata") else (
+        department if department in ("electricity", "ration", "khata") else None)
     query_text = rw["canonical_english_query"] + " " + " ".join(rw.get("lexical_keywords", []))
     # several phrasings of the same question (as asked, plain English, a provision-shaped sample answer) are searched
     # together and merged, so a colloquial question still meets the statute's wording

@@ -66,9 +66,18 @@ def pick_department(text: str) -> Optional[str]:
     t = (text or "").lower()
     if re.search(r"ration|rashan|ration card|pds|ಪಡಿತರ|ರೇಷನ್|राशन|अनाज|ಅಕ್ಕಿ|rice|chawal|चावल|food grain", t):
         return "ration"
+    # property records (GBA / BBMP e-Khata). Plain "खाता" is left out: in Hindi it also means a bank account.
+    if re.search(r"e-?\s?kh?atha?\b|\bkhatha\b|\b[ab][- ]khata\b|\bkhata\b|ಖಾತಾ|ಖಾತೆ|ई-?\s?खाता|property tax|"
+                 r"\bbbmp\b|\bgba\b|e-?aasthi|\bepid\b|mutation|ಆಸ್ತಿ ತೆರಿಗೆ|संपत्ति कर|प्रॉपर्टी टैक्स", t):
+        return "khata"
     if re.search(r"electric|bescom|bijli|current|karent|power|light|meter|ವಿದ್ಯುತ್|ಕರೆಂಟ್|ಬೆಸ್ಕಾಂ|ಲೈಟ್|बिजली|"
                  r"बेस्कॉम|लाइट|करंट|fuse|ಫ್ಯೂಸ್|फ्यूज", t):
         return "electricity"
+    # property records (GBA / BBMP e-Khata). Plain "खाता"/"ಖಾತೆ" are left out:
+    # they also mean a bank or BESCOM account. Checked after electricity for the same reason.
+    if re.search(r"e-?\s?kh?atha?\b|\bkhatha\b|\b[ab][- ]khata\b|\bkhata\b|ಖಾತಾ|ಇ-ಖಾತೆ|ई-?\s?खाता|property tax|"
+                 r"\bbbmp\b|\bgba\b|e-?aasthi|\bepid\b|mutation|ಆಸ್ತಿ ತೆರಿಗೆ|संपत्ति कर|प्रॉपर्टी टैक्स", t):
+        return "khata"
     if re.search(r"\bitr\b|income tax|tax return|aaykar|आयकर|ಆದಾಯ ತೆರಿಗೆ|इनकम टैक्स", t):
         return "itr"
     if re.search(r"other|something else|kuch aur|aur kuch|ಬೇರೆ|कुछ और|दूसरा", t):
@@ -154,6 +163,8 @@ def ration_problem(text: str) -> Optional[str]:
     t = (text or "").lower()
     if re.search(r"finger|thumb|biometric|angutha|anguta|अंगूठा|बायोमेट्रिक|ಬೆರಳಚ್ಚು|ಬೆರಳು|ಹೆಬ್ಬೆರಳು|e-?kyc|ekyc", t):
         return "biometric"
+    if re.search(r"cancel|deleted|name add|add name|modification|correction|address change|update card|ತಿದ್ದುಪಡಿ|ರದ್ದು|ಹೆಸರು ಸೇರಿಸ|नाम जोड़|रद्द|संशोधन", t):
+        return "card_modification"
     if re.search(r"\bless\b|kam\b|कम|ಕಡಿಮೆ|short|only \d|sirf|सिर्फ|ಮಾತ್ರ", t):
         return "less_given"
     if re.search(r"not (?:given|get|got|received)|didn'?t (?:get|give)|nahi mila|nahi diya|नहीं मिला|नहीं दिया|"
@@ -192,6 +203,40 @@ def ration_extract(text: str) -> dict:
     return out
 
 
+def khata_problem(text: str) -> Optional[str]:
+    t = (text or "").lower()
+    if re.search(r"b[- ]?to[- ]?a|b khata to a|new khata|ಹೊಸ ಖಾತ|ಬಿ ಇಂದ ಎ|ಬಿ ಖಾತ|नया खाता", t):
+        return "b_to_a_pending"
+    if re.search(r"mutation|transfer|reject|rejected|ತಿರಸ್ಕೃತ|ಮ್ಯುಟೇಶನ್|ವರ್ಗಾವಣೆ|म्यूटेशन|रिजेक्ट|ट्रांसफर", t):
+        return "mutation_rejected"
+    if re.search(r"mismatch|wrong name|spelling|dimension|area wrong|correction|clubbed|ಹೆಸರು ತಪ್ಪು|ತಿದ್ದುಪಡಿ|ವಿಸ್ತೀರ್ಣ|नाम गलत|स्पेलिंग", t):
+        return "name_area_mismatch"
+    if re.search(r"final|draft|pending|stuck|delay|not issued|ಬಾಕಿ|ವಿಳಂಬ|ಅಂತಿಮ|पेंडिंग|देरी|फाइनल|फ़ाइनल", t):
+        return "final_stuck"
+    return None
+
+
+def khata_extract(text: str) -> dict:
+    """e-Khata fields volunteered in free speech."""
+    t = normalize_digits(text or "")
+    low = t.lower()
+    out: dict = {}
+    m = re.search(r"(?:epid|e-pid|pid|sas|application|sakala|ಇಪಿಐಡಿ|ಅರ್ಜಿ|आवेदन)[^\dA-Za-z]{0,20}([A-Za-z0-9][\w/-]{6,17})", t, re.I)
+    if m and sum(ch.isdigit() for ch in m.group(1)) >= 6:
+        out["epid"] = re.sub(r"[\s/-]", "", m.group(1)).upper()
+    else:
+        m2 = re.search(r"\b(\d{10})\b", t)
+        if m2:
+            out["epid"] = m2.group(1)
+    kp = khata_problem(low)
+    if kp:
+        out["khata_problem"] = kp
+    dt = spoken_date(t)
+    if dt:
+        out["khata_applied_date"] = dt
+    return out
+
+
 _NOT_ID = {"RRNO", "ACCOUNT", "ACCOUNTID", "BESCOM"}
 
 
@@ -212,6 +257,8 @@ ID_RULES = {
     # BESCOM prints a 10-digit Account ID on every bill; older bills show an RR number with letters (e.g. MS6SH52309)
     "account_id": {"digits": (10, 10), "alnum": (5, 15)},
     "ration_card_number": {"digits": (10, 15), "alnum": None},
+    # GBA/BBMP ePID & SAS Property Tax ID are 10 digits; Sakala GSC / e-Aasthi application IDs can be alphanumeric (7-18 chars)
+    "epid": {"digits": (8, 14), "alnum": (6, 18)},
 }
 
 
@@ -241,11 +288,11 @@ def parse_for_field(field: str, text: str) -> Optional[str]:
         return None
     if field not in ("notice_received",) and yes_no(t) and len(t.split()) <= 3:
         return None  # "yes" / "no" is never a name, a place or a number
-    if field == "account_id":
+    if field in ("account_id", "epid"):
         rr = alnum_id(t)
         if rr:
             return rr
-    if field in ("account_id", "ration_card_number", "application_number"):
+    if field in ("account_id", "ration_card_number", "application_number", "epid"):
         m = re.search(r"\d[\d\s/-]{3,20}\d", t)
         if not m:
             return None
@@ -266,7 +313,7 @@ def parse_for_field(field: str, text: str) -> Optional[str]:
             return m.group(0)
         n = _first_int(t)
         return str(n) if n is not None else ("0" if re.search(r"nothing|kuch nahi|कुछ नहीं|ಏನೂ ಇಲ್ಲ|zero", t.lower()) else None)
-    if field in ("bill_date", "due_date", "outage_since", "disconnection_date", "complaint_date", "application_date"):
+    if field in ("bill_date", "due_date", "outage_since", "disconnection_date", "complaint_date", "application_date", "khata_applied_date"):
         return spoken_date(t)
     if field == "notice_received":
         return yes_no(t)
@@ -281,6 +328,8 @@ def parse_for_field(field: str, text: str) -> Optional[str]:
         return None
     if field == "ration_problem":
         return ration_problem(t) or ("other" if len(t) > 3 else None)
+    if field == "khata_problem":
+        return khata_problem(t) or ("other" if len(t) > 3 else None)
     if field == "ration_card_type":
         return ration_extract(t).get("ration_card_type")
     if field == "ration_month":
