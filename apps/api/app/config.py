@@ -16,6 +16,8 @@ SUPABASE_ANON_KEY = os.getenv("SUPABASE_ANON_KEY", "")
 # Citizen sign-in: "supabase" = phone + SMS OTP through Supabase Auth; "dev" = OTP printed in the API log (local
 # testing only); empty = no OTP (phone number only, the old demo behaviour).
 PHONE_OTP = os.getenv("STENO_PHONE_OTP", "").strip().lower()
+DEMO_OTP_CODE = os.getenv("STENO_DEMO_OTP_CODE", "246810").strip()  # STENO_PHONE_OTP=demo: this fixed code works
+DEMO_OTP_PHONE = os.getenv("STENO_DEMO_OTP_PHONE", "9000000001").strip()
 ANTHROPIC_API_KEY = os.getenv("ANTHROPIC_API_KEY", "")
 LLM_MODEL = os.getenv("STENO_LLM_MODEL", "claude-opus-5-5")
 LLM_EFFORT = os.getenv("STENO_LLM_EFFORT", "low")
@@ -82,7 +84,8 @@ def provider_status() -> dict:
         "embeddings": "cohere" if COHERE_API_KEY else ("jina" if JINA_API_KEY else ("openai" if OPENAI_API_KEY else "local_hash")),
         "reranker": "cohere" if COHERE_API_KEY else ("jina" if JINA_API_KEY else "local_lexical"),
         "pilot_govops_mode": PILOT_GOVOPS_MODE,
-        "citizen_otp": PHONE_OTP if PHONE_OTP in ("supabase", "dev") else False,
+        "citizen_otp": PHONE_OTP if PHONE_OTP in ("supabase", "dev", "demo") else False,
+        **({"demo_login": {"phone": DEMO_OTP_PHONE, "code": DEMO_OTP_CODE}} if PHONE_OTP == "demo" else {}),
         "officer_login": bool(OFFICER_PIN) or any(DEPARTMENT_PINS.values()),
         "officer_departments": [d for d in DEPARTMENTS if DEPARTMENT_PINS.get(d) or OFFICER_PIN]
                                + (["all"] if OFFICER_PIN else []),

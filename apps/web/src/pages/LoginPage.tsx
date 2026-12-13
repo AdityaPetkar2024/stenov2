@@ -36,7 +36,8 @@ export default function LoginPage({ initial = 'choose' }: { initial?: 'choose' |
   const [codeSent, setCodeSent] = useState(false)
   const [code, setCode] = useState('')
   const [wait, setWait] = useState(0)
-  useEffect(() => { api.health().then((h) => { const d: string[] = h.providers?.officer_departments ?? []; if (d.length) { setDepts(d); setDept(d[0]) }; setOtpMode(h.providers?.citizen_otp || false) }).catch(() => {}) }, [])
+  const [demoLogin, setDemoLogin] = useState<{ phone: string; code: string } | null>(null)
+  useEffect(() => { api.health().then((h) => { const d: string[] = h.providers?.officer_departments ?? []; if (d.length) { setDepts(d); setDept(d[0]) }; setOtpMode(h.providers?.citizen_otp || false); setDemoLogin(h.providers?.demo_login ?? null) }).catch(() => {}) }, [])
   useEffect(() => { if (wait <= 0) return; const id = setTimeout(() => setWait(wait - 1), 1000); return () => clearTimeout(id) }, [wait])
 
 
@@ -170,6 +171,15 @@ export default function LoginPage({ initial = 'choose' }: { initial?: 'choose' |
               <StampMic size={92} onClick={mic} state={busy ? 'busy' : rec ? 'listening' : 'idle'} label={t(lang, 'login.say_number')} />
               <div className="text-lg font-semibold text-ink-soft">{t(lang, 'login.say_number')}</div>
             </div>
+            {demoLogin && (
+              <div data-testid="demo-login" className="mt-5 rounded-2xl border-2 border-dashed border-stamp bg-paper p-4 text-ink">
+                <p className="font-extrabold text-stamp">Demo login for judges</p>
+                <p className="mt-1 text-lg">Mobile: <b className="font-mono">{demoLogin.phone}</b> · OTP: <b className="font-mono">{demoLogin.code}</b></p>
+                <p className="text-sm text-ink-soft">Any 10-digit number works with this code. No SMS is sent in demo mode.</p>
+                <button type="button" onClick={() => { setPhone(demoLogin.phone); setCodeSent(false); setErr('') }}
+                  className="mt-2 rounded-xl bg-stamp px-4 py-2 font-bold text-white">Use demo number</button>
+              </div>
+            )}
             <label className="mt-5 block text-sm font-semibold text-ink-soft">{t(lang, 'login.phone')}
               <input value={phone} onChange={(e) => { setPhone(e.target.value); setCodeSent(false) }} inputMode="numeric" autoComplete="tel"
                 className="mt-1 block min-h-16 w-full rounded-2xl border-[1.5px] border-rule bg-paper px-4 font-mono text-3xl tracking-widest text-ink outline-none focus:border-stamp-bright"

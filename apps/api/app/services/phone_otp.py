@@ -32,7 +32,7 @@ class OtpError(Exception):
 
 
 def mode() -> str:
-    return config.PHONE_OTP if config.PHONE_OTP in ("supabase", "dev") else ""
+    return config.PHONE_OTP if config.PHONE_OTP in ("supabase", "dev", "demo") else ""
 
 
 def _e164(phone10: str) -> str:
@@ -63,6 +63,8 @@ def _detail(r: httpx.Response) -> str:
 
 def send(phone10: str) -> dict:
     now = time.time()
+    if mode() == "demo":  # fixed code shown on the login screen; no SMS, no rate limit (shared demo numbers)
+        return {"sent": True, "resend_after_s": 5, "expires_in_s": CODE_TTL_S}
     recent = [t for t in _sent.get(phone10, []) if now - t < SEND_WINDOW_S]
     if recent and now - recent[-1] < RESEND_AFTER_S:
         raise OtpError(429, f"wait {int(RESEND_AFTER_S - (now - recent[-1])) + 1} seconds before asking for a new code")
@@ -91,6 +93,10 @@ def verify(phone10: str, code: str) -> dict:
     if not 4 <= len(code) <= 10:
         raise OtpError(422, "enter the code from the SMS")
     m = mode()
+    if m == "demo":
+        if not hmac.compare_digest(code, config.DEMO_OTP_CODE):
+            raise OtpError(401, "wrong or expired code")
+        return {"provider_user_id": f"demo:{phone10}"}
     if m == "supabase":
         r = _supabase("verify", {"type": "sms", "phone": _e164(phone10), "token": code})
         if r.status_code in (400, 401, 403, 422):

@@ -19,3 +19,16 @@ def test_bescom_office_word_regex_is_cached():
     offices.bescom_office("Jayanagar")
     assert offices._wb.cache_info().hits > 0
     assert offices._wb.cache_info().currsize == first
+
+
+def test_demo_otp_mode_accepts_only_the_fixed_code(monkeypatch):
+    from app import config
+    from app.services import phone_otp
+    monkeypatch.setattr(config, "PHONE_OTP", "demo")
+    monkeypatch.setattr(config, "DEMO_OTP_CODE", "246810")
+    for _ in range(8):  # shared demo number: no rate limit
+        assert phone_otp.send("9000000001")["sent"]
+    assert phone_otp.verify("9000000001", "246810")["provider_user_id"] == "demo:9000000001"
+    import pytest
+    with pytest.raises(phone_otp.OtpError):
+        phone_otp.verify("9000000001", "111111")
