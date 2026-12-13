@@ -345,6 +345,13 @@ def process(case_id: str, text: Optional[str] = None, choice: Optional[Choice] =
             loc = locations.check(val or cp, c.get("department"))
             if not loc["ok"]:
                 return _bad_location(case_id, st, card, lang, loc, val or cp)
+            if (loc.get("place") == "Bengaluru" and c.get("department") != "ration" and not st.get("area_asked")
+                    and not re.search(r"\b56[0-2]\d{3}\b", loc["value"])):
+                # "Bengaluru" alone cannot pick one of its BESCOM sub-divisions: ask for the area once
+                st["area_asked"] = True
+                _save_st(case_id, st)
+                _say(case_id, Qs.say("location_need_area", lang), lang, "intake", _field_options(card, "taluk", lang, case_id))
+                return
             val = loc["value"]
         if val is not None and answers.check_id(asked, val):
             return _bad_id(case_id, st, card, lang, asked, val)

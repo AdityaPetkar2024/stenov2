@@ -66,6 +66,8 @@ def bescom_office(locality: str | None) -> dict | None:
     q = _norm(locality or "")
     if len(q) < 3:
         return None
+    if re.sub(r"\b(bengaluru|bangalore|blr|city|urban|karnataka)\b", "", q).strip(" ,") == "":
+        return None  # the city alone has dozens of sub-divisions: never guess one
     best, best_score = None, 0
     for u in _bescom_units():
         names = [_norm(u["unit"])] + [_norm(a) for a in u["areas_list"]]
