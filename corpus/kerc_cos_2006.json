@@ -1,0 +1,42 @@
+{
+ "id": "kerc_cos_2006",
+ "title": "Conditions of Supply of Electricity of Distribution Licensees in Karnataka",
+ "issuing_authority": "Karnataka Electricity Regulatory Commission",
+ "jurisdiction": "karnataka",
+ "department": "electricity",
+ "effective_from": "2006-06-17",
+ "effective_until": null,
+ "source_url": "https://kerc.karnataka.gov.in/storage/pdf-files/Regulations/ConditionsofSupplyofElectricitywithIandIIAmendments.pdf",
+ "verified_at": "2026-12-10",
+ "source_note": "With I and II amendments; later amendments (to 2023) not yet ingested",
+ "chunks": [
+  {
+   "id": "kerc_cos_29_01",
+   "parent_section_id": "kerc_cos_29",
+   "section_ref": "Clause 29.01",
+   "heading": "Bills payment / recovery of power supply charges",
+   "content": "29.01 The procedure as specified in K.E.R.C. (Electricity Supply) Code, 2004(Annex-4) shall be followed."
+  },
+  {
+   "id": "kerc_cos_29_02",
+   "parent_section_id": "kerc_cos_29",
+   "section_ref": "Clause 29.02",
+   "heading": "Bills payment / recovery of power supply charges",
+   "content": "29.02 In case of belated payment, charge as per Clause 29.05 shall be levied."
+  },
+  {
+   "id": "kerc_cos_29_03",
+   "parent_section_id": "kerc_cos_29",
+   "section_ref": "Clause 29.03",
+   "heading": "Bills payment / recovery of power supply charges",
+   "content": "29.03 Supplemental claims: For preferring the supplemental claims, the Licensee shall serve a provisional Assessment order with 15 days‟ notice to the Consumer to file his objections, if any, against the provisional Assessment order on account of faulty meter or short claims caused due to erroneous billing and obtain his reply. After considering the objections of the Consumer, the Licensee shall issue the final order. The Consumer shall be intimated to make the payment within 15 days of the date of intimation, failing which, the power supply to the installation shall be disconnected and such amount shall be deemed to be arrears of electricity charges. The Licensee shall indicate in the final order, the provisions of K.E.R.C. (Consumer Grievance Redrressal Form and Ombudsman) Regulations, 2004."
+  },
+  {
+   "id": "kerc_cos_29_03_note",
+   "parent_section_id": "kerc_cos_29",
+   "section_ref": "Clause 29.03 Note",
+   "heading": "Bills payment / recovery of power supply charges",
+   "content": "Note: 1) If the due date happens to be a holiday for the office of issue, the next working day shall be deemed to be the due date. 2) Any complaint with regard to errors in the bill shall be made either in person or in writing to the office of issue and the amount of such bill shall be paid under protest within the due date. The Licensee shall accept the cash / cheque / D.D. at the cash counter, if the payment is made under protest."
+  }
+ ]
+}

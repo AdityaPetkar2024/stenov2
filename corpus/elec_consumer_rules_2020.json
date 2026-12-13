@@ -1,0 +1,427 @@
+{
+ "id": "elec_consumer_rules_2020",
+ "title": "Electricity (Rights of Consumers) Rules, 2020",
+ "issuing_authority": "Ministry of Power, Government of India",
+ "jurisdiction": "india",
+ "department": "electricity",
+ "effective_from": "2020-12-31",
+ "effective_until": null,
+ "source_url": "https://merc.gov.in/wp-content/uploads/2022/07/1.-Gazette_Electricity-Rights-of-Consumers-Rules-2020-1.pdf",
+ "verified_at": "2026-12-10",
+ "source_note": "Gazette of India Extraordinary, 31 Dec 2020 (copy hosted by MERC)",
+ "chunks": [
+  {
+   "id": "elec_consumer_rules_2020_r4_1",
+   "parent_section_id": "elec_consumer_rules_2020_r4",
+   "section_ref": "Rule 4(1)",
+   "heading": "Release of new connection and modification in existing connection",
+   "content": "(1) The distribution licensee shall prominently display on its website and on the notice board in all its offices, the following; namely:- (a) detailed procedure for grant of new connection, temporary connection, shifting of meter or, service line, change of consumer category, enhancement of load, reduction of load or change in name, transfer of ownership and shifting of premises etc; (b) address and telephone numbers of offices where filled-up application forms can be submitted; (c) address of website for online submission of application form; (d) complete list of copies of the documents required to be attached with the application; (e) all applicable charges to be deposited by the applicant."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r4_2",
+   "parent_section_id": "elec_consumer_rules_2020_r4",
+   "section_ref": "Rule 4(2)",
+   "heading": "Release of new connection and modification in existing connection",
+   "content": "(2) Application forms for all type of connections as well as modification in existing connection shall be available at all the local offices of the distribution licensee free of cost as well as on its website for free download."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r4_3",
+   "parent_section_id": "elec_consumer_rules_2020_r4",
+   "section_ref": "Rule 4(3)",
+   "heading": "Release of new connection and modification in existing connection",
+   "content": "(3) The distribution licensee shall create a web portal and a mobile app for submission of online application forms."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r4_4",
+   "parent_section_id": "elec_consumer_rules_2020_r4",
+   "section_ref": "Rule 4(4)",
+   "heading": "Release of new connection and modification in existing connection",
+   "content": "(4) The applicant shall have an option to submit an application form in hard copy form or an electronic means such as online through web portal or mobile app of distribution licensee."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r4_5",
+   "parent_section_id": "elec_consumer_rules_2020_r4",
+   "section_ref": "Rule 4(5)",
+   "heading": "Release of new connection and modification in existing connection",
+   "content": "(5) In case hard copy of the application form is submitted, the same shall be scanned and uploaded on the website as soon as it is received and acknowledgement with the registration number for that applicant shall be generated and intimated to the applicant."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r4_6",
+   "parent_section_id": "elec_consumer_rules_2020_r4",
+   "section_ref": "Rule 4(6)",
+   "heading": "Release of new connection and modification in existing connection",
+   "content": "(6) In case of online application form through web portal or mobile app of distribution licensee, the acknowledgement with the registration number shall be generated on submission of application."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r4_7",
+   "parent_section_id": "elec_consumer_rules_2020_r4",
+   "section_ref": "Rule 4(7)",
+   "heading": "Release of new connection and modification in existing connection",
+   "content": "(7) An application, complete with all the required information, shall be deemed to be received on the date of generation of acknowledgement with registration number. In case of hard copy submission, the acknowledgement with registration number shall be generated within such period as may be specified by the Commission, not exceeding twenty four hours, of receipt of the application, complete with all the required information."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r4_8",
+   "parent_section_id": "elec_consumer_rules_2020_r4",
+   "section_ref": "Rule 4(8)",
+   "heading": "Release of new connection and modification in existing connection",
+   "content": "(8) The application tracking mechanism based on the unique registration number shall be provided by the distribution licensee through web-based application or mobile app or through SMS or by any other mode to monitor the status of processing of the application like receipt of application, site inspection, issuance of demand note, external connection, meter installation and electricity flow."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r4_9",
+   "parent_section_id": "elec_consumer_rules_2020_r4",
+   "section_ref": "Rule 4(9)",
+   "heading": "Release of new connection and modification in existing connection",
+   "content": "(9) For new connections up to a load of 10 kW or such higher load as may be specified by the Commission, the application form shall be accompanied with only two mandatory documents- (1) identity proof (i.e. Passport, Aadhar Card etc.) of the applicant; and (2) proof of applicant’s ownership or occupancy over the premises for which new connection is being sought or in the absence of any proof of ownership or occupancy, any other address poof not given as part of identity proof under (1) above. For new connections beyond the specified load, and modification of existing connection, the Commission shall explicitly specify the documents required to be submitted with the application."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r4_10",
+   "parent_section_id": "elec_consumer_rules_2020_r4",
+   "section_ref": "Rule 4(10)",
+   "heading": "Release of new connection and modification in existing connection",
+   "content": "(10) In case, an agreement is required to be executed between distribution licensee and the consumer, the same shall become the part of the application form and there shall not be any requirement of a separate agreement form."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r4_11",
+   "parent_section_id": "elec_consumer_rules_2020_r4",
+   "section_ref": "Rule 4(11)",
+   "heading": "Release of new connection and modification in existing connection",
+   "content": "(11) The Commission shall specify the maximum time period, post submission of application complete in all respect, not exceeding seven days in metro cities, fifteen days in other municipal areas and thirty days in rural areas, within which the distribution licenses shall provide new connection and modify an existing connection: Provided that where such supply requires extension of distribution mains, or commissioning of new sub-stations, the distribution licensee shall supply the electricity to such premises immediately after such extension or commissioning or within such period as may be specified by the Commission."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r4_12",
+   "parent_section_id": "elec_consumer_rules_2020_r4",
+   "section_ref": "Rule 4(12)",
+   "heading": "Release of new connection and modification in existing connection",
+   "content": "(12) If a distribution licensee fails to supply electricity within the period specified by the Commission, it shall be liable to a penalty as may be determined by the Commission, which shall not exceed one thousand rupees for each day of default."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r4_13",
+   "parent_section_id": "elec_consumer_rules_2020_r4",
+   "section_ref": "Rule 4(13)",
+   "heading": "Release of new connection and modification in existing connection",
+   "content": "(13) For electrified areas up to 150 kW or such higher load as the Commission may specify the connection charges for new connection shall be fixed on the basis of the load, category of connection sought and average cost of connection of the distribution licensee so as to avoid site inspection and estimation of demand charges for each and every case individually. The demand charges, in such cases, may be paid at the time of application for new connection."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r5_1",
+   "parent_section_id": "elec_consumer_rules_2020_r5",
+   "section_ref": "Rule 5(1)",
+   "heading": "Metering",
+   "content": "(1) No connection shall be given without a meter and such meter shall be the smart pre-payment meter or pre-payment meter. Any exception to the smart meter or prepayment meter shall have to be duly approved by the Commission. The Commission, while doing so, shall record proper justification for allowing the deviation from installation of the smart pre-payment meter or pre-payment meter."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r5_2",
+   "parent_section_id": "elec_consumer_rules_2020_r5",
+   "section_ref": "Rule 5(2)",
+   "heading": "Metering",
+   "content": "(2) At the time of seeking a new connection the consumer shall have the option to - (a) purchase the meter, MCB or CB and associated equipment himself; or (b) require that the meter, MCB or CB and associated equipment be supplied by the distribution licensee, on payment of applicable charges."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r5_3",
+   "parent_section_id": "elec_consumer_rules_2020_r5",
+   "section_ref": "Rule 5(3)",
+   "heading": "Metering",
+   "content": "(3) The distribution licensee shall ensure that tested and sealed meters of approved meter manufacturers are available to consumers for purchase and information of the places from where the consumers can purchase them is made available on its website."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r5_4",
+   "parent_section_id": "elec_consumer_rules_2020_r5",
+   "section_ref": "Rule 5(4)",
+   "heading": "Metering",
+   "content": "(4) The meter shall be read at least once in every billing cycle in urban as well as rural areas by an authorised representative of the distribution licensee."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r5_5",
+   "parent_section_id": "elec_consumer_rules_2020_r5",
+   "section_ref": "Rule 5(5)",
+   "heading": "Metering",
+   "content": "(5) In case of smart meters, the meters shall be read remotely at least once in every month and in case of other pre-payment meters, the meters shall be read by an authorised representative of the distribution licensee at least once in every three months. The data regarding energy consumption shall be made available to the consumer, through website or mobile App or SMS, etc. Consumers having smart pre-payment meters may also be given the data access for checking their consumption on real time basis."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r5_6",
+   "parent_section_id": "elec_consumer_rules_2020_r5",
+   "section_ref": "Rule 5(6)",
+   "heading": "Metering",
+   "content": "(6) For post payment meters, if the meter is inaccessible to the meter reader on two consecutive meter reading dates, the consumer shall have the option to send the picture of the meter indicating the meter reading and date of meter reading through registered mobile or through e-mail. In such a case, distribution licensee may not send any notice or provisional bill to the consumer"
+  },
+  {
+   "id": "elec_consumer_rules_2020_r5_7",
+   "parent_section_id": "elec_consumer_rules_2020_r5",
+   "section_ref": "Rule 5(7)",
+   "heading": "Metering",
+   "content": "(7) Testing of meters shall be done by the distribution licensee within a period as may be specified by the Commission, not exceeding thirty days, of receipt of the complaint from the consumer about their meter readings not being commensurate with his consumption of electricity, stoppage of meter, damage to the seal, burning or damage of the meter, etc."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r5_8",
+   "parent_section_id": "elec_consumer_rules_2020_r5",
+   "section_ref": "Rule 5(8)",
+   "heading": "Metering",
+   "content": "(8) No test fee shall be charged from the consumer at the time of reporting if the meter is found to be defective or burnt due to reasons attributable to the consumer, the consumer shall bear the cost of new meter and test fee shall be charged from the consumer through subsequent bills."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r5_9",
+   "parent_section_id": "elec_consumer_rules_2020_r5",
+   "section_ref": "Rule 5(9)",
+   "heading": "Metering",
+   "content": "(9) The distribution licensee shall give a copy of the meter test report to the consumer duly signed by both the distribution licensee or their authorised representatives and the consumer, and retain one such copy as acknowledgment. The distribution licensee shall communicate the date and time for such test to the consumer and convey the said consumer to present at the site for testing. However, if the consumer chooses not to be present at the site for testing, the distribution licensee will carry out such testing and shall give the copy of the meter test report to the consumer for signing."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r5_10",
+   "parent_section_id": "elec_consumer_rules_2020_r5",
+   "section_ref": "Rule 5(10)",
+   "heading": "Metering",
+   "content": "(10) In case, during testing, the meter is found to be inaccurate, the excess or deficit charges shall be adjusted in the subsequent bills as specified by the Commission."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r5_11",
+   "parent_section_id": "elec_consumer_rules_2020_r5",
+   "section_ref": "Rule 5(11)",
+   "heading": "Metering",
+   "content": "(11) If a consumer disputes the results of testing, the meter shall be tested at a third party testing facility selected by the consumer from the list of third party testing agencies approved by the Commission. If it is successfully established that the results of this test are contrary to the results of the test performed by the distribution licensee, then the cost of undertaking such test shall be borne by the distribution licensee. However, in case it is established that the results of this test are same as the results of the test performed by the distribution licensee in sub-rule (7), then the cost of undertaking such test shall be borne by the Consumer. The meter test results and the meter data shall be issued to the consumer after such test has been completed and the said results are final and binding on both the consumer and the distribution licensee."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r5_12",
+   "parent_section_id": "elec_consumer_rules_2020_r5",
+   "section_ref": "Rule 5(12)",
+   "heading": "Metering",
+   "content": "(12) The list of third party agencies approved by the Commission shall be available in their various offices as well as on the website of the distribution licensee."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r5_13",
+   "parent_section_id": "elec_consumer_rules_2020_r5",
+   "section_ref": "Rule 5(13)",
+   "heading": "Metering",
+   "content": "(13) Replacement of defective or burnt or stolen meters shall be done,- (a) either on consumer’s complaint or upon inspection by the distribution licensee, if the meter is prima facie found to be defective or burnt or stolen not due to causes attributable to the consumer, the licensee shall restore supply through a new meter at its own cost within the timelines as specified by the Commission; (b) if, after investigation, it is found that the meter has become defective or burnt or stolen due to causes attributable to the consumer, the necessary charges shall be recovered from the consumer as specified by the Commission; (c) within a time period, to be specified by the Commission not exceeding twenty-four hours in urban areas and seventy-two hours in rural areas by the distribution licensee."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r5_14",
+   "parent_section_id": "elec_consumer_rules_2020_r5",
+   "section_ref": "Rule 5(14)",
+   "heading": "Metering",
+   "content": "(14) Non-availability of meter shall not be a reason for delay in restoration of supply."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r5_15",
+   "parent_section_id": "elec_consumer_rules_2020_r5",
+   "section_ref": "Rule 5(15)",
+   "heading": "Metering",
+   "content": "(15) If the meter is installed outside the consumer’s premises, distribution licensee shall be responsible for safe custody of the meter, and if the same is installed within the consumer’s premises, the consumer shall be responsible for the safe custody of meter."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r6_1",
+   "parent_section_id": "elec_consumer_rules_2020_r6",
+   "section_ref": "Rule 6(1)",
+   "heading": "Billing and payment",
+   "content": "(1) Tariff for each category of consumers shall be displayed on distribution licensee’s website and consumers shall be notified of change in tariff including fuel surcharge and other charges, a full billing cycle ahead of time, through distribution licensee’s website as well as through energy bills."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r6_2",
+   "parent_section_id": "elec_consumer_rules_2020_r6",
+   "section_ref": "Rule 6(2)",
+   "heading": "Billing and payment",
+   "content": "(2) The distribution licensee shall prepare the bill for every billing cycle based on actual meter reading, except where pre-payment meters are installed, and the bill shall be delivered to the consumer by hand or post or courier or e-mail or any other electronic mode at least ten days prior to the due date of payment."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r6_3",
+   "parent_section_id": "elec_consumer_rules_2020_r6",
+   "section_ref": "Rule 6(3)",
+   "heading": "Billing and payment",
+   "content": "(3) In case of non-receipt of original bill, the consumer shall be entitled to get a duplicate copy of the bill and shall also have the option to deposit self-assessed bill as per the procedure approved by the Commission: Provided that the excess or deficit payment, as the case may be in case of self-assessment, shall be adjusted in the next bill or bills, as the case may be."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r6_4",
+   "parent_section_id": "elec_consumer_rules_2020_r6",
+   "section_ref": "Rule 6(4)",
+   "heading": "Billing and payment",
+   "content": "(4) In case of pre-payment metering, the distribution licensee shall issue the bill, to the consumer, on his or her request."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r6_5",
+   "parent_section_id": "elec_consumer_rules_2020_r6",
+   "section_ref": "Rule 6(5)",
+   "heading": "Billing and payment",
+   "content": "(5) The distribution licensee shall intimate the consumer about despatch of bill through SMS or email, or by both, SMS and e-mail, immediately and the intimation shall consist of the details of bill amount and the due date for payment."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r6_6",
+   "parent_section_id": "elec_consumer_rules_2020_r6",
+   "section_ref": "Rule 6(6)",
+   "heading": "Billing and payment",
+   "content": "(6) The distribution licensee shall also upload the bill on its website on the day of bill generation: Provided that the billing details of last one year for all consumers shall also be made available on the licensee’s website."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r6_7",
+   "parent_section_id": "elec_consumer_rules_2020_r6",
+   "section_ref": "Rule 6(7)",
+   "heading": "Billing and payment",
+   "content": "(7) The distribution licensee shall issue the first bill within a time period to be specified by the Commission, not exceeding two billing cycles, of energising a new connection where post payment meters are installed."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r6_8",
+   "parent_section_id": "elec_consumer_rules_2020_r6",
+   "section_ref": "Rule 6(8)",
+   "heading": "Billing and payment",
+   "content": "(8) In case the consumer does not receive the first bill within such period, he may complain, in writing, to the distribution licensee and the distribution licensee shall issue the bill within a time period, not exceeding seven days."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r6_9",
+   "parent_section_id": "elec_consumer_rules_2020_r6",
+   "section_ref": "Rule 6(9)",
+   "heading": "Billing and payment",
+   "content": "(9) The distribution licensee shall not generate more than two provisional bills for a consumer during one financial year and if the provisional billing continues for more than two billing cycles except under extraordinary situation due to force majeure, the consumer may refuse to pay the dues until bill is raised by the distribution licensee as per actual meter reading."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r6_10",
+   "parent_section_id": "elec_consumer_rules_2020_r6",
+   "section_ref": "Rule 6(10)",
+   "heading": "Billing and payment",
+   "content": "(10) If any bill is served with a delay of such period as specified by the Commission, not exceeding sixty days, the consumers shall be given a rebate of two to five percent as specified by the Commission."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r6_11",
+   "parent_section_id": "elec_consumer_rules_2020_r6",
+   "section_ref": "Rule 6(11)",
+   "heading": "Billing and payment",
+   "content": "(11) The information regarding the authority with whom grievance or complaint pertaining to bill can be lodged shall be provided along with the bill and the same shall also be made available on distribution licensees’ website."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r6_12",
+   "parent_section_id": "elec_consumer_rules_2020_r6",
+   "section_ref": "Rule 6(12)",
+   "heading": "Billing and payment",
+   "content": "(12) In case of vacation of premises, the distribution licensee shall arrange to take a special reading of the meter on receiving the consumer’s written request and issue a final bill including all arrears till the date of billing and issue a No-Dues Certificate on receiving final payment, within a time period not exceeding seven days from the receipt of such final payment."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r9_1",
+   "parent_section_id": "elec_consumer_rules_2020_r9",
+   "section_ref": "Rule 9(1)",
+   "heading": "Disconnection and reconnection",
+   "content": "(1) (a) In case a consumer desires that his meter to be permanently disconnected, he shall apply for the same to the distribution licensee and the licensee shall arrange for a special meter reading and prepare a final bill. (b) The disconnection shall be done immediately after payment of the final bill. The balance amount due to any consumption between the final reading and the permanent disconnection, if any, may be adjusted against the security amount with the distribution licensee. The remaining security deposit shall be refunded to the consumer within such period as specified by the Commission, not exceeding seven days."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r9_2",
+   "parent_section_id": "elec_consumer_rules_2020_r9",
+   "section_ref": "Rule 9(2)",
+   "heading": "Disconnection and reconnection",
+   "content": "(2) In case the disconnection has been done on account of non-payment of past dues, the licensee shall reconnect the consumer’s installation within such time as specified by the Commission, not exceeding six working hours of receipt of past dues and other charges as applicable."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r9_3",
+   "parent_section_id": "elec_consumer_rules_2020_r9",
+   "section_ref": "Rule 9(3)",
+   "heading": "Disconnection and reconnection",
+   "content": "(3) Pre-payment meters will be designed to automatically cut off supply when the amount credited is exhausted. This shall however not be treated as a disconnection and the supply will be resumed whenever the meter is recharged."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r13_1",
+   "parent_section_id": "elec_consumer_rules_2020_r13",
+   "section_ref": "Rule 13(1)",
+   "heading": "Compensation mechanism",
+   "content": "(1) Consumer shall be automatically compensated for those parameters which can be monitored remotely when it can be successfully established that there is a default in performance of the distribution licensee."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r13_2",
+   "parent_section_id": "elec_consumer_rules_2020_r13",
+   "section_ref": "Rule 13(2)",
+   "heading": "Compensation mechanism",
+   "content": "(2) The Commission shall notify regulations for establishment of mechanism, by the distribution licensee, for automatic payment of compensation amount determined under the provisions of sub-section (2) of section 57 of the Act within six months from the notification of these rules."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r13_3",
+   "parent_section_id": "elec_consumer_rules_2020_r13",
+   "section_ref": "Rule 13(3)",
+   "heading": "Compensation mechanism",
+   "content": "(3) The Commission shall oversee that the distribution licensee designs and maintains its distribution system in such a way that there is a gradual increase in the list of parameters, which can be monitored remotely and for which automatic compensation can be made to the consumer."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r13_4",
+   "parent_section_id": "elec_consumer_rules_2020_r13",
+   "section_ref": "Rule 13(4)",
+   "heading": "Compensation mechanism",
+   "content": "(4) The standards of performance for which the compensation is required to be paid by the distribution licensee include, but are not limited to, the following, namely:- (i) no supply to a consumer beyond a particular duration, to be specified by the Commission; (ii) number of interruptions in supply beyond the limits as specified by the Commission; (iii) time taken for connection, disconnection, reconnection, shifting; (iv) time taken for change in consumer category, load; (v) time taken for change in consumer details; (vi) time taken for replacement of defective meters; (vii) time period within which bills are to be served; (viii) time period of resolving voltage related complaints; and (ix) bill related complaints."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r13_5",
+   "parent_section_id": "elec_consumer_rules_2020_r13",
+   "section_ref": "Rule 13(5)",
+   "heading": "Compensation mechanism",
+   "content": "(5) The distribution licensee, within six months from the date of notification of the regulations by the Commission under sub-rule (2), shall create an online facility on which consumers may register and claim the compensation amount. The information in this regard shall be widely circulated among consumers through appropriate means including mass media, bills, SMS, e-mails or by uploading on licensee’s website."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r13_6",
+   "parent_section_id": "elec_consumer_rules_2020_r13",
+   "section_ref": "Rule 13(6)",
+   "heading": "Compensation mechanism",
+   "content": "(6) In all cases of compensation, the payment of compensation shall be made by adjustment against current or future bills for supply of electricity, within stipulated time from the determination of claim as specified by the Commission."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r14_1",
+   "parent_section_id": "elec_consumer_rules_2020_r14",
+   "section_ref": "Rule 14(1)",
+   "heading": "Call Centre for Consumer Services",
+   "content": "(1) For providing common services like new connection, disconnection, reconnection, shifting of connection, change in name and particulars, load change, replacement of meter, no supply, the distribution licensee shall establish a centralised 24x7 toll-free call centre with effect from such date as may be specified by the Commission."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r14_2",
+   "parent_section_id": "elec_consumer_rules_2020_r14",
+   "section_ref": "Rule 14(2)",
+   "heading": "Call Centre for Consumer Services",
+   "content": "(2) While other modes to provide services like paper application, email, mobile, website, etc., may continue, the licensees shall endeavour to provide all services through a common Customer Relation Manager (CRM) System to get a unified view of all the services requested, attended and pending, at the backend for better monitoring and analytics."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r14_3",
+   "parent_section_id": "elec_consumer_rules_2020_r14",
+   "section_ref": "Rule 14(3)",
+   "heading": "Call Centre for Consumer Services",
+   "content": "(3) The CRM shall have facilities for sms,email alerts, notifications to consumers and officers for events like receipt of application, completion of service, change in status of application, etc; online status tracking and auto escalation to higher level, if services are not provided within the specified time period."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r15_1",
+   "parent_section_id": "elec_consumer_rules_2020_r15",
+   "section_ref": "Rule 15(1)",
+   "heading": "Grievance redressal mechanism",
+   "content": "(1) The distribution licensee shall establish Consumer Grievance Redressal Forum (CGRF) under sub-section (5) of section 42 of the Act at different levels to cater the needs of the sub- division, division, circle, zone, company level. The forum shall be headed by an officer of the licensee of appropriate seniority. The forum shall consist of officers of the licensee and have not more than four members as consumer and prosumer representatives. The Appropriate Commission shall nominate one independent member who is familiar with the consumer affairs. The forum may be assigned different types of grievances depending on the nature of the grievance and the level at which it can be best resolved. Provided that the manner of appointment and the qualification and experience of the persons to be appointed as member of the forum and the procedure of dealing with the grievances of the consumers by the Forum and other similar matters would be as per the guidelines specified by the Commission."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r15_2",
+   "parent_section_id": "elec_consumer_rules_2020_r15",
+   "section_ref": "Rule 15(2)",
+   "heading": "Grievance redressal mechanism",
+   "content": "(2) The licensee shall specify the time within which various types of grievances by the different levels of the forums are to be resolved. Normally, a grievance shall be decided with in a period of thirty days and in any case not exceeding forty five days from the date of receipt of such grievance. The consumer aggrieved by the decision of sub-divisional or divisional or circle forum will have the option to approach the company level forum before making an appeal to the Ombudsman."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r15_3",
+   "parent_section_id": "elec_consumer_rules_2020_r15",
+   "section_ref": "Rule 15(3)",
+   "heading": "Grievance redressal mechanism",
+   "content": "(3) If a consumer's grievance is not redressed by the company level forum within the specified time or the consumer is not satisfied with the disposal of his grievance, he will be free to approach the Ombudsman appointed by the Commission."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r15_4",
+   "parent_section_id": "elec_consumer_rules_2020_r15",
+   "section_ref": "Rule 15(4)",
+   "heading": "Grievance redressal mechanism",
+   "content": "(4) The distribution licensee shall give wide publicity of the forum office, its complete address, contact details and procedure for registration of grievances through print and electronic media and notice boards of its various offices and also intimate the same to the consumers through electricity bills."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r15_5",
+   "parent_section_id": "elec_consumer_rules_2020_r15",
+   "section_ref": "Rule 15(5)",
+   "heading": "Grievance redressal mechanism",
+   "content": "(5) The distribution licensee shall set up a mechanism for monitoring of the grievances redressal."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r15_6",
+   "parent_section_id": "elec_consumer_rules_2020_r15",
+   "section_ref": "Rule 15(6)",
+   "heading": "Grievance redressal mechanism",
+   "content": "(6) The licensee will send quarterly reports to the Ombudsman and to the Commission, in respect of standards of performance, other performance parameters and consumer grievances related information showing the extent to which the time schedule has been followed in redressing the consumer grievances."
+  },
+  {
+   "id": "elec_consumer_rules_2020_r15_7",
+   "parent_section_id": "elec_consumer_rules_2020_r15",
+   "section_ref": "Rule 15(7)",
+   "heading": "Grievance redressal mechanism",
+   "content": "(7) The performance of CGRF shall be monitored by the Commission."
+  }
+ ]
+}

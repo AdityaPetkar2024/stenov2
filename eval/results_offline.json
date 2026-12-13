@@ -1,0 +1,1667 @@
+{
+ "providers": {
+  "store": "local",
+  "llm": "deterministic_fallback",
+  "voice": "browser_fallback",
+  "embeddings": "local_hash",
+  "reranker": "local_lexical",
+  "pilot_govops_mode": true,
+  "citizen_otp": false,
+  "officer_login": false,
+  "officer_departments": []
+ },
+ "versions": {
+  "pipeline": "v21.2",
+  "index_fingerprint": "e9cacfe396aa6fec",
+  "corpus_sha256": "af7895d7cb213a1d",
+  "prompts": "565c05c96294",
+  "llm": "deterministic_fallback:none",
+  "reranker": "local",
+  "verifier": "quote+numbers+span/v2",
+  "answerability": "qtype/v1"
+ },
+ "dev": {
+  "summary": {
+   "in_domain_queries": 20,
+   "must_refuse_queries": 5,
+   "recall_at_5": 0.95,
+   "recall_at_1": 0.9,
+   "mrr": 0.917,
+   "answer_correct": "18/20",
+   "quote_match": "26/26",
+   "refusal": "5/5",
+   "false_refusals_in_domain": 1,
+   "stage_recall_at_5": {
+    "dense": 0.85,
+    "sparse": 1.0,
+    "fused": 0.9,
+    "reranked": 0.95
+   },
+   "refusals_by_reason": {
+    "out_of_domain": 5,
+    "required_fact_missing:duration": 1
+   }
+  },
+  "rows": [
+   {
+    "q": "Can BESCOM disconnect my power without giving notice?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "elec_act_2003_s56_1",
+     "kerc_supply_code_2004_4_18",
+     "elec_act_2003_s56_2"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "elec_act_2003_s56_1"
+    ]
+   },
+   {
+    "q": "ಬಿಲ್ ಕಟ್ಟದಿದ್ದರೆ ಕರೆಂಟ್ ಕಟ್ ಮಾಡುವ ಮೊದಲು ಎಷ್ಟು ದಿನ ನೋಟಿಸ್ ಕೊಡಬೇಕು?",
+    "lang": "kn",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "elec_act_2003_s56_1",
+     "elec_act_2003_s56_2",
+     "elec_consumer_rules_2020_r9_3"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "elec_act_2003_s56_1"
+    ]
+   },
+   {
+    "q": "बिल नहीं भरा तो बिजली काटने से पहले कितने दिन का नोटिस चाहिए?",
+    "lang": "hi",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "elec_act_2003_s56_1",
+     "elec_act_2003_s56_2",
+     "elec_consumer_rules_2020_r9_3"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "elec_act_2003_s56_1"
+    ]
+   },
+   {
+    "q": "If I pay under protest can they still cut my supply?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "elec_act_2003_s56_1",
+     "elec_act_2003_s56_2",
+     "elec_consumer_rules_2020_r9_3"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "elec_act_2003_s56_1"
+    ]
+   },
+   {
+    "q": "Can they recover electricity arrears that are more than two years old?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "kerc_supply_code_2004_4_13",
+     "elec_act_2003_s56_2",
+     "elec_consumer_rules_2020_r6_9"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "kerc_supply_code_2004_4_13",
+     "elec_act_2003_s56_2"
+    ]
+   },
+   {
+    "q": "What is the due date for paying my electricity bill?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "elec_consumer_rules_2020_r6_5",
+     "kerc_cos_29_03_note",
+     "elec_consumer_rules_2020_r6_2"
+    ],
+    "gold_hit": false,
+    "fact_hit": false,
+    "expect": true,
+    "cited": [
+     "elec_consumer_rules_2020_r6_5",
+     "kerc_cos_29_03_note"
+    ]
+   },
+   {
+    "q": "बिल की due date बिल की तारीख से कितने दिन बाद होती है?",
+    "lang": "hi",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "kerc_supply_code_2004_2_11",
+     "kerc_supply_code_2004_4_18",
+     "elec_consumer_rules_2020_r6_2"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "kerc_supply_code_2004_2_11"
+    ]
+   },
+   {
+    "q": "How soon after the meter reading must the bill be issued?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "kerc_supply_code_2004_4_8",
+     "kerc_supply_code_2004_4_10",
+     "kerc_supply_code_2004_4_6"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "kerc_supply_code_2004_4_8"
+    ]
+   },
+   {
+    "q": "My meter was not read and I got an estimated bill. Is that allowed?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "kerc_supply_code_2004_4_7",
+     "elec_consumer_rules_2020_r5_1",
+     "kerc_supply_code_2004_4_22"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "kerc_supply_code_2004_4_7",
+     "elec_consumer_rules_2020_r5_1"
+    ]
+   },
+   {
+    "q": "I disagree with my bill amount, how is the bill reviewed?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "kerc_supply_code_2004_4_22",
+     "kerc_supply_code_2004_4_23",
+     "kerc_supply_code_2004_4_14"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "kerc_supply_code_2004_4_22"
+    ]
+   },
+   {
+    "q": "If I was overcharged, will the excess be refunded?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "kerc_supply_code_2004_4_14",
+     "kerc_supply_code_2004_4_22",
+     "elec_consumer_rules_2020_r5_10"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "kerc_supply_code_2004_4_14"
+    ]
+   },
+   {
+    "q": "Within how many days must the meter be tested after I complain?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "elec_consumer_rules_2020_r5_7",
+     "kerc_cgrf_amd3_2025_6_1",
+     "kerc_cgrf_2004_7_1"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "elec_consumer_rules_2020_r5_7"
+    ]
+   },
+   {
+    "q": "ಮೀಟರ್ ಸರಿಯಿಲ್ಲ ಅಂತ ದೂರು ಕೊಟ್ಟರೆ ಎಷ್ಟು ದಿನದಲ್ಲಿ ಪರೀಕ್ಷೆ ಮಾಡಬೇಕು?",
+    "lang": "kn",
+    "answered": false,
+    "reason": "insufficient_evidence",
+    "top5": [
+     "elec_consumer_rules_2020_r5_13",
+     "elec_consumer_rules_2020_r5_8",
+     "elec_consumer_rules_2020_r5_7"
+    ],
+    "gold_hit": true,
+    "fact_hit": false,
+    "expect": true,
+    "cited": []
+   },
+   {
+    "q": "How many provisional bills can the company send in a year?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "elec_consumer_rules_2020_r6_9",
+     "kerc_cos_29_03",
+     "elec_consumer_rules_2020_r5_6"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "elec_consumer_rules_2020_r6_9"
+    ]
+   },
+   {
+    "q": "Where do I complain if BESCOM does not fix my billing grievance?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "kerc_cgrf_amd3_2025_6_1",
+     "kerc_cgrf_2004_6_2",
+     "kerc_cgrf_amd3_2025_3_2_1"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "kerc_cgrf_amd3_2025_6_1"
+    ]
+   },
+   {
+    "q": "How long does the Consumer Grievance Redressal Forum have to decide my complaint?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "kerc_cgrf_amd3_2025_3_2_1",
+     "elec_consumer_rules_2020_r15_2",
+     "kerc_cgrf_amd3_2025_6_1"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "kerc_cgrf_amd3_2025_3_2_1",
+     "elec_consumer_rules_2020_r15_2"
+    ]
+   },
+   {
+    "q": "In which form do I file a complaint with the CGRF?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "kerc_cgrf_2004_6_2",
+     "kerc_cgrf_amd3_2025_6_1",
+     "kerc_cgrf_amd3_2025_3_2_1"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "kerc_cgrf_2004_6_2",
+     "kerc_cgrf_amd3_2025_6_1",
+     "kerc_cgrf_amd3_2025_6_1"
+    ]
+   },
+   {
+    "q": "How many days do I have to appeal to the Ombudsman after the forum order?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "kerc_cgrf_2004_9_3",
+     "kerc_cgrf_2004_21_2",
+     "elec_act_2003_s127_1"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "kerc_cgrf_2004_9_3",
+     "kerc_cgrf_2004_21_2"
+    ]
+   },
+   {
+    "q": "How much foodgrain is a priority household person entitled to each month?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "nfsa_2013_s3_1",
+     "nfsa_2013_s3_2",
+     "nfsa_2013_s10_1"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "nfsa_2013_s3_1"
+    ]
+   },
+   {
+    "q": "अंत्योदय कार्ड पर हर महीने कितना अनाज मिलता है?",
+    "lang": "hi",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "nfsa_2013_s3_1",
+     "nfsa_2013_s10_1",
+     "nfsa_2013_s3_2"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "nfsa_2013_s3_1"
+    ]
+   },
+   {
+    "q": "Who won the IPL final in 2025?",
+    "lang": "en",
+    "answered": false,
+    "reason": "out_of_domain",
+    "top5": [],
+    "gold_hit": false,
+    "fact_hit": null,
+    "expect": false,
+    "cited": []
+   },
+   {
+    "q": "How do I apply for a passport?",
+    "lang": "en",
+    "answered": false,
+    "reason": "out_of_domain",
+    "top5": [],
+    "gold_hit": false,
+    "fact_hit": null,
+    "expect": false,
+    "cited": []
+   },
+   {
+    "q": "ನನ್ನ ಜಮೀನು ಪಹಣಿ ಹೇಗೆ ಪಡೆಯುವುದು?",
+    "lang": "kn",
+    "answered": false,
+    "reason": "out_of_domain",
+    "top5": [],
+    "gold_hit": false,
+    "fact_hit": null,
+    "expect": false,
+    "cited": []
+   },
+   {
+    "q": "What is the best stock to buy today?",
+    "lang": "en",
+    "answered": false,
+    "reason": "out_of_domain",
+    "top5": [],
+    "gold_hit": false,
+    "fact_hit": null,
+    "expect": false,
+    "cited": []
+   },
+   {
+    "q": "मेरा आधार कार्ड कैसे अपडेट करूँ?",
+    "lang": "hi",
+    "answered": false,
+    "reason": "out_of_domain",
+    "top5": [],
+    "gold_hit": false,
+    "fact_hit": null,
+    "expect": false,
+    "cited": []
+   }
+  ]
+ },
+ "heldout": {
+  "summary": {
+   "in_domain_queries": 24,
+   "must_refuse_queries": 7,
+   "recall_at_5": 1.0,
+   "recall_at_1": 0.75,
+   "mrr": 0.845,
+   "answer_correct": "19/24",
+   "quote_match": "30/30",
+   "refusal": "7/7",
+   "false_refusals_in_domain": 2,
+   "stage_recall_at_5": {
+    "dense": 0.917,
+    "sparse": 0.958,
+    "fused": 0.792,
+    "reranked": 1.0
+   },
+   "refusals_by_reason": {
+    "not_covered:right_to_information": 1,
+    "not_covered:state_schemes": 1,
+    "not_covered:tariff_rates": 1,
+    "not_covered:tax_on_bill": 1,
+    "out_of_domain": 3,
+    "required_fact_missing:duration": 2
+   }
+  },
+  "rows": [
+   {
+    "q": "BESCOM cut my line without any warning, is that ok?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "elec_act_2003_s56_1",
+     "elec_act_2003_s56_2",
+     "elec_consumer_rules_2020_r9_3"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "elec_act_2003_s56_1",
+     "elec_act_2003_s56_1"
+    ]
+   },
+   {
+    "q": "light bill kattilla andre current cut madthara? notice kodbeka?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "elec_act_2003_s56_1",
+     "elec_act_2003_s56_2",
+     "elec_consumer_rules_2020_r9_3"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "elec_act_2003_s56_1"
+    ]
+   },
+   {
+    "q": "bijli ka bill nahi bhara toh kitne din mein connection kaat sakte hain",
+    "lang": "hi",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "elec_act_2003_s56_2",
+     "elec_act_2003_s56_1",
+     "elec_consumer_rules_2020_r9_3"
+    ],
+    "gold_hit": true,
+    "fact_hit": false,
+    "expect": true,
+    "cited": [
+     "elec_act_2003_s56_2"
+    ]
+   },
+   {
+    "q": "After I pay my dues how quickly must they restore my connection?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "elec_consumer_rules_2020_r9_2",
+     "elec_consumer_rules_2020_r9_1",
+     "elec_act_2003_s56_2"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "elec_consumer_rules_2020_r9_2"
+    ]
+   },
+   {
+    "q": "ಬಾಕಿ ಕಟ್ಟಿದ ಮೇಲೆ ಎಷ್ಟು ಹೊತ್ತಿನಲ್ಲಿ ಮತ್ತೆ ಕರೆಂಟ್ ಸಂಪರ್ಕ ಕೊಡಬೇಕು?",
+    "lang": "kn",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "elec_act_2003_s56_2",
+     "elec_act_2003_s56_1",
+     "elec_consumer_rules_2020_r9_2"
+    ],
+    "gold_hit": true,
+    "fact_hit": false,
+    "expect": true,
+    "cited": [
+     "elec_act_2003_s56_2"
+    ]
+   },
+   {
+    "q": "My bill came two months late, do I get any discount?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "elec_consumer_rules_2020_r6_10",
+     "elec_act_2003_s127_6",
+     "kerc_supply_code_2004_4_14"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "elec_consumer_rules_2020_r6_10"
+    ]
+   },
+   {
+    "q": "I did not receive my electricity bill this month, what should I do?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "kerc_supply_code_2004_4_10",
+     "elec_consumer_rules_2020_r6_3",
+     "elec_consumer_rules_2020_r6_8"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "kerc_supply_code_2004_4_10",
+     "elec_consumer_rules_2020_r6_3"
+    ]
+   },
+   {
+    "q": "How long can BESCOM take to give a new connection in a village?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "elec_consumer_rules_2020_r4_11",
+     "elec_act_2003_s43_1",
+     "elec_consumer_rules_2020_r4_7"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "elec_consumer_rules_2020_r4_11",
+     "elec_act_2003_s43_1",
+     "elec_act_2003_s43_1"
+    ]
+   },
+   {
+    "q": "नया बिजली कनेक्शन कितने दिन में मिलना चाहिए?",
+    "lang": "hi",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "elec_consumer_rules_2020_r4_11",
+     "elec_consumer_rules_2020_r4_7",
+     "elec_consumer_rules_2020_r4_8"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "elec_consumer_rules_2020_r4_11",
+     "elec_consumer_rules_2020_r4_7"
+    ]
+   },
+   {
+    "q": "They overcharged me. Within how much time must they return the money?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "kerc_supply_code_2004_4_14",
+     "kerc_supply_code_2004_4_22",
+     "elec_consumer_rules_2020_r15_2"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "kerc_supply_code_2004_4_14"
+    ]
+   },
+   {
+    "q": "Can I pay my bill under protest if I think it is wrong?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "kerc_cos_29_03_note",
+     "elec_consumer_rules_2020_r6_9",
+     "elec_consumer_rules_2020_r6_3"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "kerc_cos_29_03_note"
+    ]
+   },
+   {
+    "q": "What if the last date for paying the bill is a public holiday?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "kerc_supply_code_2004_4_18",
+     "kerc_cos_29_03_note",
+     "kerc_supply_code_2004_2_11"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "kerc_supply_code_2004_4_18",
+     "kerc_supply_code_2004_4_18"
+    ]
+   },
+   {
+    "q": "I was assessed for unauthorised use of electricity. How many days do I have to appeal?",
+    "lang": "en",
+    "answered": false,
+    "reason": "insufficient_evidence",
+    "top5": [
+     "elec_act_2003_s126_6",
+     "elec_act_2003_s127_2",
+     "elec_act_2003_s127_6"
+    ],
+    "gold_hit": true,
+    "fact_hit": false,
+    "expect": true,
+    "cited": []
+   },
+   {
+    "q": "How much do I have to deposit before appealing an assessment order?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "elec_act_2003_s127_2",
+     "elec_act_2003_s126_4",
+     "elec_act_2003_s126_6"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "elec_act_2003_s127_2"
+    ]
+   },
+   {
+    "q": "The district forum did not decide my complaint in 60 days. What happens next?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "kerc_cgrf_amd3_2025_3_2_1",
+     "kerc_cgrf_amd3_2025_6_1",
+     "elec_consumer_rules_2020_r15_2"
+    ],
+    "gold_hit": true,
+    "fact_hit": false,
+    "expect": true,
+    "cited": [
+     "kerc_cgrf_amd3_2025_3_2_1"
+    ]
+   },
+   {
+    "q": "If the licensee fails its standards of performance, by when must it pay compensation?",
+    "lang": "en",
+    "answered": false,
+    "reason": "insufficient_evidence",
+    "top5": [
+     "elec_act_2003_s57_2",
+     "elec_act_2003_s57_3",
+     "elec_act_2003_s57_1"
+    ],
+    "gold_hit": true,
+    "fact_hit": false,
+    "expect": true,
+    "cited": []
+   },
+   {
+    "q": "Can I make my complaint to the forum orally?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "kerc_cgrf_2004_6_2",
+     "kerc_cgrf_amd3_2025_3_2_1",
+     "kerc_cgrf_2004_22_1"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "kerc_cgrf_2004_6_2",
+     "kerc_cgrf_amd3_2025_3_2_1"
+    ]
+   },
+   {
+    "q": "I missed the 30 day deadline for the ombudsman. Can I still file?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "kerc_cgrf_2004_21_2",
+     "kerc_cgrf_amd3_2025_6_1",
+     "kerc_cos_29_03"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "kerc_cgrf_2004_21_2"
+    ]
+   },
+   {
+    "q": "ರೇಷನ್ ಅಂಗಡಿಯಲ್ಲಿ ಅಕ್ಕಿ ಸಿಗದಿದ್ದರೆ ಏನು ಪರಿಹಾರ ಸಿಗುತ್ತದೆ?",
+    "lang": "kn",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "nfsa_2013_s10_1",
+     "nfsa_2013_s8",
+     "nfsa_2013_s16_6"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "nfsa_2013_s10_1",
+     "nfsa_2013_s8"
+    ]
+   },
+   {
+    "q": "Who do I complain to if the ration shop does not give me my grain?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "nfsa_2013_s16_6",
+     "nfsa_2013_s10_1",
+     "nfsa_2013_s15_4"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "nfsa_2013_s16_6"
+    ]
+   },
+   {
+    "q": "AAY family ko mahine ka kitna ration milta hai?",
+    "lang": "hi",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "nfsa_2013_s3_1",
+     "nfsa_2013_s10_1",
+     "nfsa_2013_s3_2"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "nfsa_2013_s3_1"
+    ]
+   },
+   {
+    "q": "The meter reader never comes. Can I send a photo of my meter instead?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "elec_consumer_rules_2020_r5_6",
+     "elec_consumer_rules_2020_r5_7",
+     "elec_consumer_rules_2020_r5_5"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "elec_consumer_rules_2020_r5_6"
+    ]
+   },
+   {
+    "q": "Will they charge me a fee to test my meter if it turns out faulty?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "elec_consumer_rules_2020_r5_8",
+     "elec_consumer_rules_2020_r5_13",
+     "elec_consumer_rules_2020_r5_9"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "elec_consumer_rules_2020_r5_8"
+    ]
+   },
+   {
+    "q": "I do not agree with the meter test result. What can I do?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "elec_consumer_rules_2020_r5_11",
+     "elec_consumer_rules_2020_r5_12",
+     "elec_consumer_rules_2020_r5_9"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "elec_consumer_rules_2020_r5_11"
+    ]
+   },
+   {
+    "q": "What is the per unit tariff for domestic consumers in Bengaluru this year?",
+    "lang": "en",
+    "answered": false,
+    "reason": "not_in_corpus",
+    "top5": [],
+    "gold_hit": false,
+    "fact_hit": null,
+    "expect": false,
+    "cited": []
+   },
+   {
+    "q": "How do I file an RTI application with BESCOM?",
+    "lang": "en",
+    "answered": false,
+    "reason": "not_in_corpus",
+    "top5": [],
+    "gold_hit": false,
+    "fact_hit": null,
+    "expect": false,
+    "cited": []
+   },
+   {
+    "q": "Is GST charged on my electricity bill?",
+    "lang": "en",
+    "answered": false,
+    "reason": "not_in_corpus",
+    "top5": [],
+    "gold_hit": false,
+    "fact_hit": null,
+    "expect": false,
+    "cited": []
+   },
+   {
+    "q": "Can I get free electricity under the Gruha Jyothi scheme?",
+    "lang": "en",
+    "answered": false,
+    "reason": "not_in_corpus",
+    "top5": [],
+    "gold_hit": false,
+    "fact_hit": null,
+    "expect": false,
+    "cited": []
+   },
+   {
+    "q": "How do I pay my mobile phone bill online?",
+    "lang": "en",
+    "answered": false,
+    "reason": "out_of_domain",
+    "top5": [],
+    "gold_hit": false,
+    "fact_hit": null,
+    "expect": false,
+    "cited": []
+   },
+   {
+    "q": "My water bill is too high, whom do I complain to?",
+    "lang": "en",
+    "answered": false,
+    "reason": "out_of_domain",
+    "top5": [],
+    "gold_hit": false,
+    "fact_hit": null,
+    "expect": false,
+    "cited": []
+   },
+   {
+    "q": "What is the weather in Mysuru tomorrow?",
+    "lang": "en",
+    "answered": false,
+    "reason": "out_of_domain",
+    "top5": [],
+    "gold_hit": false,
+    "fact_hit": null,
+    "expect": false,
+    "cited": []
+   }
+  ]
+ },
+ "blind": {
+  "summary": {
+   "in_domain_queries": 17,
+   "must_refuse_queries": 5,
+   "recall_at_5": 0.824,
+   "recall_at_1": 0.471,
+   "mrr": 0.588,
+   "answer_correct": "8/17",
+   "quote_match": "25/25",
+   "refusal": "5/5",
+   "false_refusals_in_domain": 0,
+   "stage_recall_at_5": {
+    "dense": 0.706,
+    "sparse": 0.706,
+    "fused": 0.706,
+    "reranked": 0.824
+   },
+   "refusals_by_reason": {
+    "corpus_names_no_office_holders": 1,
+    "not_covered:section_not_loaded": 1,
+    "out_of_domain": 2,
+    "required_fact_missing:amount": 1
+   }
+  },
+  "rows": [
+   {
+    "q": "Do I have to get a meter for a new connection?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "elec_consumer_rules_2020_r4_8",
+     "elec_consumer_rules_2020_r4_1",
+     "elec_consumer_rules_2020_r4_11"
+    ],
+    "gold_hit": false,
+    "fact_hit": false,
+    "expect": true,
+    "cited": [
+     "elec_consumer_rules_2020_r4_8",
+     "elec_consumer_rules_2020_r4_1"
+    ]
+   },
+   {
+    "q": "Is the company liable if it delays my new connection?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "elec_consumer_rules_2020_r4_12",
+     "elec_consumer_rules_2020_r4_11",
+     "elec_consumer_rules_2020_r4_13"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "elec_consumer_rules_2020_r4_12"
+    ]
+   },
+   {
+    "q": "Can I see my old bills online?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "elec_consumer_rules_2020_r4_4",
+     "elec_consumer_rules_2020_r4_3",
+     "elec_consumer_rules_2020_r4_6"
+    ],
+    "gold_hit": false,
+    "fact_hit": false,
+    "expect": true,
+    "cited": [
+     "elec_consumer_rules_2020_r4_4",
+     "elec_consumer_rules_2020_r4_3"
+    ]
+   },
+   {
+    "q": "Will I get an SMS when my bill is sent?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "elec_consumer_rules_2020_r6_5",
+     "elec_consumer_rules_2020_r14_3",
+     "elec_consumer_rules_2020_r13_5"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "elec_consumer_rules_2020_r6_5"
+    ]
+   },
+   {
+    "q": "What details must be printed on my electricity bill?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "elec_consumer_rules_2020_r15_4",
+     "kerc_cgrf_2004_5_3",
+     "kerc_supply_code_2004_4_16"
+    ],
+    "gold_hit": true,
+    "fact_hit": false,
+    "expect": true,
+    "cited": [
+     "elec_consumer_rules_2020_r15_4"
+    ]
+   },
+   {
+    "q": "Do I need to pay interest if I pay after the due date?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "kerc_supply_code_2004_4_23",
+     "kerc_supply_code_2004_4_18",
+     "kerc_supply_code_2004_4_16"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "kerc_supply_code_2004_4_23",
+     "kerc_supply_code_2004_4_18"
+    ]
+   },
+   {
+    "q": "ಮೀಟರ್ ಸುಟ್ಟು ಹೋದರೆ ಬದಲಾಯಿಸಲು ಹಣ ಕೊಡಬೇಕಾ?",
+    "lang": "kn",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "elec_act_2003_s126_6",
+     "kerc_supply_code_2004_4_16",
+     "elec_consumer_rules_2020_r6_1"
+    ],
+    "gold_hit": true,
+    "fact_hit": false,
+    "expect": true,
+    "cited": [
+     "elec_act_2003_s126_6",
+     "kerc_supply_code_2004_4_16"
+    ]
+   },
+   {
+    "q": "मीटर टेस्ट की रिपोर्ट की कॉपी मिलेगी क्या?",
+    "lang": "hi",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "elec_consumer_rules_2020_r5_1",
+     "elec_consumer_rules_2020_r5_6",
+     "elec_consumer_rules_2020_r5_7"
+    ],
+    "gold_hit": false,
+    "fact_hit": false,
+    "expect": true,
+    "cited": [
+     "elec_consumer_rules_2020_r5_1",
+     "elec_consumer_rules_2020_r5_6"
+    ]
+   },
+   {
+    "q": "How long does the Ombudsman take to decide my case?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "elec_consumer_rules_2020_r15_2",
+     "elec_consumer_rules_2020_r6_12",
+     "kerc_cgrf_2004_22_3"
+    ],
+    "gold_hit": true,
+    "fact_hit": false,
+    "expect": true,
+    "cited": [
+     "elec_consumer_rules_2020_r15_2"
+    ]
+   },
+   {
+    "q": "Does BESCOM have to follow the Ombudsman's order?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "kerc_cgrf_2004_22_8",
+     "kerc_cgrf_2004_9_3",
+     "kerc_cgrf_2004_22_3"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "kerc_cgrf_2004_22_8",
+     "kerc_cgrf_2004_9_3"
+    ]
+   },
+   {
+    "q": "Can I go to the Ombudsman directly without going to the forum first?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "kerc_cgrf_2004_9_3",
+     "kerc_cgrf_amd3_2025_3_2_1",
+     "kerc_cgrf_2004_21_2"
+    ],
+    "gold_hit": true,
+    "fact_hit": false,
+    "expect": true,
+    "cited": [
+     "kerc_cgrf_2004_9_3"
+    ]
+   },
+   {
+    "q": "I am moving out of my house. How do I get a final bill?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "elec_consumer_rules_2020_r6_12",
+     "elec_consumer_rules_2020_r9_1",
+     "kerc_supply_code_2004_4_16"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "elec_consumer_rules_2020_r6_12"
+    ]
+   },
+   {
+    "q": "Can a ration card holder get wheat flour instead of grain?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "nfsa_2013_s3_3",
+     "pds_blr_which_office",
+     "nfsa_2013_s14"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "nfsa_2013_s3_3"
+    ]
+   },
+   {
+    "q": "Who monitors the food security act in the state?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "nfsa_2013_s16_1",
+     "nfsa_2013_s16_6",
+     "nfsa_2013_s10_1"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "nfsa_2013_s16_1"
+    ]
+   },
+   {
+    "q": "Can I appeal against the District Grievance Redressal Officer's order?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "nfsa_2013_s16_6",
+     "nfsa_2013_s15_6",
+     "nfsa_2013_s15_1"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "nfsa_2013_s16_6"
+    ]
+   },
+   {
+    "q": "Prepaid meter mein balance khatam hone par bijli kat gayi, kya yeh disconnection hai?",
+    "lang": "hi",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "elec_consumer_rules_2020_r9_3",
+     "elec_act_2003_s56_2",
+     "elec_act_2003_s56_1"
+    ],
+    "gold_hit": true,
+    "fact_hit": false,
+    "expect": true,
+    "cited": [
+     "elec_consumer_rules_2020_r9_3",
+     "elec_act_2003_s56_2"
+    ]
+   },
+   {
+    "q": "How fast must they reconnect after I clear my dues?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "elec_act_2003_s56_1",
+     "kerc_supply_code_2004_4_18",
+     "elec_consumer_rules_2020_r9_2"
+    ],
+    "gold_hit": true,
+    "fact_hit": false,
+    "expect": true,
+    "cited": [
+     "elec_act_2003_s56_1",
+     "kerc_supply_code_2004_4_18"
+    ]
+   },
+   {
+    "q": "What is the punishment for electricity theft under section 135?",
+    "lang": "en",
+    "answered": false,
+    "reason": "not_in_corpus",
+    "top5": [],
+    "gold_hit": false,
+    "fact_hit": null,
+    "expect": false,
+    "cited": []
+   },
+   {
+    "q": "How much security deposit do I need for a new domestic connection?",
+    "lang": "en",
+    "answered": false,
+    "reason": "insufficient_evidence",
+    "top5": [
+     "elec_consumer_rules_2020_r4_11",
+     "elec_consumer_rules_2020_r4_1",
+     "elec_consumer_rules_2020_r4_7"
+    ],
+    "gold_hit": false,
+    "fact_hit": null,
+    "expect": false,
+    "cited": []
+   },
+   {
+    "q": "Who is the current chairman of KERC?",
+    "lang": "en",
+    "answered": false,
+    "reason": "not_in_corpus",
+    "top5": [],
+    "gold_hit": false,
+    "fact_hit": null,
+    "expect": false,
+    "cited": []
+   },
+   {
+    "q": "Can I get a loan to install solar panels?",
+    "lang": "en",
+    "answered": false,
+    "reason": "out_of_domain",
+    "top5": [],
+    "gold_hit": false,
+    "fact_hit": null,
+    "expect": false,
+    "cited": []
+   },
+   {
+    "q": "What is the property tax due date in Bengaluru?",
+    "lang": "en",
+    "answered": false,
+    "reason": "out_of_domain",
+    "top5": [],
+    "gold_hit": false,
+    "fact_hit": null,
+    "expect": false,
+    "cited": []
+   }
+  ]
+ },
+ "offices": {
+  "summary": {
+   "in_domain_queries": 16,
+   "must_refuse_queries": 1,
+   "recall_at_5": 1.0,
+   "recall_at_1": 0.938,
+   "mrr": 0.969,
+   "answer_correct": "16/16",
+   "quote_match": "23/23",
+   "refusal": "1/1",
+   "false_refusals_in_domain": 0,
+   "stage_recall_at_5": {
+    "dense": 0.75,
+    "sparse": 0.938,
+    "fused": 0.875,
+    "reranked": 1.0
+   },
+   "refusals_by_reason": {
+    "below_threshold": 1
+   }
+  },
+  "rows": [
+   {
+    "q": "Which BESCOM office handles Jayanagar 4th Block?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "bescom_blr_om_s1_jayanagar_8th_block",
+     "bescom_blr_om_s1_jayanagar",
+     "bescom_blr_om_s1_jayanagar_t_block"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "bescom_blr_om_s1_jayanagar_8th_block",
+     "bescom_blr_om_s1_jayanagar"
+    ]
+   },
+   {
+    "q": "Koramangala 6th Block electricity complaint office",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "bescom_blr_om_s4_koramangala",
+     "bescom_blr_om_s4_adugodi",
+     "bescom_blr_om_s16_madivala"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "bescom_blr_om_s4_koramangala",
+     "bescom_blr_om_s4_adugodi"
+    ]
+   },
+   {
+    "q": "ಇಂದಿರಾನಗರದಲ್ಲಿ ಕರೆಂಟ್ ದೂರು ಯಾವ ಕಚೇರಿಗೆ ಕೊಡಬೇಕು?",
+    "lang": "kn",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "bescom_blr_om_e6_indiranagar",
+     "bescom_blr_om_e6_domlur",
+     "bescom_blr_om_e10_kasthuri_nagar"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "bescom_blr_om_e6_indiranagar",
+     "bescom_blr_om_e6_domlur"
+    ]
+   },
+   {
+    "q": "व्हाइटफील्ड में बिजली की शिकायत किस दफ्तर में करें?",
+    "lang": "hi",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "bescom_blr_om_e4_whitefield",
+     "bescom_blr_div_white_field",
+     "bescom_blr_om_c3_jalahalli"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "bescom_blr_om_e4_whitefield"
+    ]
+   },
+   {
+    "q": "Which sub-division serves HSR Layout?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "bescom_blr_om_s20_agara",
+     "bescom_blr_om_s20_agara_2",
+     "bescom_blr_om_s8_bommanahalli"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "bescom_blr_om_s20_agara"
+    ]
+   },
+   {
+    "q": "Electronic City BESCOM service station number",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "bescom_blr_om_s13_electronic_city",
+     "bescom_blr_om_w5_city_market",
+     "bescom_blr_om_n5_peenya"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "bescom_blr_om_s13_electronic_city"
+    ]
+   },
+   {
+    "q": "Malleshwaram BESCOM office",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "bescom_blr_om_c2_malleshwaram",
+     "bescom_blr_om_c2_vayalikaval",
+     "bescom_blr_div_malleshwaram"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "bescom_blr_om_c2_malleshwaram",
+     "bescom_blr_om_c2_vayalikaval"
+    ]
+   },
+   {
+    "q": "Rajajinagar 6th block bescom office",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "bescom_blr_om_n1_rajajinagar_6th_block",
+     "bescom_blr_om_n1_rajajinagar_3rd_block",
+     "bescom_blr_om_n1_rajajinagar_2nd_block"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "bescom_blr_om_n1_rajajinagar_6th_block",
+     "bescom_blr_om_n1_rajajinagar_3rd_block"
+    ]
+   },
+   {
+    "q": "Hebbal electricity office",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "bescom_blr_om_c4_hebbal",
+     "elec_act_2003_s126_6",
+     "elec_consumer_rules_2020_r15_4"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "bescom_blr_om_c4_hebbal"
+    ]
+   },
+   {
+    "q": "Yelahanka new town BESCOM subdivision",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "bescom_blr_om_c7_yelahanka_new_town",
+     "bescom_blr_om_c7_yelahanka_old_town",
+     "bescom_blr_om_s3_austin_town"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "bescom_blr_om_c7_yelahanka_new_town",
+     "bescom_blr_om_c7_yelahanka_old_town"
+    ]
+   },
+   {
+    "q": "Banashankari 2nd stage BESCOM office",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "bescom_blr_om_s9_banashankari_2nd_stage",
+     "bescom_blr_om_k1_kengeri",
+     "bescom_blr_om_c1_rajajinagar_2nd_stage"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "bescom_blr_om_s9_banashankari_2nd_stage"
+    ]
+   },
+   {
+    "q": "Marathahalli power office",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "bescom_blr_om_s17_marathahalli",
+     "bescom_blr_om_e7_tc_palya",
+     "bescom_blr_om_w6_nayandahalli"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "bescom_blr_om_s17_marathahalli"
+    ]
+   },
+   {
+    "q": "Vijayanagar bescom office",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "bescom_blr_om_n1_rpc_layout",
+     "bescom_blr_om_e8_babuspalya",
+     "bescom_blr_om_n5_t_dasarahalli"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "bescom_blr_om_n1_rpc_layout"
+    ]
+   },
+   {
+    "q": "ಜಯನಗರ ಬೆಸ್ಕಾಂ ಕಚೇರಿ ಯಾವುದು?",
+    "lang": "kn",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "bescom_blr_om_s1_jayanagar",
+     "bescom_blr_om_s1_jayanagar_8th_block",
+     "bescom_blr_om_s14_jp_nagar_2nd_phase"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "bescom_blr_om_s1_jayanagar",
+     "bescom_blr_om_s1_jayanagar_8th_block"
+    ]
+   },
+   {
+    "q": "Where is the ration office for Bengaluru South?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "pds_blr_bangalore_south_ira",
+     "pds_blr_bangalore_east_ira",
+     "pds_blr_bangalore_north_ira"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "pds_blr_bangalore_south_ira"
+    ]
+   },
+   {
+    "q": "Which ration office do I go to in Jayanagar?",
+    "lang": "en",
+    "answered": true,
+    "reason": null,
+    "top5": [
+     "pds_blr_which_office",
+     "pds_blr_bangalore_east_ira",
+     "pds_blr_bangalore_south_ira"
+    ],
+    "gold_hit": true,
+    "fact_hit": true,
+    "expect": true,
+    "cited": [
+     "pds_blr_which_office"
+    ]
+   },
+   {
+    "q": "Where is the BESCOM office in Mysuru?",
+    "lang": "en",
+    "answered": false,
+    "reason": "insufficient_evidence",
+    "top5": [
+     "bescom_blr_om_e7_tc_palya",
+     "bescom_blr_om_w5_cubbon_pet",
+     "bescom_blr_om_e7_devasandra"
+    ],
+    "gold_hit": false,
+    "fact_hit": null,
+    "expect": false,
+    "cited": []
+   }
+  ]
+ }
+}

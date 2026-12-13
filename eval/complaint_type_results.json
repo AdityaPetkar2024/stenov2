@@ -1,0 +1,31 @@
+{
+ "llm": "deterministic_fallback",
+ "dev": {
+  "accuracy": 1.0,
+  "correct": "60/60",
+  "by_language": {
+   "hi": "25/25",
+   "kn": "16/16",
+   "en": "19/19"
+  },
+  "wrong": []
+ },
+ "holdout": {
+  "accuracy": 0.972,
+  "correct": "35/36",
+  "by_language": {
+   "hi": "18/18",
+   "kn": "10/10",
+   "en": "7/8"
+  },
+  "wrong": [
+   {
+    "text": "My application for a domestic connection has been pending for 45 days",
+    "lang": "en",
+    "want": "elec_new_connection_bescom_ka",
+    "got": "ask",
+    "ok": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,91 @@
+{
+  "card_id": "elec_meter_fault_bescom_ka",
+  "version": "1.0",
+  "jurisdiction": "karnataka",
+  "department": "electricity",
+  "provider": "BESCOM",
+  "label": {
+    "en": "Faulty meter",
+    "kn": "ದೋಷಪೂರಿತ ಮೀಟರ್",
+    "hi": "खराब मीटर"
+  },
+  "required_fields": [
+    {
+      "key": "consumer_name",
+      "readback": false
+    },
+    {
+      "key": "account_id",
+      "readback": true,
+      "digit_by_digit": true
+    },
+    {
+      "key": "taluk",
+      "readback": false
+    },
+    {
+      "key": "meter_problem",
+      "readback": false
+    },
+    {
+      "key": "complaint_date",
+      "readback": false
+    }
+  ],
+  "ready_fields": [
+    "account_id"
+  ],
+  "show_missing": [
+    "account_id",
+    "meter_problem"
+  ],
+  "needs_bill_photo": false,
+  "date_fields": [
+    "complaint_date"
+  ],
+  "authority": {
+    "name": "Assistant Executive Engineer (AEE), BESCOM Subdivision",
+    "helpline": "1912",
+    "ipgrs_taxonomy": "Energy -> BESCOM -> Metering -> Faulty / Fast / Burnt Meter"
+  },
+  "escalation_route": [
+    {
+      "stage": "utility",
+      "forum": "BESCOM Sub-Division Office (AEE)",
+      "days": 15,
+      "note": "Steno follow-up reminder, not a time limit in the KERC CGRF Regulations; the bill says a complainant not redressed by the licensee's official may approach the Forum (Reg 5.3)",
+      "source": "kerc_cgrf_2004_5_3"
+    },
+    {
+      "stage": "cgrf",
+      "forum": "Consumer Grievance Redressal Forum (CGRF - Form A)",
+      "days": 60,
+      "days_meaning": "Forum passes orders within 60 days of admitting the complaint",
+      "source": "kerc_cgrf_2004_7_4"
+    },
+    {
+      "stage": "ombudsman",
+      "forum": "Karnataka Electricity Ombudsman (Form B)",
+      "days": 30,
+      "days_meaning": "Appeal to the Ombudsman within 30 days of receiving the Forum's order",
+      "source": "kerc_cgrf_2004_9_3"
+    }
+  ],
+  "rights_shield": {
+    "en": "Under the Electricity (Rights of Consumers) Rules, the meter must be tested within thirty days of your complaint, and you get a copy of the test report.",
+    "kn": "ಗ್ರಾಹಕರ ಹಕ್ಕುಗಳ ನಿಯಮಗಳ ಪ್ರಕಾರ, ದೂರು ನೀಡಿದ 30 ದಿನಗಳೊಳಗೆ ಮೀಟರ್ ಪರೀಕ್ಷಿಸಬೇಕು ಮತ್ತು ಪರೀಕ್ಷಾ ವರದಿಯ ಪ್ರತಿ ನಿಮಗೆ ಸಿಗಬೇಕು.",
+    "hi": "उपभोक्ता अधिकार नियमों के तहत, शिकायत के 30 दिन के भीतर मीटर की जाँच होनी चाहिए और आपको जाँच रिपोर्ट की प्रति मिलनी चाहिए।"
+  },
+  "summary": {
+    "en": "Your complaint: meter problem on BESCOM account {account_id}: {meter_problem}. We will ask BESCOM to test the meter and give you the test report.",
+    "kn": "ನಿಮ್ಮ ದೂರು: ಬೆಸ್ಕಾಂ ಖಾತೆ {account_id} ಮೀಟರ್ ಸಮಸ್ಯೆ: {meter_problem}. ಮೀಟರ್ ಪರೀಕ್ಷಿಸಿ ವರದಿ ನೀಡಲು ಬೆಸ್ಕಾಂಗೆ ಕೇಳುತ್ತೇವೆ.",
+    "hi": "आपकी शिकायत: बेस्कॉम खाता {account_id} के मीटर में समस्या: {meter_problem}. हम बेस्कॉम से मीटर जाँच कर रिपोर्ट देने को कहेंगे."
+  },
+  "draft": {
+    "subject_en": "Complaint: faulty electricity meter",
+    "request_en": "Request: please test the meter, give a signed copy of the test report, and adjust any excess or deficit in subsequent bills.",
+    "subject_kn": "ವಿಷಯ: ದೋಷಪೂರಿತ ವಿದ್ಯುತ್ ಮೀಟರ್ ಬಗ್ಗೆ ದೂರು",
+    "request_kn": "ಮನವಿ: ಮೀಟರ್ ಪರೀಕ್ಷಿಸಿ, ಸಹಿ ಮಾಡಿದ ಪರೀಕ್ಷಾ ವರದಿ ನೀಡಿ ಮತ್ತು ಮುಂದಿನ ಬಿಲ್‌ಗಳಲ್ಲಿ ಹೊಂದಾಣಿಕೆ ಮಾಡಿ."
+  },
+  "verified_at": "2026-12-11"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "kerc_cgrf_amd3_2025",
+ "title": "KERC (Consumer Grievance Redressal Forum and Ombudsman) (Third Amendment) Regulations, 2025",
+ "issuing_authority": "Karnataka Electricity Regulatory Commission",
+ "jurisdiction": "karnataka",
+ "department": "electricity",
+ "effective_from": "2025-05-23",
+ "effective_until": null,
+ "source_url": "https://kerc.karnataka.gov.in/uploads/media_to_upload1748239960.pdf",
+ "verified_at": "2026-12-10",
+ "source_note": "Notification No. KERC/DDD/CGRF/1254/2025-26/209 dated 20.05.2025",
+ "chunks": [
+  {
+   "id": "kerc_cgrf_amd3_2025_3_2_1",
+   "parent_section_id": "kerc_cgrf_amd3_2025_3",
+   "section_ref": "Regulation 3.2.1",
+   "heading": "Corporate level Consumer Grievance Redressal Forum (inserted 2025)",
+   "content": "a. Every Distribution Licensee in addition to existing district level Forums, shall establish a Forum called “Consumer Grievance Redressal Forum “at corporate level. c. The Distribution Licensee shall facilitate/create digital interface and auto escalation of the complaint to Consumer Grievance Redressal Forum at Corporate level, if the grievances of the consumer are not redressed in his favour or grievances not resolved within a period of Sixty (60) days from the date of admission of the complaint, at the District level CGRF. The CGRF at Corporate level shall resolve such grievances within a maximum period of Thirty (30) days from the date of receipt of a complaint. The procedure specified for CGRF revenue District shall be followed mutatis mutandis, for resolution of the grievances at corporate level CGRF."
+  },
+  {
+   "id": "kerc_cgrf_amd3_2025_6_1",
+   "parent_section_id": "kerc_cgrf_amd3_2025_6",
+   "section_ref": "Regulation 6.1",
+   "heading": "Procedure for Grievance Redressal and lodging complaints (substituted 2025)",
+   "content": "In the event of a complaint not being redressed satisfactorily as provided in the KERC (Rights of Consumers Relating to Supply of Electricity, Standards of Performance (SoP) and allied matters) Regulations, 2022 and amendments thereof, the complainant may submit his grievance to the district level Forum within THREE (3) months from the date on which his grievance should have been redressed. Provided that the Forum may for sufficient cause condone the delay in filing the complaint."
+  }
+ ]
+}

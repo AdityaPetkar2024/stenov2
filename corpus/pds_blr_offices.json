@@ -1,0 +1,84 @@
+{
+ "id": "pds_blr_offices",
+ "title": "Food & Civil Supplies offices for Bengaluru (city zones and Bengaluru Urban taluks)",
+ "issuing_authority": "Department of Food, Civil Supplies and Consumer Affairs, Government of Karnataka",
+ "jurisdiction": "karnataka",
+ "department": "ration",
+ "effective_from": "2026-12-11",
+ "effective_until": null,
+ "source_url": "https://ahara.karnataka.gov.in/Home/Offices",
+ "verified_at": "2026-12-11",
+ "source_note": "'Offices' page, Food Inspector list, districts Bangalore East/North/South/West and Bengaluru (Urban). Office addresses and office phones only; names and mobiles left out. The last chunk is Steno's own note on what the list does not say.",
+ "chunks": [
+  {
+   "id": "pds_blr_bangalore_east_ira",
+   "parent_section_id": null,
+   "section_ref": "Food office: Bangalore East(IRA)",
+   "heading": "Deputy Director, Food, Civil Supplies and Consumer Affairs, Bengaluru East Zone (city ration area)",
+   "content": "Deputy Director, Food, Civil Supplies and Consumer Affairs, Bengaluru East Zone (city ration area). Listed by the Food, Civil Supplies and Consumer Affairs Department for Bangalore East(IRA). Office address: ನಂ-3,ಸೆಂಟ್.ಜಾನ್ಸ್ ರಸ್ತೆ,ಬೆಂಗಳೂರು-560042 Phone: 080-25360750."
+  },
+  {
+   "id": "pds_blr_bangalore_north_ira",
+   "parent_section_id": null,
+   "section_ref": "Food office: Bangalore North(IRA)",
+   "heading": "Deputy Director, Food, Civil Supplies and Consumer Affairs, Bengaluru North Zone (city ration area)",
+   "content": "Deputy Director, Food, Civil Supplies and Consumer Affairs, Bengaluru North Zone (city ration area). Listed by the Food, Civil Supplies and Consumer Affairs Department for Bangalore North(IRA). Office address: ಉಪನಿರ್ದೇಶಕರ ಕಛೇರಿ, ಉತ್ತರ ವಲಯ ನಂ 2, 11ನೇ ಸಿ ಅಡ್ಡರಸ್ತೆ, ವ್ಯಯಾಲಿಕಾವಲ್, ಮಲ್ಲೇಶ್ವರಂ, ಬೆಂಗಳೂರು-560003 Phone: 080-23445702."
+  },
+  {
+   "id": "pds_blr_bangalore_south_ira",
+   "parent_section_id": null,
+   "section_ref": "Food office: Bangalore South(IRA)",
+   "heading": "Deputy Director, Food, Civil Supplies and Consumer Affairs, Bengaluru South Zone (city ration area)",
+   "content": "Deputy Director, Food, Civil Supplies and Consumer Affairs, Bengaluru South Zone (city ration area). Listed by the Food, Civil Supplies and Consumer Affairs Department for Bangalore South(IRA). Office address: ಉಪನಿರ್ದೇಶಕರ ಕಚೇರಿ, ಆಹಾರ ನಾಗರಿಕ ಸರಬರಾಜು ಮತ್ತು ಗ್ರಾಹಕ ವ್ಯವಹಾರಗಳ ಇಲಾಖೆ , ದಕ್ಷಿಣ ವಲಯ, ಬಿ.ಬಿ.ಎಂ.ಪಿ. ಬಿಲ್ಡಿಂಗ್, ಎನ್.ಆರ್.ಕಾಲೋನಿ, ಬೆಂಗಳೂರು-560019 Phone: 080-26613531."
+  },
+  {
+   "id": "pds_blr_bangalore_west_ira",
+   "parent_section_id": null,
+   "section_ref": "Food office: Bangalore West(IRA)",
+   "heading": "Deputy Director, Food, Civil Supplies and Consumer Affairs, Bengaluru West Zone (city ration area)",
+   "content": "Deputy Director, Food, Civil Supplies and Consumer Affairs, Bengaluru West Zone (city ration area). Listed by the Food, Civil Supplies and Consumer Affairs Department for Bangalore West(IRA). Office address: ಉಪನಿರ್ದೇಶಕರ ಕಛೇರಿ, ಆಹಾರ ನಾಗರಿಕ ಸರಬರಾಜು ಮತ್ತು ಗ್ರಾಹಕರ ವ್ಯವಹಾರಗಳ ಇಲಾಖೆ. ಪಶ್ಚಿಮ ವಲಯ ಸಹಕಾರಿ ಭವನ ಬಾಷ್ಯಂ ವೃತ್ತ ರಾಜಾಜಿನಗರ ಬೆಂಗಳೂರು-560010 Phone: 080-23153259."
+  },
+  {
+   "id": "pds_blr_anekal",
+   "parent_section_id": null,
+   "section_ref": "Food office: Anekal",
+   "heading": "Tahsildar office (food section), Anekal taluk, Bengaluru Urban district",
+   "content": "Tahsildar office (food section), Anekal taluk, Bengaluru Urban district. Listed by the Food, Civil Supplies and Consumer Affairs Department for Anekal. Office address: ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ, ಥಳಿ ರಸ್ತೆ, ಆನೇಕಲ್ ತಾಲ್ಲೂಕು, ಆನೇಕಲ್-562106. ಬೆಂಗಳೂರು ನಗರ ಜಿಲ್ಲೆ Phone: 080-27841840."
+  },
+  {
+   "id": "pds_blr_bengaluru_east",
+   "parent_section_id": null,
+   "section_ref": "Food office: Bengaluru East",
+   "heading": "Tahsildar office (food section), Bengaluru East taluk, Bengaluru Urban district",
+   "content": "Tahsildar office (food section), Bengaluru East taluk, Bengaluru Urban district. Listed by the Food, Civil Supplies and Consumer Affairs Department for Bengaluru East. Office address: ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ, ಬೆಂಗಳೂರು ಪೂರ್ವ ತಾಲ್ಲೂಕು, ಡಿಸೇಲ್ ಲೋಕೋ ಶೆಡ್ ರಸ್ತೆ, ಕೃಷ್ಣರಾಜಪುರ, ಬೆಂಗಳೂರು ನಗರ ಜಿಲ್ಲೆ, ಬೆಂಗಳೂರು-560036. Phone: 080-25611800."
+  },
+  {
+   "id": "pds_blr_bengaluru_north",
+   "parent_section_id": null,
+   "section_ref": "Food office: Bengaluru North",
+   "heading": "Tahsildar office (food section), Bengaluru North taluk, Bengaluru Urban district",
+   "content": "Tahsildar office (food section), Bengaluru North taluk, Bengaluru Urban district. Listed by the Food, Civil Supplies and Consumer Affairs Department for Bengaluru North. Office address: ತಾಲ್ಲೂಕು ಕಚೇರಿ, ಬೆಂಗಳೂರು ಉತ್ತರ ಪ್ರದೇಶ ಕಂದಾಯ ಭವನ, ಬೆಂಗಳೂರು -560009"
+  },
+  {
+   "id": "pds_blr_bengaluru_south",
+   "parent_section_id": null,
+   "section_ref": "Food office: Bengaluru South",
+   "heading": "Tahsildar office (food section), Bengaluru South taluk, Bengaluru Urban district",
+   "content": "Tahsildar office (food section), Bengaluru South taluk, Bengaluru Urban district. Listed by the Food, Civil Supplies and Consumer Affairs Department for Bengaluru South. Office address: ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ, ಬೆಂಗಳೂರು ದಕ್ಷಿಣ ತಾಲ್ಲೂಕು, ಕಂದಾಯ ಭವನ, ಕೆಂಪೇಗೌಡ ರಸ್ತೆ, ಬೆಂಗಳೂರು ನಗರ ಜಿಲ್ಲೆ, ಬೆಂಗಳೂರು-560009. Phone: 080-22118431."
+  },
+  {
+   "id": "pds_blr_yelahanka",
+   "parent_section_id": null,
+   "section_ref": "Food office: Yelahanka",
+   "heading": "Tahsildar office (food section), Yelahanka taluk, Bengaluru Urban district",
+   "content": "Tahsildar office (food section), Yelahanka taluk, Bengaluru Urban district. Listed by the Food, Civil Supplies and Consumer Affairs Department for Yelahanka. Office address: ತಹಶೀಲ್ದಾರ್ ತಾಲ್ಲೂಕ್ ಕಛೇರಿ,ಯಲಹಂಕ"
+  },
+  {
+   "id": "pds_blr_which_office",
+   "parent_section_id": null,
+   "section_ref": "Bengaluru food offices: which one",
+   "heading": "City ration area (IRA) zones and Bengaluru Urban taluks",
+   "content": "The department lists four Deputy Director offices for the Bengaluru city ration area (IRA): East, North, South and West zones, and Tahsildar offices for the Bengaluru Urban taluks Anekal, Bengaluru East, Bengaluru North, Bengaluru South and Yelahanka. Its office list does not say which locality falls in which zone: the zone or taluk is printed on the ration card, and the state helpline 1967 can confirm it."
+  }
+ ]
+}

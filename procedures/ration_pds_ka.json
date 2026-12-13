@@ -1,0 +1,111 @@
+{
+  "card_id": "ration_pds_ka",
+  "version": "1.0",
+  "jurisdiction": "karnataka",
+  "department": "ration",
+  "provider": "PDS",
+  "label": {
+    "en": "Ration not given / less ration",
+    "kn": "ಪಡಿತರ ಸಿಕ್ಕಿಲ್ಲ / ಕಡಿಮೆ ಪಡಿತರ",
+    "hi": "राशन नहीं मिला / कम राशन"
+  },
+  "required_fields": [
+    {
+      "key": "consumer_name",
+      "readback": false
+    },
+    {
+      "key": "ration_card_number",
+      "readback": true,
+      "digit_by_digit": true
+    },
+    {
+      "key": "taluk",
+      "readback": false
+    },
+    {
+      "key": "ration_problem",
+      "readback": false
+    },
+    {
+      "key": "family_members",
+      "readback": false
+    },
+    {
+      "key": "ration_card_type",
+      "readback": false
+    },
+    {
+      "key": "ration_received_kg",
+      "readback": false
+    },
+    {
+      "key": "ration_month",
+      "readback": false
+    }
+  ],
+  "ask_order": [
+    "ration_card_number",
+    "ration_problem",
+    "family_members",
+    "ration_card_type",
+    "ration_received_kg",
+    "ration_month",
+    "taluk",
+    "consumer_name"
+  ],
+  "ready_fields": [
+    "ration_card_number",
+    "ration_problem"
+  ],
+  "show_missing": [
+    "ration_card_number",
+    "ration_problem",
+    "family_members"
+  ],
+  "needs_bill_photo": false,
+  "date_fields": [],
+  "authority": {
+    "name": "Food Inspector / Assistant Director, Taluk Food & Civil Supplies Office",
+    "helpline": "1967",
+    "ipgrs_taxonomy": "Food, Civil Supplies & Consumer Affairs -> Public Distribution System -> Non-distribution of entitled foodgrains",
+    "name_kn": "ಆಹಾರ ನಿರೀಕ್ಷಕರು / ಸಹಾಯಕ ನಿರ್ದೇಶಕರು, ತಾಲ್ಲೂಕು ಆಹಾರ ಮತ್ತು ನಾಗರಿಕ ಸರಬರಾಜು ಕಚೇರಿ"
+  },
+  "escalation_route": [
+    {
+      "stage": "utility",
+      "forum": "Taluk Food & Civil Supplies Office",
+      "days": 30,
+      "note": "Steno follow-up reminder, not a time limit in the Act"
+    },
+    {
+      "stage": "dgro",
+      "forum": "District Grievance Redressal Officer (NFSA s.15)",
+      "days": 30,
+      "note": "Steno follow-up reminder"
+    },
+    {
+      "stage": "state_food_commission",
+      "forum": "Karnataka State Food Commission (NFSA s.16)",
+      "days": 30,
+      "note": "Steno follow-up reminder"
+    }
+  ],
+  "rights_shield": {
+    "en": "Under Section 3 of the National Food Security Act, a priority household gets five kilograms of foodgrains per person per month, and an Antyodaya household gets thirty-five kilograms per household per month.",
+    "kn": "ರಾಷ್ಟ್ರೀಯ ಆಹಾರ ಭದ್ರತಾ ಕಾಯ್ದೆ ಸೆಕ್ಷನ್ 3 ರ ಪ್ರಕಾರ, ಆದ್ಯತಾ ಕುಟುಂಬದ ಪ್ರತಿ ವ್ಯಕ್ತಿಗೆ ತಿಂಗಳಿಗೆ 5 ಕೆಜಿ ಆಹಾರಧಾನ್ಯ, ಅಂತ್ಯೋದಯ ಕುಟುಂಬಕ್ಕೆ ತಿಂಗಳಿಗೆ 35 ಕೆಜಿ.",
+    "hi": "राष्ट्रीय खाद्य सुरक्षा अधिनियम की धारा 3 के तहत, प्राथमिकता परिवार के हर व्यक्ति को हर महीने 5 किलो अनाज, और अंत्योदय परिवार को हर महीने 35 किलो।"
+  },
+  "verified_at": "2026-12-10",
+  "summary": {
+    "en": "Your complaint: ration card {ration_card_number}.[[ Problem: {ration_problem}.]][[ Family members: {family_members}.]][[ Received: {ration_received_kg} kg.]] We will ask the Food & Civil Supplies office to give your full entitled ration.",
+    "kn": "ನಿಮ್ಮ ದೂರು: ಪಡಿತರ ಚೀಟಿ {ration_card_number}.[[ ಸಮಸ್ಯೆ: {ration_problem}.]][[ ಕುಟುಂಬ ಸದಸ್ಯರು: {family_members}.]][[ ಸಿಕ್ಕಿದ್ದು: {ration_received_kg} ಕೆಜಿ.]] ನಿಮಗೆ ಸಿಗಬೇಕಾದ ಪೂರ್ಣ ಪಡಿತರ ನೀಡಲು ಆಹಾರ ಇಲಾಖೆಗೆ ಕೇಳುತ್ತೇವೆ.",
+    "hi": "आपकी शिकायत: राशन कार्ड {ration_card_number}.[[ समस्या: {ration_problem}.]][[ परिवार के सदस्य: {family_members}.]][[ मिला: {ration_received_kg} किलो.]] हम खाद्य विभाग से आपका पूरा हक़ का राशन देने को कहेंगे."
+  },
+  "draft": {
+    "subject_en": "Complaint: entitled foodgrains under NFSA not distributed in full",
+    "request_en": "Request: please supply the full entitled foodgrains for the month(s) stated and inform me in writing of the action taken.",
+    "subject_kn": "ವಿಷಯ: ರಾಷ್ಟ್ರೀಯ ಆಹಾರ ಭದ್ರತಾ ಕಾಯ್ದೆಯಡಿ ಹಕ್ಕಿನ ಪಡಿತರ ಪೂರ್ಣವಾಗಿ ವಿತರಿಸದ ಬಗ್ಗೆ ದೂರು",
+    "request_kn": "ಮನವಿ: ತಿಳಿಸಿದ ತಿಂಗಳ ಪೂರ್ಣ ಪಡಿತರ ನೀಡಿ ಮತ್ತು ಕೈಗೊಂಡ ಕ್ರಮವನ್ನು ಲಿಖಿತವಾಗಿ ತಿಳಿಸಿ."
+  }
+}

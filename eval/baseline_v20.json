@@ -1,0 +1,90 @@
+{
+ "label": "v20 baseline, recorded before the v21 RAG changes (Blueprint Phase 0)",
+ "recorded_on": "2026-12-12",
+ "commit": "13830e3",
+ "settings": {
+  "RRF_K": 60,
+  "MATCH_COUNT": 20,
+  "TOP_K": 5,
+  "RERANK_THRESHOLD": 0.4,
+  "LOCAL_RERANK_THRESHOLD": 0.3,
+  "LLM_LOCAL_RERANK_THRESHOLD": 0.18,
+  "embedding_dim": 1024
+ },
+ "providers": {
+  "store": "local",
+  "llm": "deterministic_fallback",
+  "voice": "browser_fallback",
+  "embeddings": "local_hash",
+  "reranker": "local_lexical",
+  "pilot_govops_mode": true,
+  "officer_login": false,
+  "officer_departments": []
+ },
+ "index": {
+  "stored_metadata_keys": [
+   "provider"
+  ],
+  "provider": "local_hash",
+  "documents": 9,
+  "chunks": 351,
+  "corpus_files": 9,
+  "corpus_sha256": "af7895d7cb213a1dc493ab38776c76a00b760ad271ce0b9310ad1874e29e2a33",
+  "corpus_hash_method": "ingest_laws.corpus_hash (sha256 of name + NUL + bytes, name order)"
+ },
+ "known_gaps": [
+  "index stores only a provider label: no model, dimension, corpus hash or schema version",
+  "OpenAI embedding failure silently switches to local_hash and rebuilds the index",
+  "Supabase search failure silently falls back to local search",
+  "no timeouts/retries/circuit breaker for Cohere and Jina",
+  "answer cache key is (question, language, department) only",
+  "low-evidence refusals are all reported as low_confidence",
+  "blind split: 2 must-refuse questions answered with unrelated quotes (security deposit amount, KERC chairman)"
+ ],
+ "splits": {
+  "dev": {
+   "in_domain_queries": 20,
+   "must_refuse_queries": 5,
+   "recall_at_5": 0.95,
+   "recall_at_1": 0.9,
+   "mrr": 0.917,
+   "answer_correct": "18/20",
+   "quote_match": "27/27",
+   "refusal": "5/5",
+   "false_refusals_in_domain": 0
+  },
+  "heldout": {
+   "in_domain_queries": 24,
+   "must_refuse_queries": 7,
+   "recall_at_5": 1.0,
+   "recall_at_1": 0.75,
+   "mrr": 0.845,
+   "answer_correct": "18/24",
+   "quote_match": "31/31",
+   "refusal": "7/7",
+   "false_refusals_in_domain": 1
+  },
+  "blind": {
+   "in_domain_queries": 17,
+   "must_refuse_queries": 5,
+   "recall_at_5": 0.765,
+   "recall_at_1": 0.471,
+   "mrr": 0.574,
+   "answer_correct": "8/17",
+   "quote_match": "27/27",
+   "refusal": "3/5",
+   "false_refusals_in_domain": 1
+  },
+  "offices": {
+   "in_domain_queries": 16,
+   "must_refuse_queries": 1,
+   "recall_at_5": 1.0,
+   "recall_at_1": 1.0,
+   "mrr": 1.0,
+   "answer_correct": "16/16",
+   "quote_match": "24/24",
+   "refusal": "1/1",
+   "false_refusals_in_domain": 0
+  }
+ }
+}

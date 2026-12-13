@@ -1,0 +1,105 @@
+{
+ "id": "kerc_supply_code_2004",
+ "title": "KERC (Electricity Supply) Code, 2004",
+ "issuing_authority": "Karnataka Electricity Regulatory Commission",
+ "jurisdiction": "karnataka",
+ "department": "electricity",
+ "effective_from": "2005-05-12",
+ "effective_until": null,
+ "source_url": "https://kerc.karnataka.gov.in/storage/pdf-files/Regulations/ConditionsofSupplyofElectricitywithIandIIAmendments.pdf",
+ "verified_at": "2026-12-10",
+ "source_note": "Annex-4 of the KERC Conditions of Supply (with I and II amendments)",
+ "chunks": [
+  {
+   "id": "kerc_supply_code_2004_2_5",
+   "parent_section_id": "kerc_supply_code_2004_2",
+   "section_ref": "Clause 2.5",
+   "heading": "Definitions",
+   "content": "“Bill Date” means the date on which bill is Issued which shall not be later than 4 days from the meter reading date"
+  },
+  {
+   "id": "kerc_supply_code_2004_2_11",
+   "parent_section_id": "kerc_supply_code_2004_2",
+   "section_ref": "Clause 2.11",
+   "heading": "Definitions",
+   "content": "“Due date” means fifteen (15) days from the bill date"
+  },
+  {
+   "id": "kerc_supply_code_2004_4_5",
+   "parent_section_id": "kerc_supply_code_2004_4",
+   "section_ref": "Clause 4.5",
+   "heading": "Billing procedures",
+   "content": "Basis of the bill, unless other wise provided, shall be the meter reading. If meter is not provided to a Consumer (unmetered categories), the Licensee shall prepare the bill based on the procedures approved by the Commission."
+  },
+  {
+   "id": "kerc_supply_code_2004_4_6",
+   "parent_section_id": "kerc_supply_code_2004_4",
+   "section_ref": "Clause 4.6",
+   "heading": "Billing procedures",
+   "content": "For reasons other than those referred to in clause 5, if the Licensee is unable to base a bill on meter reading due to its non-recording, the Licensee shall issue a bill based on the previous 6 months average consumption. In such cases, the Licensee shall replace the meter immediately."
+  },
+  {
+   "id": "kerc_supply_code_2004_4_7",
+   "parent_section_id": "kerc_supply_code_2004_4",
+   "section_ref": "Clause 4.7",
+   "heading": "Billing procedures",
+   "content": "In case the Licensee is unable to read the meter for any other reasons, (door lock, etc.,) the Licensee may provide the Consumer with an estimated bill following the procedure under clause 4.6. The Licensee shall subsequently read the meter in the next billing cycle and appropriately adjust the bill in accordance with the meter reading"
+  },
+  {
+   "id": "kerc_supply_code_2004_4_8",
+   "parent_section_id": "kerc_supply_code_2004_4",
+   "section_ref": "Clause 4.8",
+   "heading": "Billing procedures",
+   "content": "The bill shall be issued within 4 days from the meter reading date and the bill date shall not be more than 4 days from the meter reading date. In the case of spot billing, meter reading and bill date shall be the same."
+  },
+  {
+   "id": "kerc_supply_code_2004_4_10",
+   "parent_section_id": "kerc_supply_code_2004_4",
+   "section_ref": "Clause 4.10",
+   "heading": "Billing procedures",
+   "content": "The Consumer shall inform the concerned local office of the Licensee if the bill is not received within 7 days of specified meter reading date. The Licensee shall take necessary steps to issue duplicate bill immediately free of cost."
+  },
+  {
+   "id": "kerc_supply_code_2004_4_13",
+   "parent_section_id": "kerc_supply_code_2004_4",
+   "section_ref": "Clause 4.13",
+   "heading": "Billing procedures",
+   "content": "The Licensee shall not recover any arrears after a period of 2 years from the date when such sum became first due, unless such sum has been shown continuously in the bill as recoverable as arrears of the charges of electricity supplied."
+  },
+  {
+   "id": "kerc_supply_code_2004_4_14",
+   "parent_section_id": "kerc_supply_code_2004_4",
+   "section_ref": "Clause 4.14",
+   "heading": "Billing procedures",
+   "content": "After payment of the bill, If it is established that the Licensee has over charged the Consumer, the excess amount shall be repaid by the Licensee within two months with interest at bank rate."
+  },
+  {
+   "id": "kerc_supply_code_2004_4_16",
+   "parent_section_id": "kerc_supply_code_2004_4",
+   "section_ref": "Clause 4.16",
+   "heading": "Billing procedures",
+   "content": "Bill issued to a Consumer shall contain the following details a) Name and Address of the Consumer, RR No. and address of the issuing office b) Period covered by bill c) Type of service and the relevant tariff applicable to the Consumer d) The dates and readings of current and previous meter readings e) Present consumption f) Other billing parameters applicable if any, such as contract demand/ sanctioned load, power factor etc., g) Applicable charges: fixed/demand/minimum charges /energy/ taxes/ rebate/ adjustments/ /arrears h) Net amount payable i) Wheeling charges and surcharges if any to be shown separately if the Licensee provides only net work service j) The amount of arrears or credits outstanding to the Consumer‟s account k) Summary of payment methods l) Last date of payment with out penalty m) Details of additional charges such as interest and penalties if any n) Action for non-payment after the due date o) Contact telephone number of Consumer Service Centre of the Licensee if available or any contact telephone number for the Consumer to call if they have any queries relating to the bill. p) Designation and address of authorities of the Licensee with whom complaints /grievances of the Consumer to be lodged q) Contact details of Consumer Grievance Redressal Forum and Ombudsman constituted u/s 42 of the Act."
+  },
+  {
+   "id": "kerc_supply_code_2004_4_18",
+   "parent_section_id": "kerc_supply_code_2004_4",
+   "section_ref": "Clause 4.18",
+   "heading": "Billing procedures",
+   "content": "Bills payment a) The payment of the bill shall be normally made by the Consumer at the specified local collection centre of the Licensee during the designated working hours of any working day as specified by the Licensee. The Licensee may also arrange any other facility for payment of bill for the convenience of the Consumers. b) The Licensee shall specify its accepted mode of payment of bills and publicise the same for the benefit of Consumers. c) The Licensee shall give 15 days time from the bill date for payment of the bill by the Consumer. d) If the due date of payment of bill falls on public holidays, the next working day shall be treated as the due date. e) The Consumer shall pay the bill in full through any of the means specified by the Licensee. f) The Licensee shall issue a receipt to the Consumer for payment as proof of payment. g) In case of dishonour of the payment instruments of the Consumer, the Licensee may initiate action for disconnection for non-payment. The Licensee shall have the right to resort to any other legal proceedings against the Consumer in such cases. h) If a Consumer informs the Licensee of any difficulty in paying the arrears bill in full, the Licensee may offer an installment payment option to the Consumer. Grant of installment facility is without prejudice to payment of interest on belated payment. i) The Licensee shall have the right to deny an installment option to a Consumer who has defaulted in payment of periodic bills in the previous 12 months. j) The Licensee may, after giving not less than 15 clear days notice after the due date, disconnect the supply, if the Consumer fails to pay the bill by due date."
+  },
+  {
+   "id": "kerc_supply_code_2004_4_22",
+   "parent_section_id": "kerc_supply_code_2004_4",
+   "section_ref": "Clause 4.22",
+   "heading": "Billing procedures",
+   "content": "Disputes in the bills a) Any error in the bill shall be rectified by the Licensee within 24 hours if no additional information is required, if approached by the Consumer. b) On the request of the Consumer who disagrees with the bill amount, the Licensee may review the bill within 7 days of the request if additional information is required, as specified in the KERC (Licensee‟s Standards of Performance), Regulations 2004. In such circumstances the Consumer shall deposit a sum equal to the amount as under clause 7.3 before the review. c) The Licensee may issue a revised bill and appropriately adjust the bill amount if the review establishes that the bill is incorrect. If in the review it is found that the Consumer was overcharged, the amount overcharged along with interest at bank rate may be adjusted in the subsequent bill or refunded as agreed to by the Consumer after the review. d) If the Licensee establishes that it has under charged the Consumer either by review or other wise, the Licensee may recover the amount undercharged from the Consumer by issuing a bill and in such cases at least 30 days shall be given for the Consumer to pay the bill. e) While issuing bill under clause 4.22(d), the Licensee 1) shall specify the amount to be recovered as a separate item in the Consumer‟s next bill with details or as a separate bill with details for the amount. 2) shall not charge interest on the amount under charged 3) may allow installment option f) While communicating the decision on the review of the bill, the Licensee shall advise the Consumer in writing his right to prefer an appeal against the decision of the Licensee to the Consumer Grievance Redressal Forum and further to the Ombudsman as provided in KERC (Consumer Grievance Redressal Forum and Ombudsman) Regulations 2004."
+  },
+  {
+   "id": "kerc_supply_code_2004_4_23",
+   "parent_section_id": "kerc_supply_code_2004_4",
+   "section_ref": "Clause 4.23",
+   "heading": "Billing procedures",
+   "content": "If the Consumer fails to pay the bill within the due date, the Licensee may charge interest on the bill amount as approved by the Commission."
+  }
+ ]
+}

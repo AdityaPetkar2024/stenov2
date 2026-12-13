@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+/* Visual identity carried over from github.com/AdityaPetkar2024/steno:
+   inland-letter blue paper, rubber-stamp violet ink, marigold while listening. */
+@theme {
+  --font-sans: "Mukta", "Noto Sans Kannada", "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-letter: "Tiro Devanagari Hindi", "Noto Serif Devanagari", Georgia, serif;
+  --color-paper: #E4ECF8;
+  --color-paper-deep: #D3DFF1;
+  --color-ink: #1B1640;
+  --color-ink-soft: #545079;
+  --color-stamp: #3E2A92;
+  --color-stamp-bright: #6A4BEA;
+  --color-marigold: #FFB21A;
+  --color-sheet: #FFFFFF;
+  --color-rule: #B9C8E2;
+  --color-danger: #B3261E;
+  --color-leaf: #1E7F4F;
+  /* older names used by the officer desk */
+  --color-ember: #B3261E;
+  --color-sun: #FFB21A;
+}
+
+html, body, #root { height: 100%; }
+body { background: var(--color-paper); color: var(--color-ink); -webkit-font-smoothing: antialiased; font-size: 18px; }
+:focus-visible { outline: 3px solid var(--color-stamp-bright); outline-offset: 2px; border-radius: 8px; }
+.big-btn { @apply rounded-2xl shadow-sm active:translate-y-px transition-transform select-none; }
+
+/* the stamp mic */
+.stamp-mic {
+  --lvl: 0; position: relative; border-radius: 50%; border: 0; background: var(--color-stamp); color: #fff;
+  display: grid; place-items: center; box-shadow: 0 10px 24px -10px #3E2A92aa; transition: background .2s;
+}
+.stamp-mic .rim { position: absolute; inset: 0; width: 100%; height: 100%; }
+.stamp-mic .rim text { font: 600 8.6px "Mukta", sans-serif; fill: currentColor; fill-opacity: .9; }
+.stamp-mic.listening { background: var(--color-marigold); color: var(--color-ink); box-shadow: 0 0 0 14px #FFB21A44; }
+.stamp-mic.listening .rim { animation: turn 6s linear infinite; }
+.stamp-mic.busy { background: #8C88AE; box-shadow: none; }
+.stamp-mic.busy .rim { animation: turn 2.5s linear infinite; }
+.stamp-mic.speaking { background: var(--color-leaf); color: #fff; box-shadow: 0 0 0 10px #1E7A4A33; }
+.stamp-mic .wave { display: block; width: 5px; height: 100%; border-radius: 3px; background: currentColor; animation: wave .9s ease-in-out infinite; transform-origin: bottom; }
+@keyframes wave { 0%,100% { transform: scaleY(.3); } 50% { transform: scaleY(1); } }
+.voice-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.voice-dot.listening { background: var(--color-marigold); animation: pulse 1s ease-in-out infinite; }
+.voice-dot.processing { background: #8C88AE; animation: pulse 1s ease-in-out infinite; }
+.voice-dot.speaking { background: var(--color-leaf); animation: pulse 1s ease-in-out infinite; }
+.voice-dot.idle { background: var(--color-rule); }
+@keyframes pulse { 50% { opacity: .35; } }
+.skeleton { background: linear-gradient(90deg, #dfe6f3 25%, #eef3fb 50%, #dfe6f3 75%); background-size: 200% 100%; animation: shimmer 1.3s linear infinite; border-radius: 12px; }
+@keyframes shimmer { to { background-position: -200% 0; } }
+@keyframes turn { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .stamp-mic .rim, .stamp-mic .wave, .voice-dot, .skeleton { animation: none !important; } }
+
+.listening { box-shadow: 0 0 0 10px #FFB21A55; }
+.chip { border: 1.5px dashed var(--color-stamp); background: var(--color-sheet); color: var(--color-stamp);
+  border-radius: 12px; padding: 8px 14px; font-size: 18px; font-weight: 600; min-height: 50px; }
+.chip:hover { border-style: solid; }
+html[lang="hi"] .bubble, html[lang="kn"] .bubble { line-height: 1.6; }
+.draft-stamp { transform: rotate(-8deg); border: 2.5px solid var(--color-stamp); border-radius: 8px; color: var(--color-stamp); }
+
+/* Letter: print only the paper (Print / Save as PDF) */
+.letter-paper { font-family: Georgia, "Tiro Devanagari Hindi", "Noto Serif", serif; }
+@media print {
+  @page { size: A4; margin: 18mm; }
+  body.letter-open > #root { display: none !important; }
+  body.letter-open .letter-modal { display: block !important; position: static !important; background: none !important; padding: 0 !important; overflow: visible !important; }
+  .no-print { display: none !important; }
+  .letter-paper { box-shadow: none !important; padding: 0 !important; font-size: 12pt; }
+  body { background: #fff !important; }
+}

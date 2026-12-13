@@ -1,0 +1,1323 @@
+{
+ "id": "bescom_blr_offices",
+ "title": "BESCOM Bengaluru Urban offices and the areas they serve",
+ "issuing_authority": "Bengaluru Electricity Supply Company Limited (BESCOM)",
+ "jurisdiction": "karnataka",
+ "department": "electricity",
+ "effective_from": "2025-09-11",
+ "effective_until": null,
+ "source_url": "https://bescom.karnataka.gov.in/92/zones/en",
+ "verified_at": "2026-12-11",
+ "source_note": "BESCOM Zones page and the 'Field Officers Contact Details' sheet for Bengaluru Urban (uploads/media_to_upload1757575623.xlsx). Office structure, service-station numbers and areas only; officers' names and personal numbers left out; long area lists shortened; unit names wrapped mid-word in the sheet rejoined.",
+ "chunks": [
+  {
+   "id": "bescom_blr_div_jayanagar",
+   "parent_section_id": null,
+   "section_ref": "Jayanagar Division",
+   "heading": "BMAZ (South) zone, Bengaluru South Circle",
+   "content": "BESCOM Jayanagar Division is in the Bengaluru South Circle of the BMAZ (South) zone. Its sub-divisions are S-1, S-2, S-5, S-6, S-9, S-14, S-15, S-18."
+  },
+  {
+   "id": "bescom_blr_div_koramangala",
+   "parent_section_id": null,
+   "section_ref": "Koramangala Division",
+   "heading": "BMAZ (South) zone, Bengaluru South Circle",
+   "content": "BESCOM Koramangala Division is in the Bengaluru South Circle of the BMAZ (South) zone. Its sub-divisions are S-3, S-4, S-7, S-16, S-17."
+  },
+  {
+   "id": "bescom_blr_div_hsr",
+   "parent_section_id": null,
+   "section_ref": "HSR Division",
+   "heading": "BMAZ (South) zone, Bengaluru South Circle",
+   "content": "BESCOM HSR Division is in the Bengaluru South Circle of the BMAZ (South) zone. Its sub-divisions are S-8, S-10, S-11, S-12, S-13, S-19, S-20."
+  },
+  {
+   "id": "bescom_blr_div_rajajinagar",
+   "parent_section_id": null,
+   "section_ref": "Rajajinagar Division",
+   "heading": "BMAZ (South) zone, Bengaluru West Circle",
+   "content": "BESCOM Rajajinagar Division is in the Bengaluru West Circle of the BMAZ (South) zone. Its sub-divisions are N-1, N-2, N-3, N-6, N-8, N-10."
+  },
+  {
+   "id": "bescom_blr_div_rajarajeshwarinagar",
+   "parent_section_id": null,
+   "section_ref": "Rajarajeshwarinagar Division",
+   "heading": "BMAZ (South) zone, Bengaluru West Circle",
+   "content": "BESCOM Rajarajeshwarinagar Division is in the Bengaluru West Circle of the BMAZ (South) zone. Its sub-divisions are W-1, W-2, W-6, W-7, W-8."
+  },
+  {
+   "id": "bescom_blr_div_kengeri",
+   "parent_section_id": null,
+   "section_ref": "Kengeri Division",
+   "heading": "BMAZ (South) zone, Bengaluru West Circle",
+   "content": "BESCOM Kengeri Division is in the Bengaluru West Circle of the BMAZ (South) zone. Its sub-divisions are K-1, K-2, K-3, K-4."
+  },
+  {
+   "id": "bescom_blr_div_malleshwaram",
+   "parent_section_id": null,
+   "section_ref": "Malleshwaram Division",
+   "heading": "BMAZ (North) zone, Bengaluru North Circle",
+   "content": "BESCOM Malleshwaram Division is in the Bengaluru North Circle of the BMAZ (North) zone. Its sub-divisions are C-1, C-2, C-6."
+  },
+  {
+   "id": "bescom_blr_div_hebbala",
+   "parent_section_id": null,
+   "section_ref": "Hebbala Division",
+   "heading": "BMAZ (North) zone, Bengaluru North Circle",
+   "content": "BESCOM Hebbala Division is in the Bengaluru North Circle of the BMAZ (North) zone. Its sub-divisions are C-4, C-5, C-7, C-8."
+  },
+  {
+   "id": "bescom_blr_div_peenya",
+   "parent_section_id": null,
+   "section_ref": "Peenya Division",
+   "heading": "BMAZ (North) zone, Bengaluru North Circle",
+   "content": "BESCOM Peenya Division is in the Bengaluru North Circle of the BMAZ (North) zone. Its sub-divisions are N-4, N-5, N-7."
+  },
+  {
+   "id": "bescom_blr_div_jaalahalli",
+   "parent_section_id": null,
+   "section_ref": "Jaalahalli Division",
+   "heading": "BMAZ (North) zone, Bengaluru North Circle",
+   "content": "BESCOM Jaalahalli Division is in the Bengaluru North Circle of the BMAZ (North) zone. Its sub-divisions are C-3, N-9, C-9."
+  },
+  {
+   "id": "bescom_blr_div_vidhanasoudha",
+   "parent_section_id": null,
+   "section_ref": "Vidhanasoudha Division",
+   "heading": "BMAZ (North) zone, Bengaluru East Circle",
+   "content": "BESCOM Vidhanasoudha Division is in the Bengaluru East Circle of the BMAZ (North) zone. Its sub-divisions are W-3, W-4, W-5."
+  },
+  {
+   "id": "bescom_blr_div_shivajinagar",
+   "parent_section_id": null,
+   "section_ref": "Shivajinagar Division",
+   "heading": "BMAZ (North) zone, Bengaluru East Circle",
+   "content": "BESCOM Shivajinagar Division is in the Bengaluru East Circle of the BMAZ (North) zone. Its sub-divisions are E-1, E-2, E-5, E-8, E-9."
+  },
+  {
+   "id": "bescom_blr_div_indiranagar",
+   "parent_section_id": null,
+   "section_ref": "Indiranagar Division",
+   "heading": "BMAZ (North) zone, Bengaluru East Circle",
+   "content": "BESCOM Indiranagar Division is in the Bengaluru East Circle of the BMAZ (North) zone. Its sub-divisions are E-3, E-6, E-10, E-11."
+  },
+  {
+   "id": "bescom_blr_div_white_field",
+   "parent_section_id": null,
+   "section_ref": "White Field Division",
+   "heading": "BMAZ (North) zone, Bengaluru East Circle",
+   "content": "BESCOM White Field Division is in the Bengaluru East Circle of the BMAZ (North) zone. Its sub-divisions are E-4, E-7, E-12."
+  },
+  {
+   "id": "bescom_blr_om_c3_abbigere",
+   "parent_section_id": "bescom_blr_div_jaalahalli",
+   "section_ref": "O&M Unit Abbigere, Sub-division C-3",
+   "heading": "Jaalahalli Division",
+   "content": "BESCOM O&M Unit Abbigere (Sub-division C-3, Jaalahalli Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Raghavendra L/o, Old KG Halli, Lakshmi Pura, Vaderahalli (V), Lakshmi Pura Main Rd, Singa Pura, Lakappa L/o, Singa Pura L/o, Abbigere Indl Area, Abbigere (V), Pipe Line Rd, Venkateshwara l/o. Service station number: 9448365156."
+  },
+  {
+   "id": "bescom_blr_om_s4_adugodi",
+   "parent_section_id": "bescom_blr_div_koramangala",
+   "section_ref": "O&M Unit Adugodi, Sub-division S-4",
+   "heading": "Koramangala Division",
+   "content": "BESCOM O&M Unit Adugodi (Sub-division S-4, Koramangala Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Adugodi, Koramangala 7th Block, 8th Block, Koramangala Village, KR Garden Village, Balappa L/o, Munikrishnappa L/o, AK Colony, Rajendra Nagar, Ambedkar Nagar, LR Nagar, Devegowda Block. Service station number: 9449844716."
+  },
+  {
+   "id": "bescom_blr_om_k2_aerohalli",
+   "parent_section_id": "bescom_blr_div_kengeri",
+   "section_ref": "O&M Unit Aerohalli, Sub-division K-2",
+   "heading": "Kengeri Division",
+   "content": "BESCOM O&M Unit Aerohalli (Sub-division K-2, Kengeri Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Aero Halli, Part of Hosahalli, Gollarapalya, Kempegowda Nagar, Venkateshwara Layout, Mahadeshwara Nagar, KSRTC Layout, Tunga Nagar, Syndicate Bank Layout, D Group layout, Nedakarappa Industrial L/O, Byraveshwara Industrial Estate. Service station number: 9449870348 / 9449869247."
+  },
+  {
+   "id": "bescom_blr_om_s20_agara",
+   "parent_section_id": "bescom_blr_div_hsr",
+   "section_ref": "O&M Unit Agara, Sub-division S-20",
+   "heading": "HSR Division",
+   "content": "BESCOM O&M Unit Agara (Sub-division S-20, HSR Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: HSR Layout, 1st Sector, 2nd Sector, 3rd Sector, 4th Sector, 5th Sector, 6th sector 15th Cross (Part of 6th sector & Opp Vishal Mega , Part Of 7th Sector, Muneshwar Nagar, Haralur Road, Lake Dew Residency, Reliable L/o. Service station number: 9449844831."
+  },
+  {
+   "id": "bescom_blr_om_k3_agara",
+   "parent_section_id": "bescom_blr_div_kengeri",
+   "section_ref": "O&M Unit Agara, Sub-division K-3",
+   "heading": "Kengeri Division",
+   "content": "BESCOM O&M Unit Agara (Sub-division K-3, Kengeri Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Nice Road, Silk Farm, Lakshmipura, Vaderhalli, Karigudda, Agara, Hosapalya, Valley School, Chowdeshwari Nagar, Tathaguni, Dodda Thataguni, Chikka Thataguni. Service station number: 9449870344 / 28425111."
+  },
+  {
+   "id": "bescom_blr_om_e11_akshay_nagar",
+   "parent_section_id": "bescom_blr_div_indiranagar",
+   "section_ref": "O&M Unit Akshay Nagar, Sub-division E-11",
+   "heading": "Indiranagar Division",
+   "content": "BESCOM O&M Unit Akshay Nagar (Sub-division E-11, Indiranagar Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Akshay Nagara 1st main, 2nd main, Shanthi Layout, New Manjunatha Anandapura Layout, Kodalahalli, Halappa Circle, Varanasi Main Road, Kenchappa Layout, P and T Layout, Motappa Layout, Ananth Pura, Ashraya Layout. Service station number: 9449874336."
+  },
+  {
+   "id": "bescom_blr_om_k2_andrahalli",
+   "parent_section_id": "bescom_blr_div_kengeri",
+   "section_ref": "O&M Unit Andrahalli, Sub-division K-2",
+   "heading": "Kengeri Division",
+   "content": "BESCOM O&M Unit Andrahalli (Sub-division K-2, Kengeri Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Andrahalli, Thigalara Palya, Shri Chakra Nagar, Karihobanahalli, Ragavendra Industrial Estate, OWD, Annapurneswari L/o, Sai Baba Nagar, Kalika Nagar, Ramaswamy Badavane, Valmiki Nagar, Vidyamanya Nagar. Service station number: 9449870347 / 9449870480 28360449."
+  },
+  {
+   "id": "bescom_blr_om_k4_anjana_nagar",
+   "parent_section_id": "bescom_blr_div_kengeri",
+   "section_ref": "O&M Unit Anjana Nagar, Sub-division K-4",
+   "heading": "Kengeri Division",
+   "content": "BESCOM O&M Unit Anjana Nagar (Sub-division K-4, Kengeri Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Left Side Anjana Nagar, Bydarahalli, Ahsta Grama L/o, Muddanapalya, Gidadakonana Halli, Ullal, Basthi, Manganahalli, Ullal Slum, Nugli palya, Kannahalli, Hosahalli. Service station number: 9449870483 / 23581657."
+  },
+  {
+   "id": "bescom_blr_om_s3_austin_town",
+   "parent_section_id": "bescom_blr_div_koramangala",
+   "section_ref": "O&M Unit Austin Town, Sub-division S-3",
+   "heading": "Koramangala Division",
+   "content": "BESCOM O&M Unit Austin Town (Sub-division S-3, Koramangala Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Victoria Layout, Austin Town, COD Qtrs, Neela Sandra, Vivek Nagar, Vannar Pet, Chandra Reddy Layout, Pura (Ejipura), Srinivagilu, Anepalya, Gajendra Nagar, Muniswamy Garden. Service station number: 9449810243."
+  },
+  {
+   "id": "bescom_blr_om_w1_avalahalli",
+   "parent_section_id": "bescom_blr_div_rajarajeshwarinagar",
+   "section_ref": "O&M Unit Avalahalli, Sub-division W-1",
+   "heading": "Rajarajeshwarinagar Division",
+   "content": "BESCOM O&M Unit Avalahalli (Sub-division W-1, Rajarajeshwarinagar Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Avalahalli, Avalahalli Extension, Bangalore One Park, Sundar Industrial Area, Sundar Compound, Lest Side Sri Nagar, Raghavendra Block, Left Side Muneshwara Block, Raghav Nagar, TR Shamanna Slum, Right Side of Timber Yard Layout, Telecom Layout. Service station number: 8277892542 / 9449870867 26748866."
+  },
+  {
+   "id": "bescom_blr_om_e7_ayyappa_nagar",
+   "parent_section_id": "bescom_blr_div_white_field",
+   "section_ref": "O&M Unit Ayyappa Nagar, Sub-division E-7",
+   "heading": "White Field Division",
+   "content": "BESCOM O&M Unit Ayyappa Nagar (Sub-division E-7, White Field Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Kodigehalli, Sadaramangal, Alfa Garden, Coconut Garden, Vinayak Layout, Swatantra Nagar, Bethel Nagar, Hoody Road, Hoody Railway Station, Gokul Extension, Vijay Bank Colony. Service station number: 9449874692."
+  },
+  {
+   "id": "bescom_blr_om_e8_babuspalya",
+   "parent_section_id": "bescom_blr_div_shivajinagar",
+   "section_ref": "O&M Unit Babuspalya, Sub-division E-8",
+   "heading": "Shivajinagar Division",
+   "content": "BESCOM O&M Unit Babuspalya (Sub-division E-8, Shivajinagar Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Babusa Palya, Horamavu Village, Horamvu Colony, Vijaya Bank Colony, Nanjappa Garden, Nandanam Colony, Papaiah L/o, Hoysala Nagar, Flower Garden, CMC Layout, Jyothi Nagar, Hotel Canopy. Service station number: 9449869318 / 25428341."
+  },
+  {
+   "id": "bescom_blr_om_n9_bagalagunte",
+   "parent_section_id": "bescom_blr_div_jaalahalli",
+   "section_ref": "O&M Unit Bagalagunte, Sub-division N-9",
+   "heading": "Jaalahalli Division",
+   "content": "BESCOM O&M Unit Bagalagunte (Sub-division N-9, Jaalahalli Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Ramaiah Layout, Manjunatha Nagara, Havanoor Extension, Bagalagunte Village, Vijayalakshmi Layout, BTS Layout, Mahalakshmi Nagara, Soundarya Layout, Sidedhahalli, Meenakshi Layout, Siddeshwara Layout, Nisarga Layout. Service station number: 9449865450."
+  },
+  {
+   "id": "bescom_blr_om_s9_banashankari_2nd_stage",
+   "parent_section_id": "bescom_blr_div_jayanagar",
+   "section_ref": "O&M Unit Banashankari 2ND Stage, Sub-division S-9",
+   "heading": "Jayanagar Division",
+   "content": "BESCOM O&M Unit Banashankari 2ND Stage (Sub-division S-9, Jayanagar Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Banashankari 2nd Stage, Shastri Nagar, Radha Krishna Layout, Ring Road, Kaveri Nagar, Karisandra, Kanakapura Main Road, Mono Type, Bhavani Nagar, Yarab Nagar, Guru Raja Layout, KR Road. Service station number: 9449844718."
+  },
+  {
+   "id": "bescom_blr_om_e8_banaswadi",
+   "parent_section_id": "bescom_blr_div_shivajinagar",
+   "section_ref": "O&M Unit Banaswadi, Sub-division E-8",
+   "heading": "Shivajinagar Division",
+   "content": "BESCOM O&M Unit Banaswadi (Sub-division E-8, Shivajinagar Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Vijaya Bank Colony Behind Big Bazer Side, OMBR Layout, Pilla Reddy Nagar, Channasandra, Chikka Banasawadi, Dodda Banasawadi, Gopal Reddy l/o, Annayya Reddy L/o. Service station number: 9449810249 / 25454289."
+  },
+  {
+   "id": "bescom_blr_om_s17_basavanagar",
+   "parent_section_id": "bescom_blr_div_koramangala",
+   "section_ref": "O&M Unit Basavanagar, Sub-division S-17",
+   "heading": "Koramangala Division",
+   "content": "BESCOM O&M Unit Basavanagar (Sub-division S-17, Koramangala Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Basava Nagara, Kaveri Nagar, Part of Jagadishnagar, BEML Circle, Vibhuthipura, Vignana Nagar, Maruthi Nagar, Brundavana L/O, GM Palya, Krishnappa Garden, KG Colony, Malleshapalya. Service station number: 9449877000."
+  },
+  {
+   "id": "bescom_blr_om_s10_basavanapura",
+   "parent_section_id": "bescom_blr_div_hsr",
+   "section_ref": "O&M Unit Basavanapura, Sub-division S-10",
+   "heading": "HSR Division",
+   "content": "BESCOM O&M Unit Basavanapura (Sub-division S-10, HSR Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Basavanapura, Gottigere, Bora L/o, Kamakshi L/o, Mahaganapathi Nagar, IPS Colony, Lakshmi L/o, Himagiri Medows, Chikka Kammanahalli, Dodda Kammanahalli, Kalena Agrahara, MLA L/o. Service station number: 9449840473."
+  },
+  {
+   "id": "bescom_blr_om_n3_basaveshwara_nagar",
+   "parent_section_id": "bescom_blr_div_rajajinagar",
+   "section_ref": "O&M Unit Basaveshwara Nagar, Sub-division N-3",
+   "heading": "Rajajinagar Division",
+   "content": "BESCOM O&M Unit Basaveshwara Nagar (Sub-division N-3, Rajajinagar Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Shankar mutt circle, Left side of Kurubara halli pipeline road, Karnataka l/o, Kurubara halli, Venkateshwara krupa l/o, Gruha lakshmi l/o, Kirloskar colony, SBI Officers colony, Basaweshwara nagar 1st block to 4th block, Sharada colony, NHCS L/O, LIC Colony. Service station number: 9449844704 / 23224504 23227610."
+  },
+  {
+   "id": "bescom_blr_om_s10_begur",
+   "parent_section_id": "bescom_blr_div_hsr",
+   "section_ref": "O&M Unit Begur, Sub-division S-10",
+   "heading": "HSR Division",
+   "content": "BESCOM O&M Unit Begur (Sub-division S-10, HSR Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Begur, Chikka Begur, Vishwapriya Layout, Hongasandra Road, Royal Meridian L/o, Krishna L/o, Pai L/o, Janatha Colony, Raghavendra L/o, Muneshwar L/o, Kempamma L/o, Sugama L/o. Service station number: 9449844812."
+  },
+  {
+   "id": "bescom_blr_om_s11_bellandur",
+   "parent_section_id": "bescom_blr_div_hsr",
+   "section_ref": "O&M Unit Bellandur, Sub-division S-11",
+   "heading": "HSR Division",
+   "content": "BESCOM O&M Unit Bellandur (Sub-division S-11, HSR Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Bellandur, Iblur, Kaikondanahalli (Left Side), Krishnappa Nagar, Ambalipura, Left Side Sarjapura Road Up to Wipro Gate, Maruthi Nagar, Suncity Apartemnt, Cerenity L/o, Shubha Enclave L/o Upto Ozone Apartment, Green Glen Layout. Service station number: 9449868575."
+  },
+  {
+   "id": "bescom_blr_om_e1_benson_town",
+   "parent_section_id": "bescom_blr_div_shivajinagar",
+   "section_ref": "O&M Unit Benson Town, Sub-division E-1",
+   "heading": "Shivajinagar Division",
+   "content": "BESCOM O&M Unit Benson Town (Sub-division E-1, Shivajinagar Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Nagar 1st Block, Rehamath Nagar, Lane, Thimmaiah Garden, Nagar, Mysore Lane, Marappa Garden, Krishnappa Garden, Muddamma Garden, Chinnappa Garden, Garden, Bore Bank Road. Service station number: 9449874769 23335687."
+  },
+  {
+   "id": "bescom_blr_om_e2_bharati_nagar",
+   "parent_section_id": "bescom_blr_div_shivajinagar",
+   "section_ref": "O&M Unit Bharati Nagar, Sub-division E-2",
+   "heading": "Shivajinagar Division",
+   "content": "BESCOM O&M Unit Bharati Nagar (Sub-division E-2, Shivajinagar Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Part of Arm Strong Road, Bharathi Nagar, St'Jhons Road, Osborne Road, Part of Nala Road, Hain's Road, Nehru Puram, Road, Part of Dharmaraja Koil Street, KamRaj Road, Meenkashi Koil Street, Garden. Service station number: 9449874926 25577114."
+  },
+  {
+   "id": "bescom_blr_om_e11_bhattarahalli",
+   "parent_section_id": "bescom_blr_div_indiranagar",
+   "section_ref": "O&M Unit Bhattarahalli, Sub-division E-11",
+   "heading": "Indiranagar Division",
+   "content": "BESCOM O&M Unit Bhattarahalli (Sub-division E-11, Indiranagar Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Reliance Fresh, Indira Canteen, Left Side TC Palya, Bhattarahalli, Medarahalli, Near KR Puram Govt Hospital, Left Side KR Puram, Old KR Puram, KR Puram Extension, Muniyappa L/o, Kashi Vishwanath Badavane, TC Palya. Service station number: 9449874665."
+  },
+  {
+   "id": "bescom_blr_om_s19_bilekahalli",
+   "parent_section_id": "bescom_blr_div_hsr",
+   "section_ref": "O&M Unit Bilekahalli, Sub-division S-19",
+   "heading": "HSR Division",
+   "content": "BESCOM O&M Unit Bilekahalli (Sub-division S-19, HSR Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Bilekahalli, Devara Chikkanahalli, Basavalingappa Nagar, Thayappa Garden, NS Palya, Ranka Road, SNN Apartment, Anugraha L/o, Kodi Chikkanahalli, Muneshwar L/o, Royal Shelters Road, AMR Apartmnet. Service station number: 9449868508."
+  },
+  {
+   "id": "bescom_blr_om_s8_bommanahalli",
+   "parent_section_id": "bescom_blr_div_hsr",
+   "section_ref": "O&M Unit Bommanahalli, Sub-division S-8",
+   "heading": "HSR Division",
+   "content": "BESCOM O&M Unit Bommanahalli (Sub-division S-8, HSR Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Bommanahalli Right Side, Virat Nagar, Kaveri Nagar, Chikka Thayappa Reddy Layout, Naidu layout, Pragathi Layout, Gulbharga colony, Roopena Agrahara Right Side, NGR L/o, KC Main Road, Balaji Layout, Hongasandra road. Service station number: 9449868440."
+  },
+  {
+   "id": "bescom_blr_om_e3_b_station",
+   "parent_section_id": "bescom_blr_div_indiranagar",
+   "section_ref": "O&M Unit B Station, Sub-division E-3",
+   "heading": "Indiranagar Division",
+   "content": "BESCOM O&M Unit B Station (Sub-division E-3, Indiranagar Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Road, Brigade Road, Church street, Rest house road, Kariyappa park, Kasturiba Road, Walton Road Lavelle Road Vittal Malya Road, marks road, lavelle road, museum road, rest house cresent road, Bangalore central. Service station number: 9449874679 / 25587982 25595248."
+  },
+  {
+   "id": "bescom_blr_om_s14_btm_2nd_stage",
+   "parent_section_id": "bescom_blr_div_jayanagar",
+   "section_ref": "O&M Unit BTM 2ND Stage, Sub-division S-14",
+   "heading": "Jayanagar Division",
+   "content": "BESCOM O&M Unit BTM 2ND Stage (Sub-division S-14, Jayanagar Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: BTM 1st Stage 9th Main up to Maruthi L/o Park, BTM 2nd Stage, Udupi Garden, Sarakki Signal, IAS Colony, 29th main, Mico l/o, NS Palya, KEB l/o, Dollors L/o. Service station number: 9449844835."
+  },
+  {
+   "id": "bescom_blr_om_w6_byatarayanapura",
+   "parent_section_id": "bescom_blr_div_rajarajeshwarinagar",
+   "section_ref": "O&M Unit Byatarayanapura, Sub-division W-6",
+   "heading": "Rajarajeshwarinagar Division",
+   "content": "BESCOM O&M Unit Byatarayanapura (Sub-division W-6, Rajarajeshwarinagar Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Bapuji Nagar-Bapujinagar, Maruthinagar, RemcoF4- RMU 24B, pura, RemcoF16 -Ranganath Colony-Ranganath colony, flower garden, RemcoF2- John Distilliries-Pramod layout, Reddy layout, RemcoF25 -NTY Layout-New Extn B R Pura, Satelite Bus stop Mysore Road, Kavika L/o, Quality Biscuit Factory. Service station number: 9449844741."
+  },
+  {
+   "id": "bescom_blr_om_w2_chamarajpete",
+   "parent_section_id": "bescom_blr_div_rajarajeshwarinagar",
+   "section_ref": "O&M Unit Chamarajpete, Sub-division W-2",
+   "heading": "Rajarajeshwarinagar Division",
+   "content": "BESCOM O&M Unit Chamarajpete (Sub-division W-2, Rajarajeshwarinagar Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Azad nagar, Chamaraj Pet 1st main Road to 5th Main Road Rightside, Canara Colony, Ananth Ramaiah Compound, New Tarag Pet ( NT Pete ), Anandpura, Sirsi Circle, MD Block, Tippu Nagar, Mandi Pete, Uma Theater. Service station number: 9449844734 / 26705627 22414146."
+  },
+  {
+   "id": "bescom_blr_om_s13_channakeshava_nagar",
+   "parent_section_id": "bescom_blr_div_hsr",
+   "section_ref": "O&M Unit Channakeshava Nagar, Sub-division S-13",
+   "heading": "HSR Division",
+   "content": "BESCOM O&M Unit Channakeshava Nagar (Sub-division S-13, HSR Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Chennakeshava Nagar, Beretena Agrahara, Dodda Nagamangala, Vivekananda Nagar, Mico Factory surrounding, Basavapura, Hosa Road, Chikka Thoguru, Naganathapura, Parappana Agrahara, Centrail Jail Road. Service station number: 9449868563."
+  },
+  {
+   "id": "bescom_blr_om_w7_channasandra",
+   "parent_section_id": "bescom_blr_div_rajarajeshwarinagar",
+   "section_ref": "O&M Unit Channasandra, Sub-division W-7",
+   "heading": "Rajarajeshwarinagar Division",
+   "content": "BESCOM O&M Unit Channasandra (Sub-division W-7, Rajarajeshwarinagar Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Channasandra, Bangarappa Nagar, Hosakerehalli Kere Kodi, RNS Collage, SGS Apartment near Maxcure Hospital behind Kariyappa park. Service station number: 8277892545 / 29747088."
+  },
+  {
+   "id": "bescom_blr_om_s18_chikkalasandra",
+   "parent_section_id": "bescom_blr_div_jayanagar",
+   "section_ref": "O&M Unit Chikkalasandra, Sub-division S-18",
+   "heading": "Jayanagar Division",
+   "content": "BESCOM O&M Unit Chikkalasandra (Sub-division S-18, Jayanagar Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: BSK Road to Koday's Factory, Part of Channasandra, Chikkalasandra, Part of Kadirenahalli, Gowdana Palya, Part of Yarab Nagar, NSVK Dental College, AGS Layout, Haro Halli, Muneshwara Nagar, KSRTC Layout, Srinivas Nagar Colony. Service station number: 9449844796."
+  },
+  {
+   "id": "bescom_blr_om_n5_chokkasandra",
+   "parent_section_id": "bescom_blr_div_peenya",
+   "section_ref": "O&M Unit Chokkasandra, Sub-division N-5",
+   "heading": "Peenya Division",
+   "content": "BESCOM O&M Unit Chokkasandra (Sub-division N-5, Peenya Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Chokkasandra, Nagasandra, HMT Layout, Shivapura, Karihobanahalli, Vidya Nagar, Nelagadaranahalli, Tumakur Road Left Side, Nethaji Nagar. Service station number: 9449865470 / 944986547 9449865473."
+  },
+  {
+   "id": "bescom_blr_om_w5_city_market",
+   "parent_section_id": "bescom_blr_div_vidhanasoudha",
+   "section_ref": "O&M Unit City Market, Sub-division W-5",
+   "heading": "Vidhanasoudha Division",
+   "content": "BESCOM O&M Unit City Market (Sub-division W-5, Vidhanasoudha Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Kalashi Palya, City Market, Journalist Colony, Kalashi Palya New Extension, Road, Minarva Circle to My Sugar, Bangalore Medical College, Victoria Hospital, Vani Vilas Hospital, Minto Hospital, Part of Old Tarag Pet. Service station number: 9449844739 / 26702606."
+  },
+  {
+   "id": "bescom_blr_om_e5_cooks_town",
+   "parent_section_id": "bescom_blr_div_shivajinagar",
+   "section_ref": "O&M Unit Cooks Town, Sub-division E-5",
+   "heading": "Shivajinagar Division",
+   "content": "BESCOM O&M Unit Cooks Town (Sub-division E-5, Shivajinagar Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Huchin's Road 2nd Cross to 6th Cross, Lazar Layout, Richrd's Park, Clarks Road, Part of Vivyani Road, Balaji Layout, Wheeler Road, Jai Bharathi Nagar, Maruthi Seva Nagar, Garden, Vivekananda Nagar, Jeevana Halli. Service station number: 9449874979 / 25470021."
+  },
+  {
+   "id": "bescom_blr_om_w4_cotton_pet",
+   "parent_section_id": "bescom_blr_div_vidhanasoudha",
+   "section_ref": "O&M Unit Cotton PET, Sub-division W-4",
+   "heading": "Vidhanasoudha Division",
+   "content": "BESCOM O&M Unit Cotton PET (Sub-division W-4, Vidhanasoudha Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Cotton Pet, Bale Pete, Good Shed Road, Srikanta Rukmaji Lane, RT Street 20th cross, Abhinaya Theater, Kilari Road to Sulthan pet main road right side, BVK Ayyangar Road, KV Temple Street up to Sulthan Pet main road border, Cotten Pet main road (Shanthala Silk to Subbannachar Lane) S, Cotton Pet Main Road Entrance to Sulthan Pet Road Left Side, OTC Road (from Good Shed Road to BVK Ayyangar Road Border(Ch. Service station number: 9449872312 / 26702722."
+  },
+  {
+   "id": "bescom_blr_om_e2_c_station",
+   "parent_section_id": "bescom_blr_div_shivajinagar",
+   "section_ref": "O&M Unit C Station, Sub-division E-2",
+   "heading": "Shivajinagar Division",
+   "content": "BESCOM O&M Unit C Station (Sub-division E-2, Shivajinagar Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Part of Cunningham Road, Queen's Road, Part of Miller's Road, Cannot Thimmaiah Road, Shivaji Nagar, Indian Express, Sanjevani, Air India Radio, Part of Raj Bhavan Road, Hotel Parag, Tower, Infentry Road. Service station number: 9449844722."
+  },
+  {
+   "id": "bescom_blr_om_w5_cubbon_pet",
+   "parent_section_id": "bescom_blr_div_vidhanasoudha",
+   "section_ref": "O&M Unit Cubbon PET, Sub-division W-5",
+   "heading": "Vidhanasoudha Division",
+   "content": "BESCOM O&M Unit Cubbon PET (Sub-division W-5, Vidhanasoudha Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Cubbon Pet, Nrupathunga Road, Kaveri Bhavan, Central College, UVCE, Agriculture Office, Avenue Road, Bannappa Pet, Pai Vihar, Central Observatory Qtrs, Palace Road, Gas College. Service station number: 24x7 8277892525 / 26705648 22267669."
+  },
+  {
+   "id": "bescom_blr_om_n9_d_byalakere",
+   "parent_section_id": "bescom_blr_div_jaalahalli",
+   "section_ref": "O&M Unit D Byalakere, Sub-division N-9",
+   "heading": "Jaalahalli Division",
+   "content": "BESCOM O&M Unit D Byalakere (Sub-division N-9, Jaalahalli Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: D Byalakere, Somashettihally, Guni Agrahara, Medi Agrahara, Kondashettihally, Mavallipura, Doddabyalakere, Shivakote, Madhugirihally, Silvepura, Kurubarahally, Kumbarahally. Service station number: 9449865781."
+  },
+  {
+   "id": "bescom_blr_om_e9_dasarahalli",
+   "parent_section_id": "bescom_blr_div_shivajinagar",
+   "section_ref": "O&M Unit Dasarahalli, Sub-division E-9",
+   "heading": "Shivajinagar Division",
+   "content": "BESCOM O&M Unit Dasarahalli (Sub-division E-9, Shivajinagar Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: LR Bande:-Lumbini Garden, Mariyana Palya, Defency l/o, Coffee Board L/o, Dasarahalli, Maruthi l/o, Bhuvaneshwari Nagar 19th Crs, LR Bande:- Thanisandra Main rd, NS Ramaiah North City, Bharath Nagar, Lef side Sarayi Palya, Amarjyothi L/o. Service station number: 9449869309 / 22331800."
+  },
+  {
+   "id": "bescom_blr_om_c1_devaiah_park",
+   "parent_section_id": "bescom_blr_div_malleshwaram",
+   "section_ref": "O&M Unit Devaiah Park, Sub-division C-1",
+   "heading": "Malleshwaram Division",
+   "content": "BESCOM O&M Unit Devaiah Park (Sub-division C-1, Malleshwaram Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Nagappa Block, Maruthi Extension, Srirampura, Ram Mohanpura, Blk, Pura, 4th crs, 5th Crs, Nagappa Blk, Gayathri Nagar, Part Of Mariyappana Palya, Subramanya Nagar. Service station number: 9449844691."
+  },
+  {
+   "id": "bescom_blr_om_e7_devasandra",
+   "parent_section_id": "bescom_blr_div_white_field",
+   "section_ref": "O&M Unit Devasandra, Sub-division E-7",
+   "heading": "White Field Division",
+   "content": "BESCOM O&M Unit Devasandra (Sub-division E-7, White Field Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Netravathi Extension, Masidhi Road, Diesel Shed Road, RR Temple Road, ITI B Area, Sanjay Nagar, Ayypanagar 1st, 2nd, 3rd, 4th Block, SR L/o, Krishna Nagar. Service station number: 9449874345."
+  },
+  {
+   "id": "bescom_blr_om_k2_doddabidrakallu",
+   "parent_section_id": "bescom_blr_div_kengeri",
+   "section_ref": "O&M Unit Doddabidrakallu, Sub-division K-2",
+   "heading": "Kengeri Division",
+   "content": "BESCOM O&M Unit Doddabidrakallu (Sub-division K-2, Kengeri Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Dodda Bidrakal, Channanayakana palya, Tippenahalli, Karihobanahalli, Suvarnanagar, Venugopal nagar, Mysore Lamps Layout, Parle-G factory, Tirumala Nagar, Byaraveshwara Nagar, Maranna L/o, Kamath L/o. Service station number: 9449866738."
+  },
+  {
+   "id": "bescom_blr_om_s11_doddakannalli",
+   "parent_section_id": "bescom_blr_div_hsr",
+   "section_ref": "O&M Unit Doddakannalli, Sub-division S-11",
+   "heading": "HSR Division",
+   "content": "BESCOM O&M Unit Doddakannalli (Sub-division S-11, HSR Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Doddakannahalli, Chikka Bellanduru, Mullur, Sulikunte, Kodthi, Chikka Nayakanahalli, RR L/o, Sunny Brookes L/o, RBB L/o, Janatha Colony, Chakri Mara Dinne, Vivekananda L/o. Service station number: 9449868554."
+  },
+  {
+   "id": "bescom_blr_om_e6_domlur",
+   "parent_section_id": "bescom_blr_div_indiranagar",
+   "section_ref": "O&M Unit Domlur, Sub-division E-6",
+   "heading": "Indiranagar Division",
+   "content": "BESCOM O&M Unit Domlur (Sub-division E-6, Indiranagar Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Domlur HAL 2nd Stage, Krishna Temple road, CMH road, Indiranagar Club, KEB Quarters, Doopanahally, Defence colony, 100 Feet road, 12th main, 11th main, KPTCL quarters, ESI. Service station number: 9449874207 / 25359090."
+  },
+  {
+   "id": "bescom_blr_om_s13_electronic_city",
+   "parent_section_id": "bescom_blr_div_hsr",
+   "section_ref": "O&M Unit Electronic City, Sub-division S-13",
+   "heading": "HSR Division",
+   "content": "BESCOM O&M Unit Electronic City (Sub-division S-13, HSR Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Electronic City Phase-1 & 2 Dodda Thogur, Govinda Shetty Palya, Niladri Road, Krishna Reddy l/o, Konappana Agrahara. Service station number: 28520555."
+  },
+  {
+   "id": "bescom_blr_om_e12_epip",
+   "parent_section_id": "bescom_blr_div_white_field",
+   "section_ref": "O&M Unit Epip, Sub-division E-12",
+   "heading": "White Field Division",
+   "content": "BESCOM O&M Unit Epip (Sub-division E-12, White Field Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: EPIP (Export Promotion Industrial Park) 1st, 2nd, 3rd Phase, Vaidehi Hospital Circle, EPIP Industrial Estate, Shanthinikethan, Apartment, Rasal Texics, EPIP, Vijaya nagar. Service station number: 9449874616 / 9449874620."
+  },
+  {
+   "id": "bescom_blr_om_e1_frazer_town",
+   "parent_section_id": "bescom_blr_div_shivajinagar",
+   "section_ref": "O&M Unit Frazer Town, Sub-division E-1",
+   "heading": "Shivajinagar Division",
+   "content": "BESCOM O&M Unit Frazer Town (Sub-division E-1, Shivajinagar Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Frazer Town, Road, St'Jhons Road, Church Road, Cox Town, Charls Cambel Road, Rama Krishna Road, Part of Miller's Road, Wheeler Road, Hain's Road, Colt's Road, Sundar Murthy Road. Service station number: 9449873979 / 25484239 22863423."
+  },
+  {
+   "id": "bescom_blr_om_w2_gandhi_bazar",
+   "parent_section_id": "bescom_blr_div_rajarajeshwarinagar",
+   "section_ref": "O&M Unit Gandhi Bazar, Sub-division W-2",
+   "heading": "Rajarajeshwarinagar Division",
+   "content": "BESCOM O&M Unit Gandhi Bazar (Sub-division W-2, Rajarajeshwarinagar Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Basavanagudi, Puttanna Road, Bull Temple Road, South End Circle, Gandhi Bazar, Kanakapura Main Road, Road, D Block, Srirama Mandira Road, Govindappa Road, Ranoji Rao Road, Part of Nettkalappa Circle. Service station number: 9449870542 / 26622294."
+  },
+  {
+   "id": "bescom_blr_om_w4_gandhi_nagar",
+   "parent_section_id": "bescom_blr_div_vidhanasoudha",
+   "section_ref": "O&M Unit Gandhi Nagar, Sub-division W-4",
+   "heading": "Vidhanasoudha Division",
+   "content": "BESCOM O&M Unit Gandhi Nagar (Sub-division W-4, Vidhanasoudha Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Gandhi Nagar, Rama Krishna Puram, Annamma Temple Extension, BMTC Bus Stand, Subhash Nagar, Railway Station, Part of Magadi Road, Kasthuri Nagar, Avalamma Chowltry, Basavesh Nagar up to Binny Mill, Kilary Road, Palace Road (Right Side of Law College Hostel). Service station number: 9449871998 / 22267669."
+  },
+  {
+   "id": "bescom_blr_om_c5_gandhinagar",
+   "parent_section_id": "bescom_blr_div_hebbala",
+   "section_ref": "O&M Unit Gandhinagar, Sub-division C-5",
+   "heading": "Hebbala Division",
+   "content": "BESCOM O&M Unit Gandhinagar (Sub-division C-5, Hebbala Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Gandhi Nagar, Kushal Nagar, KG Halli Main, DJ Halli, Modi rd, MM Layout, Kavalbyrasandra bus stand, Coffee board colony, Anwar Layout. Service station number: 9449865067."
+  },
+  {
+   "id": "bescom_blr_om_c4_ganganagar",
+   "parent_section_id": "bescom_blr_div_hebbala",
+   "section_ref": "O&M Unit Ganganagar, Sub-division C-4",
+   "heading": "Hebbala Division",
+   "content": "BESCOM O&M Unit Ganganagar (Sub-division C-4, Hebbala Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Ganganagar, Lakshmaih blk, Weaver colony, CBI qurts, RBI colony, s campus, dinnur main road, RT nagar, rbi colony, punjab national bank, hmt layout, kausarnagar. Service station number: 9449844696."
+  },
+  {
+   "id": "bescom_blr_om_w1_girinagar",
+   "parent_section_id": "bescom_blr_div_rajarajeshwarinagar",
+   "section_ref": "O&M Unit Girinagar, Sub-division W-1",
+   "heading": "Rajarajeshwarinagar Division",
+   "content": "BESCOM O&M Unit Girinagar (Sub-division W-1, Rajarajeshwarinagar Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Nagendra Block Right Side, Giri Nagar 1st Phase, 2nd Phase, 3rd Phase, Chamundi L/o, Veeranna Gudee, Bank Colony, PES College, Nirmal Store Bus Stop, Srinivas Nagar West ( Left side of Ring Road to Vidhyapeet C, Muneshwara Block Rightside, Avalahalli BDA Park. Service station number: 9449844733 8277892542 / 9449870863 9449870864 / 26748866."
+  },
+  {
+   "id": "bescom_blr_om_n7_gorgunte_palya",
+   "parent_section_id": "bescom_blr_div_peenya",
+   "section_ref": "O&M Unit Gorgunte Palya, Sub-division N-7",
+   "heading": "Peenya Division",
+   "content": "BESCOM O&M Unit Gorgunte Palya (Sub-division N-7, Peenya Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Gorugunte Palya, Nandini L/o 1st, 2nd, 3rd Blocks, Parimala Nagar, DUTTL (Devaraj Uras Truck Terminal), Industrial Sub Urb, Yeshwanth Pura Industrial Area (Right Side), AN Road(Right Side), Kantirava Studio, APMC Yard Yeshwanthpura. Service station number: 9449844803."
+  },
+  {
+   "id": "bescom_blr_om_w3_goripalya",
+   "parent_section_id": "bescom_blr_div_vidhanasoudha",
+   "section_ref": "O&M Unit Goripalya, Sub-division W-3",
+   "heading": "Vidhanasoudha Division",
+   "content": "BESCOM O&M Unit Goripalya (Sub-division W-3, Vidhanasoudha Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Part of Vinayaka Nagar, Hosa Halli Main Road, Padarayana Pura, Sangam Circle, Narasimhaiah Compound, Venkata Swamy Garden, Nagar, Gori Palya, Police Qtrs, Binny pete, Markendeshwara Nagar, Ranganath Colony. Service station number: 9449841603 / 26744243  9980298185."
+  },
+  {
+   "id": "bescom_blr_om_e9_govindapura",
+   "parent_section_id": "bescom_blr_div_shivajinagar",
+   "section_ref": "O&M Unit Govindapura, Sub-division E-9",
+   "heading": "Shivajinagar Division",
+   "content": "BESCOM O&M Unit Govindapura (Sub-division E-9, Shivajinagar Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: part of KG halli, HBR 3rd, 4th, 5th Block, Govinda Pura main road, Arebic Collage, Rashadh Nagar, HBR l/o, Shampura, Byarappa L/o, Govindapura (v) Mujamilla l/o, Part Of Umar Nagar. Service station number: 9449875079 / 25443313 25434300."
+  },
+  {
+   "id": "bescom_blr_om_n4_heggenahalli",
+   "parent_section_id": "bescom_blr_div_peenya",
+   "section_ref": "O&M Unit Heggenahalli, Sub-division N-4",
+   "heading": "Peenya Division",
+   "content": "BESCOM O&M Unit Heggenahalli (Sub-division N-4, Peenya Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Rajagopal Nagar, Satish Circle, GKW L/o, Peenya 2nd Stage, 4th Phase, Part of Doddanna Indl Estate, Patel Channappa Estate, Ramaiah Bhadavane, 2nd stage Rajagopala nagar, Shambhavi Naghar, IP Nagar, Annapurneshwari Nagar. Service station number: 9449844650."
+  },
+  {
+   "id": "bescom_blr_om_s17_hal",
+   "parent_section_id": "bescom_blr_div_koramangala",
+   "section_ref": "O&M Unit HAL, Sub-division S-17",
+   "heading": "Koramangala Division",
+   "content": "BESCOM O&M Unit HAL (Sub-division S-17, Koramangala Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Annasandra Palya, Jagadish Nagar, Lal Bahudur Shastri Nagar (LBS Nagar), Ramesh Nagar, HAL, Shivananda Nagar. Service station number: 9449877000."
+  },
+  {
+   "id": "bescom_blr_om_e8_hanumanth_nagar",
+   "parent_section_id": "bescom_blr_div_shivajinagar",
+   "section_ref": "O&M Unit Hanumanth Nagar, Sub-division E-8",
+   "heading": "Shivajinagar Division",
+   "content": "BESCOM O&M Unit Hanumanth Nagar (Sub-division E-8, Shivajinagar Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Hanumanth Nagar, Kyalsanahalli, Bili Shivalaya, K Channasandra, Asha Township, Kanak Nagar, Kalkere, Pooja Garden, NRI L/o, Riches Garden L/o, Manjunath Nagar, Banjara L/o. Service station number: 9449869326."
+  },
+  {
+   "id": "bescom_blr_om_w8_hanumanthanagar",
+   "parent_section_id": "bescom_blr_div_rajarajeshwarinagar",
+   "section_ref": "O&M Unit Hanumanthanagar, Sub-division W-8",
+   "heading": "Rajarajeshwarinagar Division",
+   "content": "BESCOM O&M Unit Hanumanthanagar (Sub-division W-8, Rajarajeshwarinagar Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Hanumantha Nagar, Srinagar Bus Stop, Kalappa Block, Lakshmi Pura, Bhavani Layout, Dobhi Ghat, Bhuvaneshwari Nagar, Basappa Layout, 50 feet Road Hanumantha Nagar, Maruthi Circle, Raja Lakshmi Tent, BMS College. Service station number: 9449870628 / 9449844733 26507645."
+  },
+  {
+   "id": "bescom_blr_om_c4_hebbal",
+   "parent_section_id": "bescom_blr_div_hebbala",
+   "section_ref": "O&M Unit Hebbal, Sub-division C-4",
+   "heading": "Hebbala Division",
+   "content": "BESCOM O&M Unit Hebbal (Sub-division C-4, Hebbala Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Kempapura, Chola Nagar, Amar Jyothi Layout, part of Anand Nagar, Chola Nayakana Halli, Maruthi Nagar, Guddadahalli, Chiranjeevi Layout, Right side of Bellary Road, Dasarahalli Road, Bhuvaneshwari Nagar, seethappa L/o. Service station number: 9449864998."
+  },
+  {
+   "id": "bescom_blr_om_n9_hesaragatta",
+   "parent_section_id": "bescom_blr_div_jaalahalli",
+   "section_ref": "O&M Unit Hesaragatta, Sub-division N-9",
+   "heading": "Jaalahalli Division",
+   "content": "BESCOM O&M Unit Hesaragatta (Sub-division N-9, Jaalahalli Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Hesaragatta Village, TB Cross, Linganahalli, Mathkur Village, Koluvarayanahalli, Madapanahalli, Indradanush Form, State Politry, Central Politry, Duck Form, Dasenahalli, Gudadhahalli. Service station number: 9449865455."
+  },
+  {
+   "id": "bescom_blr_om_s8_hongasandra",
+   "parent_section_id": "bescom_blr_div_hsr",
+   "section_ref": "O&M Unit Hongasandra, Sub-division S-8",
+   "heading": "HSR Division",
+   "content": "BESCOM O&M Unit Hongasandra (Sub-division S-8, HSR Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Hongasandra, Subhash Nagar, Manipal County Road, Singasandra Road, Vajpayee Nagar, Garebhavi Palya Right Side (GB Palya), Singasandra Right Side, Hosur Main Road Right Side. Service station number: 9449810245."
+  },
+  {
+   "id": "bescom_blr_om_e12_hoody",
+   "parent_section_id": "bescom_blr_div_white_field",
+   "section_ref": "O&M Unit Hoody, Sub-division E-12",
+   "heading": "White Field Division",
+   "content": "BESCOM O&M Unit Hoody (Sub-division E-12, White Field Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Hoody Village, Kaveri Nagar, Hoody Circle Road, Graphite Road Leftside, Seetharam paly, Basava Nagar, Thigalarapalya, Rajpalya, NGEF Estaste, Decothlon Road. Service station number: 9449874269."
+  },
+  {
+   "id": "bescom_blr_om_s20_agara_2",
+   "parent_section_id": "bescom_blr_div_hsr",
+   "section_ref": "O&M Unit Agara, Sub-division S-20",
+   "heading": "HSR Division",
+   "content": "BESCOM O&M Unit Agara (Sub-division S-20, HSR Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: HSR 5th Sector, Part of HSR 6th Sector (Upto BDA Complex), IAS Colony, Venkatapura, Jakkasandra, Teachers Colony, KSRP Police Quarters, Agara Lake, BWSSB Plant (HT). Service station number: 9449844831."
+  },
+  {
+   "id": "bescom_blr_om_e6_indiranagar",
+   "parent_section_id": "bescom_blr_div_indiranagar",
+   "section_ref": "O&M Unit Indiranagar, Sub-division E-6",
+   "heading": "Indiranagar Division",
+   "content": "BESCOM O&M Unit Indiranagar (Sub-division E-6, Indiranagar Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: CMH Road, Indiranagar 1st stage, 2nd stage, BDA Complex, New Byappanahally, Michapalya, Kadirenapalya, Krishna Temple road, Indiranagar Club, KEB Quarters, Dhoopanahally, Defence Colony. Service station number: 25256639 / 9449874720."
+  },
+  {
+   "id": "bescom_blr_om_n3_industrial_town",
+   "parent_section_id": "bescom_blr_div_rajajinagar",
+   "section_ref": "O&M Unit Industrial Town, Sub-division N-3",
+   "heading": "Rajajinagar Division",
+   "content": "BESCOM O&M Unit Industrial Town (Sub-division N-3, Rajajinagar Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Rajaji Nagar Industrial Town, Magadi Road, Agrahar Dasarahalli ( AD Halli ), Shivana Halli, Manjunath Nagar, KHB Colony 2nd Stage, 4th Stage, Mahaganapathi Nagar, Papaiah Garden, Shivanahalli, Shivanagar, Thimmaiah Road. Service station number: 9449844704 / 23221127."
+  },
+  {
+   "id": "bescom_blr_om_s5_isro_layout",
+   "parent_section_id": "bescom_blr_div_jayanagar",
+   "section_ref": "O&M Unit Isro Layout, Sub-division S-5",
+   "heading": "Jayanagar Division",
+   "content": "BESCOM O&M Unit Isro Layout (Sub-division S-5, Jayanagar Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Kumar Swamy Layout, ISRO Layout, Illiyas Nagar, Kanaka Layout, Gangadhara Nagar, Kashi Nagar, Yelachenahalli, Rama Krishna Nagar, Teacher's Colony, Bikashipura, JC Industrial Area, JC L/o. Service station number: 9449810246."
+  },
+  {
+   "id": "bescom_blr_om_s20_iti_layout",
+   "parent_section_id": "bescom_blr_div_hsr",
+   "section_ref": "O&M Unit ITI Layout, Sub-division S-20",
+   "heading": "HSR Division",
+   "content": "BESCOM O&M Unit ITI Layout (Sub-division S-20, HSR Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: ITI Layout, Roopen Agrahara Left Side, Yellakunte, Gunduthopu, Rajeev Gandhi Nagar, Bommanahlli Left Side, Mangammana Palya (MM Palya), Hosa Palya, Garebhavi Palya Left Side (GB Palya) Bande Palya, Kudlu Gate Left Side, Muneshwar Nagar, Madina Masjid Road. Service station number: 9449840469."
+  },
+  {
+   "id": "bescom_blr_om_s15_ittamadu",
+   "parent_section_id": "bescom_blr_div_jayanagar",
+   "section_ref": "O&M Unit Ittamadu, Sub-division S-15",
+   "heading": "Jayanagar Division",
+   "content": "BESCOM O&M Unit Ittamadu (Sub-division S-15, Jayanagar Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Ittamadu, Hosakerehalli Village, Kerekodi, Dwaraka Nagar, Dattatreya Nagar, Saptagiri L/o, Gurudatta L/o, TB L/o, Anjaneya L/o, Manjunath Nagar, Bhuvaneshwari Nagar, BSK 5th & 7th Phase. Service station number: 9880516254."
+  },
+  {
+   "id": "bescom_blr_om_c8_jakkur",
+   "parent_section_id": "bescom_blr_div_hebbala",
+   "section_ref": "O&M Unit Jakkur, Sub-division C-8",
+   "heading": "Hebbala Division",
+   "content": "BESCOM O&M Unit Jakkur (Sub-division C-8, Hebbala Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Sahakar, Telecom L/o, MCECHS L/o, Dr Shivaram Karanth Nagar, Suryodaya L/o, Jakkur Village, Sampigehalli, Chokkanahalli Village & L/o, Thirumenahalli, Basavalingappa Nagar, Attimane L/o, Venkatadri Estate. Service station number: 9449865343."
+  },
+  {
+   "id": "bescom_blr_om_c3_jalahalli",
+   "parent_section_id": "bescom_blr_div_jaalahalli",
+   "section_ref": "O&M Unit Jalahalli, Sub-division C-3",
+   "heading": "Jaalahalli Division",
+   "content": "BESCOM O&M Unit Jalahalli (Sub-division C-3, Jaalahalli Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Dodda Bommasandra, Kabir Ashrama, Gangamma Circle, BEL Indl Estate, Ramachandra Pura, Ramanna Garden, Patel Pille Gowda L/o, Blue Field Garden, MES Rd, Jalahalli, Mahabali Nagar, Velingtan Park Appt. Service station number: 9449844804."
+  },
+  {
+   "id": "bescom_blr_om_s1_jayanagar",
+   "parent_section_id": "bescom_blr_div_jayanagar",
+   "section_ref": "O&M Unit Jayanagar, Sub-division S-1",
+   "heading": "Jayanagar Division",
+   "content": "BESCOM O&M Unit Jayanagar (Sub-division S-1, Jayanagar Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Jaya Nagar 1st Block, Jaya Nagar 2nd Block, Jaya Nagar 3rd Block, Jaya Nagar 4th Block, Someshwara Nagar, Byrasandra, LIC Colony, Fire Station, Arekempanahalli, Nimhan's Compound. Service station number: 9449840402."
+  },
+  {
+   "id": "bescom_blr_om_s1_jayanagar_8th_block",
+   "parent_section_id": "bescom_blr_div_jayanagar",
+   "section_ref": "O&M Unit Jayanagar 8TH Block, Sub-division S-1",
+   "heading": "Jayanagar Division",
+   "content": "BESCOM O&M Unit Jayanagar 8TH Block (Sub-division S-1, Jayanagar Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Part of Jaya Nagar 4th Block, Jaya Nagar 5th Block, Jaya Nagar 6th Block, Jaya Nagar 7th Block, Jaya Nagar 8th Block, Yadiyur, Road, South End Road, Guptha Layout. Service station number: 9449844711."
+  },
+  {
+   "id": "bescom_blr_om_s1_jayanagar_t_block",
+   "parent_section_id": "bescom_blr_div_jayanagar",
+   "section_ref": "O&M Unit Jayanagar T Block, Sub-division S-1",
+   "heading": "Jayanagar Division",
+   "content": "BESCOM O&M Unit Jayanagar T Block (Sub-division S-1, Jayanagar Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Jayanagar 4th T Block, Jayanagar 9th Block, East End Road, Thilak Nagar, SRK Garden, Pump House Road, Nimhans Carmel Convent, Swagath Theater, Subbanna Garden, Jayanagar 11th B Main Road ( 5th Block ) MTB area, Garuda Mall, Part Of RBI L/O. Service station number: 9449840406 9449866009."
+  },
+  {
+   "id": "bescom_blr_om_e6_jeevan_bhima_nagar",
+   "parent_section_id": "bescom_blr_div_indiranagar",
+   "section_ref": "O&M Unit Jeevan Bhima Nagar, Sub-division E-6",
+   "heading": "Indiranagar Division",
+   "content": "BESCOM O&M Unit Jeevan Bhima Nagar (Sub-division E-6, Indiranagar Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: HAL, Jeevan Bheema Nagar opposite to BSNL exchange 4th Main Road , Geethanjali, Layout, BDA Layout, Church Street, Mother marry school Area, ADECompound, Sudhamanagara, Anandapuram, NR colony, Munishamappa layout. Service station number: 9449874307 / 25262900."
+  },
+  {
+   "id": "bescom_blr_om_s14_jp_nagar_2nd_phase",
+   "parent_section_id": "bescom_blr_div_jayanagar",
+   "section_ref": "O&M Unit JP Nagar 2ND Phase, Sub-division S-14",
+   "heading": "Jayanagar Division",
+   "content": "BESCOM O&M Unit JP Nagar 2ND Phase (Sub-division S-14, Jayanagar Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: JP Nagar 2nd Phase, JP Nagar 3rd Phase, JP Nagar 4th Phase, JP Nagar 5th Phase, South End 'C' Main Road, Part of 9th Bolck Jaya Nagar, Raghi Gudda Area, Part of East End Road, Banneru Ghatta Road (BG Road), Part of Pandu Ranga Nagar, Marenahalli, Dore Swamy Palya. Service station number: 9449867660."
+  },
+  {
+   "id": "bescom_blr_om_e4_kadugodi",
+   "parent_section_id": "bescom_blr_div_white_field",
+   "section_ref": "O&M Unit Kadugodi, Sub-division E-4",
+   "heading": "White Field Division",
+   "content": "BESCOM O&M Unit Kadugodi (Sub-division E-4, White Field Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Channasandra, Kadugodi, Belthur, Belthur colony, Kumbena agrahara, Patalamma l/o, Siddartha l/o, MVJ college, Saffal, Kateramma TC, Srinivasa talkies, 3G homes. Service station number: 9449874248 / 28452331."
+  },
+  {
+   "id": "bescom_blr_om_e10_kaggadaspura",
+   "parent_section_id": "bescom_blr_div_indiranagar",
+   "section_ref": "O&M Unit Kaggadaspura, Sub-division E-10",
+   "heading": "Indiranagar Division",
+   "content": "BESCOM O&M Unit Kaggadaspura (Sub-division E-10, Indiranagar Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Kaggadaspura, Suddagunte Palya, Raman Nagar, Abbaiah Reddy L/o, Bhuvaneshwari nagar, Nagappa Reddy l/o, Balaji l/o, Nagawara palya, Byrasandra. Service station number: 9449874672."
+  },
+  {
+   "id": "bescom_blr_om_k3_kaggalipura",
+   "parent_section_id": "bescom_blr_div_kengeri",
+   "section_ref": "O&M Unit Kaggalipura, Sub-division K-3",
+   "heading": "Kengeri Division",
+   "content": "BESCOM O&M Unit Kaggalipura (Sub-division K-3, Kengeri Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Kaggalipura, Pattareddy Palya, Gandhi nagar, KEB Quatress, Somanahalli Gate, Somanahalli Village, Nelguli, Sadanapalya, Gulakamale, Veerasandra, Hosadoddi, Nettigere Gate. Service station number: 9449866749 / 9449870349 28432389."
+  },
+  {
+   "id": "bescom_blr_om_n10_kalyan_nagar",
+   "parent_section_id": "bescom_blr_div_rajajinagar",
+   "section_ref": "O&M Unit Kalyan Nagar, Sub-division N-10",
+   "heading": "Rajajinagar Division",
+   "content": "BESCOM O&M Unit Kalyan Nagar (Sub-division N-10, Rajajinagar Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Kalyan Nagar, Byraweshwaranagar, Adarshnagar, BDA Layout, Shakthi garden, Manasanagara Coconut Garden Nagarbhavi Village, Teachers Colony, ISEC, National Law School, Sanjeevaninagar, KHB Colony, Shivananda nagar and surrounding area. Service station number: 9449870023."
+  },
+  {
+   "id": "bescom_blr_om_n6_kamakshipalya",
+   "parent_section_id": "bescom_blr_div_rajajinagar",
+   "section_ref": "O&M Unit Kamakshipalya, Sub-division N-6",
+   "heading": "Rajajinagar Division",
+   "content": "BESCOM O&M Unit Kamakshipalya (Sub-division N-6, Rajajinagar Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: BWSSB water supply, (Dedicated feeder), Sunkadakatte, Srinivasa nagar, Pipe line road, Muthuraya badavane, P&T layout road, Ramanna compound, B M Shankrappa estate, Metro Quatrace, Mohan theatre area, Gajanana nagar. Service station number: 9449810253 / 9449869298."
+  },
+  {
+   "id": "bescom_blr_om_s11_kasavanahalli",
+   "parent_section_id": "bescom_blr_div_hsr",
+   "section_ref": "O&M Unit Kasavanahalli, Sub-division S-11",
+   "heading": "HSR Division",
+   "content": "BESCOM O&M Unit Kasavanahalli (Sub-division S-11, HSR Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Kasavanahalli, Somasundar Palya, Haralakunte, Haraluru, Haraluru Main Road, Reliable Residency, Reliable Placid, Reliable Lakedew, Reliable Lifestyle, JR L/o, Bhovi Colony, Kaikondanahalli (Right Side). Service station number: 9449868520."
+  },
+  {
+   "id": "bescom_blr_om_e10_kasthuri_nagar",
+   "parent_section_id": "bescom_blr_div_indiranagar",
+   "section_ref": "O&M Unit Kasthuri Nagar, Sub-division E-10",
+   "heading": "Indiranagar Division",
+   "content": "BESCOM O&M Unit Kasthuri Nagar (Sub-division E-10, Indiranagar Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Kasthuri nagar, Sadananda nagar, Krishnaiahna palya, Vijinapura, Left side O, M road, RR l/o, East Of NGEF, Benaganahalli Village, Krishna Reddy Industrial Area, Darga Mohalla, Baba Lane. Service station number: 9449874691."
+  },
+  {
+   "id": "bescom_blr_om_s15_katriguppe",
+   "parent_section_id": "bescom_blr_div_jayanagar",
+   "section_ref": "O&M Unit Katriguppe, Sub-division S-15",
+   "heading": "Jayanagar Division",
+   "content": "BESCOM O&M Unit Katriguppe (Sub-division S-15, Jayanagar Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Veerabhadra Nagar, Giri Nagar (Police Station), Gereahalli, Srinivas Nagar, SBM Colony, Vidyapeetha Circle, ITI L/o, Balaji L/o, Katriguppe Villlage, Kempegowda L/o, Prithi L/o, Poorna Pragna L/o. Service station number: 9449867887."
+  },
+  {
+   "id": "bescom_blr_om_c5_kaval_byrasandra",
+   "parent_section_id": "bescom_blr_div_hebbala",
+   "section_ref": "O&M Unit Kaval Byrasandra, Sub-division C-5",
+   "heading": "Hebbala Division",
+   "content": "BESCOM O&M Unit Kaval Byrasandra (Sub-division C-5, Hebbala Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Kaval Byarasandra, Sakamma Nagar, Ranka Nagar, Kaveeri Nagar, Nanda Gokul Estate, Adarsha Nagar, Defency Colony, Manorayana palya, KHB Main Rd, Ganesh Block, Athmananda Colony, Sulthan Palya. Service station number: 9449810251."
+  },
+  {
+   "id": "bescom_blr_om_n4_kempegowda_nagar",
+   "parent_section_id": "bescom_blr_div_peenya",
+   "section_ref": "O&M Unit Kempegowda Nagar, Sub-division N-4",
+   "heading": "Peenya Division",
+   "content": "BESCOM O&M Unit Kempegowda Nagar (Sub-division N-4, Peenya Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Kempegowda L/o, Kempegowda Arch, Laggere Bridge, Freedom Fighters Layout (Swanthantrya Yodhara Nagar) N, Bhadavane (Narasimhaswamy Badavane), Choudeshwari Nagar, Muneshwara Bhadavane, Lavakusha Nagar, Byraveshwara Nagar, Rajeshwari Nagar. Service station number: 9449865515."
+  },
+  {
+   "id": "bescom_blr_om_k1_kengeri",
+   "parent_section_id": "bescom_blr_div_kengeri",
+   "section_ref": "O&M Unit Kengeri, Sub-division K-1",
+   "heading": "Kengeri Division",
+   "content": "BESCOM O&M Unit Kengeri (Sub-division K-1, Kengeri Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Kengeri, Abhiman Studio, Pattanagere, BSK 6th Stage, Babasahebara Palya, BEML L/O 7th Stage, JSS Collage RV Collage, Krishna Garden, Mylasandra, Remco BHEL L/O, Dodda Bele, Chikke Gowdana Palya. Service station number: 9449810252 / 28486143."
+  },
+  {
+   "id": "bescom_blr_om_k4_kengeri_satelite_town",
+   "parent_section_id": "bescom_blr_div_kengeri",
+   "section_ref": "O&M Unit Kengeri Satelite Town, Sub-division K-4",
+   "heading": "Kengeri Division",
+   "content": "BESCOM O&M Unit Kengeri Satelite Town (Sub-division K-4, Kengeri Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Kengeri Satellite Town KHB L/o, Central Blk, KHB North Blk, Sun City South Blk, Arundathi Nagar, Chalegatta, Battana Palya, Unasemarada Palya, Archakara Badavane, Hosa Byrohalli, Hale Byrohalli, Shirke Appt. Service station number: 9449844807 / 28484284 8277893934."
+  },
+  {
+   "id": "bescom_blr_om_c5_lr_bande",
+   "parent_section_id": "bescom_blr_div_hebbala",
+   "section_ref": "O&M Unit LR Bande, Sub-division C-5",
+   "heading": "Hebbala Division",
+   "content": "BESCOM O&M Unit LR Bande (Sub-division C-5, Hebbala Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Road 2nd Stage, DJ Halli, Mahalakshmi l/o, Modi Hospital road, Shankar Mutt, Part of Kurubara halli, Vyalikaval Housing Society L/o(VHS L/o), Mico L/o, Sathyanarayana L/o, J C Nagar, Sri Ram nagar, Saraswathi Nagar. Service station number: 9449865212."
+  },
+  {
+   "id": "bescom_blr_om_c9_kodigehalli",
+   "parent_section_id": "bescom_blr_div_jaalahalli",
+   "section_ref": "O&M Unit Kodigehalli, Sub-division C-9",
+   "heading": "Jaalahalli Division",
+   "content": "BESCOM O&M Unit Kodigehalli (Sub-division C-9, Jaalahalli Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Bhadrappa layout, Balaji layout, AMCO layout, Maruthinagar, TATA Nagar, GMR Kalyanamantapa, Lottegollahally, Devinagar, LKR Nagar and surrounding areas etc, Helpline, UIDAI, Kodigehalli Main Road. Service station number: 9449864896."
+  },
+  {
+   "id": "bescom_blr_om_s6_konanakunte",
+   "parent_section_id": "bescom_blr_div_jayanagar",
+   "section_ref": "O&M Unit Konanakunte, Sub-division S-6",
+   "heading": "Jayanagar Division",
+   "content": "BESCOM O&M Unit Konanakunte (Sub-division S-6, Jayanagar Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Konana Kunte, Raguvanahalli Layout, Raghuvanahalli Cross, Adhithya Nagar, Bheereshwara Nagar, Ganapathipura, Srinidhi Layout, Hari Nagar, Dodda Kallasandra, RBI Layout, Bangalore Housing Board Layout (BHBCS Layout), Chunchaghatta. Service station number: 9449867699."
+  },
+  {
+   "id": "bescom_blr_om_s4_koramangala",
+   "parent_section_id": "bescom_blr_div_koramangala",
+   "section_ref": "O&M Unit Koramangala, Sub-division S-4",
+   "heading": "Koramangala Division",
+   "content": "BESCOM O&M Unit Koramangala (Sub-division S-4, Koramangala Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Koramangala 1st Block, 3rd Block, 4th Block, 4th C Block, 4th G Block, 5th Block, 5th A Block, 5th Block KHB Colony, 6th Block, Kathali Palya Village, Mestri Palya, Jakkasandra Extension 1st Block. Service station number: 9449844716."
+  },
+  {
+   "id": "bescom_blr_om_e9_kothanur",
+   "parent_section_id": "bescom_blr_div_shivajinagar",
+   "section_ref": "O&M Unit Kothanur, Sub-division E-9",
+   "heading": "Shivajinagar Division",
+   "content": "BESCOM O&M Unit Kothanur (Sub-division E-9, Shivajinagar Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Byrathi, Geddalahalli, Kothanur, Byrathi Bande, Vaddarapalya, Hennur, Janakiram L/O, Chelkere, Andhra Muniyappa l/o, Henur cross, Kachamaranahalli, Mudanna layout. Service station number: 9449875096."
+  },
+  {
+   "id": "bescom_blr_om_k1_kumbalagodu",
+   "parent_section_id": "bescom_blr_div_kengeri",
+   "section_ref": "O&M Unit Kumbalagodu, Sub-division K-1",
+   "heading": "Kengeri Division",
+   "content": "BESCOM O&M Unit Kumbalagodu (Sub-division K-1, Kengeri Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Kumbalagudu, Anche Palya, Raja Rajeshwari Dental College, Kanminike, Ampapura, Sige Halli, Gollahalli, Devigeri, Don Bosco Engineering College, Kaval, Govina Palya. Service station number: 9449844867 / 28437374."
+  },
+  {
+   "id": "bescom_blr_om_s7_kundalahalli",
+   "parent_section_id": "bescom_blr_div_koramangala",
+   "section_ref": "O&M Unit Kundalahalli, Sub-division S-7",
+   "heading": "Koramangala Division",
+   "content": "BESCOM O&M Unit Kundalahalli (Sub-division S-7, Koramangala Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: AECS Layout, Chinnappanahalli, Brook Field, BEML Layout, Nallurahalli Road, Kundalahalli Village, Kundalahalli Colony, ITPL Main Road (Kundalahalli Gate Onwards), Part Of Thubarahalli (Left Side), Dream Medows Layout, Siddapura (Left Side), Veerappa Reddy L/o. Service station number: 9449844849."
+  },
+  {
+   "id": "bescom_blr_om_n4_laggere",
+   "parent_section_id": "bescom_blr_div_peenya",
+   "section_ref": "O&M Unit Laggere, Sub-division N-4",
+   "heading": "Peenya Division",
+   "content": "BESCOM O&M Unit Laggere (Sub-division N-4, Peenya Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Peenya Industrial 3rd Stage, 4th Stage, 4th Phase, Laggere, MEI Colony, Rajagopal Nagar, Ganapathi Nagar, Parvathi Nagar, Balaji Nagar, Brundavan, Brundavan Bus Stop, Part of Rajeshwari Nagar. Service station number: 9449844706."
+  },
+  {
+   "id": "bescom_blr_om_e5_lingarajapura",
+   "parent_section_id": "bescom_blr_div_shivajinagar",
+   "section_ref": "O&M Unit Lingarajapura, Sub-division E-5",
+   "heading": "Shivajinagar Division",
+   "content": "BESCOM O&M Unit Lingarajapura (Sub-division E-5, Shivajinagar Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Lingaraja Pura, Right Side of Ramaswamy Palya, Kariyan Palya, Halli, Shetty Palya, HBR Layout 1st Block, HBR Layout 2nd Block, HBR Layout 3rd Block, Air Force Qtrs, Teachars Colony, BMTC Depot, IAF Qtrs. Service station number: 9449844728 / 25441626."
+  },
+  {
+   "id": "bescom_blr_om_s16_madivala",
+   "parent_section_id": "bescom_blr_div_koramangala",
+   "section_ref": "O&M Unit Madivala, Sub-division S-16",
+   "heading": "Koramangala Division",
+   "content": "BESCOM O&M Unit Madivala (Sub-division S-16, Koramangala Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Koramangala 2nd Block, Madivala, Dairy Circle, Kendriya Sadana, Maruthi Nagar, Part of BTM Layout, Dollars Scheme, Kudure Mukha Colony, Venkateshwara L/o, CPWD Quarters, Jhon's Qtrs (St, Jhon Wood's. Service station number: 9480811280 / 9449868078."
+  },
+  {
+   "id": "bescom_blr_om_w3_magadi_road",
+   "parent_section_id": "bescom_blr_div_vidhanasoudha",
+   "section_ref": "O&M Unit Magadi Road, Sub-division W-3",
+   "heading": "Vidhanasoudha Division",
+   "content": "BESCOM O&M Unit Magadi Road (Sub-division W-3, Vidhanasoudha Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Lepracy Hospital, 1st Cross to 12th Cross of Magdi Road, Kadapa Swamy Matta, Anjana Theater, P Agrahara, Gopal Pura, Shankarappa Garden, Cheluvaiah Garden, Binniston Garden, Nethaji Nagar, Nagamma Nagar, Mariyappana Palya. Service station number: 9449844736."
+  },
+  {
+   "id": "bescom_blr_om_e12_mahadevapura",
+   "parent_section_id": "bescom_blr_div_white_field",
+   "section_ref": "O&M Unit Mahadevapura, Sub-division E-12",
+   "heading": "White Field Division",
+   "content": "BESCOM O&M Unit Mahadevapura (Sub-division E-12, White Field Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: ITI Estate, RHB colony, Maheshwari Nagar, Sarashwathi Nagar, Singaiana palya, B Narayanapura, Kamadhenu L/o, Mahadevapura, Part of Dodda Nekkundi Industrial Area, NGEF Anchellary Unit, ITI Anchellary Unit, Louris School. Service station number: 9449810248 / 28514447."
+  },
+  {
+   "id": "bescom_blr_om_n7_mahalakshmi_layout",
+   "parent_section_id": "bescom_blr_div_peenya",
+   "section_ref": "O&M Unit Mahalakshmi Layout, Sub-division N-7",
+   "heading": "Peenya Division",
+   "content": "BESCOM O&M Unit Mahalakshmi Layout (Sub-division N-7, Peenya Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Road 2nd Stage, Mahalakshmi l/o, Modi Hospital road, Shankar Mutt, Part of Kurubara halli, Vyalikaval Housing Society L/o, Mico L/o, Sathyanarayana L/o, J C Nagar, Sri Ram nagar, Saraswathi Nagar, Athmiya Geleyara Balaga L/o. Service station number: 9449844707."
+  },
+  {
+   "id": "bescom_blr_om_n8_mallathalli",
+   "parent_section_id": "bescom_blr_div_rajajinagar",
+   "section_ref": "O&M Unit Mallathalli, Sub-division N-8",
+   "heading": "Rajajinagar Division",
+   "content": "BESCOM O&M Unit Mallathalli (Sub-division N-8, Rajajinagar Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Mallathahalli Village, ITI L/o, MPM L/o, Gnanjyothi L/o, Gnanaganga L/o, Railway L/o, Balaji L/o, NGEF L/o Mallathalli, Part Muneshwar L/o, Ullal Cross, Mangalore College Ulla Main Road, Ullal Circle. Service station number: 9449844625 / 23217838."
+  },
+  {
+   "id": "bescom_blr_om_c2_malleshwaram",
+   "parent_section_id": "bescom_blr_div_malleshwaram",
+   "section_ref": "O&M Unit Malleshwaram, Sub-division C-2",
+   "heading": "Malleshwaram Division",
+   "content": "BESCOM O&M Unit Malleshwaram (Sub-division C-2, Malleshwaram Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: 15th Cross, - 2nd Cross, 11th Cross 15th Cross Malleshwaram, Sirur Park, Sheshadripuram, 16th Cross, 17th Cross, 18th Cross, & 18th Main Malleshwaram, BMTC TTMC, Munishammappa Chaultry, near Gayathri Temple. Service station number: 9449844692."
+  },
+  {
+   "id": "bescom_blr_om_s17_marathahalli",
+   "parent_section_id": "bescom_blr_div_koramangala",
+   "section_ref": "O&M Unit Marathahalli, Sub-division S-17",
+   "heading": "Koramangala Division",
+   "content": "BESCOM O&M Unit Marathahalli (Sub-division S-17, Koramangala Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Yemlur, Kemapapur, HAL L/o, Kariyammana Agrahara, Devara Bisanahali, Mantri Apartment, Marathahlli, Deepa Nursing Home, Vinayak L/o, Manjunath L/o, Kaveri L/o, Dodda Nekkundi. Service station number: 9449844715."
+  },
+  {
+   "id": "bescom_blr_om_n1_marenahalli",
+   "parent_section_id": "bescom_blr_div_rajajinagar",
+   "section_ref": "O&M Unit Marenahalli, Sub-division N-1",
+   "heading": "Rajajinagar Division",
+   "content": "BESCOM O&M Unit Marenahalli (Sub-division N-1, Rajajinagar Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Left Side Magadi Chord Road, Govinda Raj Nagar, Thimmana Halli, NHCS L/o, Bapuji Layout, Vinayaka L/o, Saraswathi Nagar, GKW L/o, CPWD Qtrs, Maruthi L/o, Kalyana Nagar Left Side, KHB Qtrs. Service station number: 9449844702 / 23403842."
+  },
+  {
+   "id": "bescom_blr_om_c6_mathikere",
+   "parent_section_id": "bescom_blr_div_malleshwaram",
+   "section_ref": "O&M Unit Mathikere, Sub-division C-6",
+   "heading": "Malleshwaram Division",
+   "content": "BESCOM O&M Unit Mathikere (Sub-division C-6, Malleshwaram Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: RK Garden, Lotte Gollahalli, MLA L/o, Venkata Chari Nagar, Nethaji, 80 Feet Rd, New BEL Rd, 1st, 2nd, 3rd, 4th, 5th Crs. Service station number: 9449844694."
+  },
+  {
+   "id": "bescom_blr_om_c9_ms_palya",
+   "parent_section_id": "bescom_blr_div_jaalahalli",
+   "section_ref": "O&M Unit MS Palya, Sub-division C-9",
+   "heading": "Jaalahalli Division",
+   "content": "BESCOM O&M Unit MS Palya (Sub-division C-9, Jaalahalli Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Attur L/o, Vira Sagara, Kempanahalli, Dodda Bettahalli, Chikka Bettahalli, Balaji L/o, Srinidhi L/o, S Palya, Vinayaka Nagar, Varadaraj Nagar, Sambhram College, BHEL L/o. Service station number: 8277893939."
+  },
+  {
+   "id": "bescom_blr_om_s7_munnekolala",
+   "parent_section_id": "bescom_blr_div_koramangala",
+   "section_ref": "O&M Unit Munnekolala, Sub-division S-7",
+   "heading": "Koramangala Division",
+   "content": "BESCOM O&M Unit Munnekolala (Sub-division S-7, Koramangala Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Balagere, Gujurpalya, Panathur dinne, Siddapura, Thubarahalli, Lakshmi Layout, Munnekolala, Manjunath L/O, Papareddy L/o, Satyam Street, Minakshi L/o, Saptagiri L/o. Service station number: 9845534197 9449868159."
+  },
+  {
+   "id": "bescom_blr_om_s3_murgesh_palya",
+   "parent_section_id": "bescom_blr_div_koramangala",
+   "section_ref": "O&M Unit Murgesh Palya, Sub-division S-3",
+   "heading": "Koramangala Division",
+   "content": "BESCOM O&M Unit Murgesh Palya (Sub-division S-3, Koramangala Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Murgesh Palya, Right side of Domlur Layout, Right side of HAL, Konena Agrahara, Challaghatta, Nagasandra, ISRO Quatress, Vinayaka nagar, Amarjyothi L/o, Manipal Hospital, Windtunnel Road, SR L/o. Service station number: 9449877177."
+  },
+  {
+   "id": "bescom_blr_om_n8_nagarabhavi",
+   "parent_section_id": "bescom_blr_div_rajajinagar",
+   "section_ref": "O&M Unit Nagarabhavi, Sub-division N-8",
+   "heading": "Rajajinagar Division",
+   "content": "BESCOM O&M Unit Nagarabhavi (Sub-division N-8, Rajajinagar Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Sunkadakatte Industrial Area, Chandana Badavane, Sunkadakatte, Rajivgandinagar, Channappa layout, Heath and Family Layout and part of RHBCS layout, MPM Layout, RHBCS Ist and 2nd Stage, Hanumanthanagar, Kebbehalla, Vinayaka Layout at Nagarbhavi 2nd Stage, Nagarbhavi Village. Service station number: 9449869427 / 23211294 / 9449870147."
+  },
+  {
+   "id": "bescom_blr_om_w5_nagaratpet",
+   "parent_section_id": "bescom_blr_div_vidhanasoudha",
+   "section_ref": "O&M Unit Nagaratpet, Sub-division W-5",
+   "heading": "Vidhanasoudha Division",
+   "content": "BESCOM O&M Unit Nagaratpet (Sub-division W-5, Vidhanasoudha Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Narasimha Raj Road(NR Road), SJP Road, Sardar Pathrappa Road(SP Road), OTC Road, Old Kashi Road, Kumbar Pet, Dasappa Hospital, Oshman Khan Road, Canara Bank, LIC Head qtrs, Chowdeshwari Temple Street, Jammu Masjid Street. Service station number: 8277892525 / 26705648 22267669."
+  },
+  {
+   "id": "bescom_blr_om_n7_nandini_layout",
+   "parent_section_id": "bescom_blr_div_peenya",
+   "section_ref": "O&M Unit Nandini Layout, Sub-division N-7",
+   "heading": "Peenya Division",
+   "content": "BESCOM O&M Unit Nandini Layout (Sub-division N-7, Peenya Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Yeshwanth Pura Industrial Area (Left Side), Nandini Layout, Jaibharathi Indl Estate, RMC Yard, Kanteerava Nagar, Shankar Nagar, Kaval, Srikanteshwara Nagar, Lakshmi-Devi Nagar, Dollars scheme layout, Jai maruthi nagar, Vijayananda nagar. Service station number: 9449844803."
+  },
+  {
+   "id": "bescom_blr_om_w6_nayandahalli",
+   "parent_section_id": "bescom_blr_div_rajarajeshwarinagar",
+   "section_ref": "O&M Unit Nayandahalli, Sub-division W-6",
+   "heading": "Rajarajeshwarinagar Division",
+   "content": "BESCOM O&M Unit Nayandahalli (Sub-division W-6, Rajarajeshwarinagar Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: BHEL Mysore Road, MCI Estate-Muthachari Industrial area, Forest layout, AZIZ Sait industrial EstateASI Estate, halli, Gangondanahally, PPI area, Estate, Deepanjalinagara, Leo Metal Pantharapalya, Mysore Road, The Club. Service station number: 9449870855 / 22719831."
+  },
+  {
+   "id": "bescom_blr_om_w6_new_timber_yard_layout",
+   "parent_section_id": "bescom_blr_div_rajarajeshwarinagar",
+   "section_ref": "O&M Unit NEW Timber Yard Layout, Sub-division W-6",
+   "heading": "Rajarajeshwarinagar Division",
+   "content": "BESCOM O&M Unit NEW Timber Yard Layout (Sub-division W-6, Rajarajeshwarinagar Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Lesft Side Mysore Road up to Satillite Bus Stand, New Timber Yard Layout, Ashwathakatte Road, Bhaktha Markendaya Road, BMK L/o, Vital Nagar, Raghavendra Colony, Valmiki Nagar, Kasturabha Nagar, Narasimha Colony, Nanjamba Agrahar. Service station number: 9449870993 / 26750995."
+  },
+  {
+   "id": "bescom_blr_om_c1_okliputram",
+   "parent_section_id": "bescom_blr_div_malleshwaram",
+   "section_ref": "O&M Unit Okliputram, Sub-division C-1",
+   "heading": "Malleshwaram Division",
+   "content": "BESCOM O&M Unit Okliputram (Sub-division C-1, Malleshwaram Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Hanumantha Pura, Nagendra Garden, Swthanthra Palya, Arundathi Nagar, Dayananda Nagar, Ramachandra Pura, Sri Ram Pura 5th Main, 7th Main, Kalappa Blk, Sai Baba Nagar, OkaliPuram, HAL Bus Stop. Service station number: 9449844691."
+  },
+  {
+   "id": "bescom_blr_om_s9_padmanabha_nagar",
+   "parent_section_id": "bescom_blr_div_jayanagar",
+   "section_ref": "O&M Unit Padmanabha Nagar, Sub-division S-9",
+   "heading": "Jayanagar Division",
+   "content": "BESCOM O&M Unit Padmanabha Nagar (Sub-division S-9, Jayanagar Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Padmanabha Nagar, Rajeev Nagar, Chennamman Kere Acchukattu, CT Bed, Part Of Chennammanakere Tank, Kadirenahalli, Hanumagiri L/o, RK Layout, Banagiri Nagar, Yellappa Garden, Devegowda Petrol Bunk. Service station number: 9902936435."
+  },
+  {
+   "id": "bescom_blr_om_e10_pai_layout",
+   "parent_section_id": "bescom_blr_div_indiranagar",
+   "section_ref": "O&M Unit PAI Layout, Sub-division E-10",
+   "heading": "Indiranagar Division",
+   "content": "BESCOM O&M Unit PAI Layout (Sub-division E-10, Indiranagar Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Narayanpura, Uday nagar, Pai l/o, Akash Nagar, PWD Rd, Ankappa Reddy l/o, Kondappa Reddy l/o. Service station number: 9449844797 / 28515359 25455035."
+  },
+  {
+   "id": "bescom_blr_om_c2_palace_guttahalli",
+   "parent_section_id": "bescom_blr_div_malleshwaram",
+   "section_ref": "O&M Unit Palace Guttahalli, Sub-division C-2",
+   "heading": "Malleshwaram Division",
+   "content": "BESCOM O&M Unit Palace Guttahalli (Sub-division C-2, Malleshwaram Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Extenstion, SP EXTN, HEEBBAL, VINAYAKA CIRCLE PG HALLY, 'C', Palace Guttahalli, Bellary road, BDA Kumara Park, Ramaiah Layout, Guttahalli, Jabber Block. Service station number: 9449844692."
+  },
+  {
+   "id": "bescom_blr_om_s7_panathur",
+   "parent_section_id": "bescom_blr_div_koramangala",
+   "section_ref": "O&M Unit Panathur, Sub-division S-7",
+   "heading": "Koramangala Division",
+   "content": "BESCOM O&M Unit Panathur (Sub-division S-7, Koramangala Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Panathur, Goganahalli, SGR Dental College Road, Aswath Nagar, Pragathi L/o, Rambo L/o, Part Kadubisanahalli, Part Of Devarabisanahalli, Hemanth Nagar, Abdul Kalam Nagar, Ayyappa Layout, Sesna Road. Service station number: 9449868149."
+  },
+  {
+   "id": "bescom_blr_om_s12_panduranga_nagar",
+   "parent_section_id": "bescom_blr_div_hsr",
+   "section_ref": "O&M Unit Panduranga Nagar, Sub-division S-12",
+   "heading": "HSR Division",
+   "content": "BESCOM O&M Unit Panduranga Nagar (Sub-division S-12, HSR Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Panduranga Nagar, Arekere Mico l/o, Kalena Agrahara, Weaver's colony, Jambu Savari Dinne, Pillaganahalli, Gourava nagar, Shreyas colony, Kothnur Village, Gottigere, Krishna nagar, Nayak L/o. Service station number: 9449810247."
+  },
+  {
+   "id": "bescom_blr_om_n8_papareddypalya",
+   "parent_section_id": "bescom_blr_div_rajajinagar",
+   "section_ref": "O&M Unit Papareddypalya, Sub-division N-8",
+   "heading": "Rajajinagar Division",
+   "content": "BESCOM O&M Unit Papareddypalya (Sub-division N-8, Rajajinagar Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Srigandha Kavalu (SG Kavalu), Annapoorneshwarinagar, D Group Layout, Magadi Road Left Side, Health L/o, HHSE L/o, Benchakallu Palya, Hanumanth Ngar, Hanumantarayan Plya, Kebbehalla, Papareddy Palya Village, KK Layout. Service station number: 9449870164."
+  },
+  {
+   "id": "bescom_blr_om_n10_pattegarpalya",
+   "parent_section_id": "bescom_blr_div_rajajinagar",
+   "section_ref": "O&M Unit Pattegarpalya, Sub-division N-10",
+   "heading": "Rajajinagar Division",
+   "content": "BESCOM O&M Unit Pattegarpalya (Sub-division N-10, Rajajinagar Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Kaveripura, Pattagarepalya, SVG Nagar, Amarjyothi Nagar, Pete Channappa Industrial Area, Ranganathapura, Sunnadagodu Road, Selvam Industrial Estate, Syndicate Bank Colony, Panchasheela Nagar (PS Nagar), HVR Layout, Aladamara. Service station number: 9449870041 / 23488675."
+  },
+  {
+   "id": "bescom_blr_om_n5_peenya",
+   "parent_section_id": "bescom_blr_div_peenya",
+   "section_ref": "O&M Unit Peenya, Sub-division N-5",
+   "heading": "Peenya Division",
+   "content": "BESCOM O&M Unit Peenya (Sub-division N-5, Peenya Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Peenya Village, Peenya 1st Stage, 1st Block, 4th Block, Siddarth Nagar, Metro Quarters, Ayyappa Nagar, Shabari Nagar, Udupa Garden, Gruhalakshmi Apartment, Platinum City, ISRO Quarters. Service station number: 9449844708."
+  },
+  {
+   "id": "bescom_blr_om_s18_poorna_pragna_layout",
+   "parent_section_id": "bescom_blr_div_jayanagar",
+   "section_ref": "O&M Unit Poorna Pragna Layout, Sub-division S-18",
+   "heading": "Jayanagar Division",
+   "content": "BESCOM O&M Unit Poorna Pragna Layout (Sub-division S-18, Jayanagar Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Gubbalala, Poorna Pragna Layout (PP L/o), Uttarahalli, BDA 5th Stage, 6th Stage, Thurahalli Village, Karishma Hills & Farms, Vaddara Palya. Service station number: 9449867538."
+  },
+  {
+   "id": "bescom_blr_om_c1_prakash_nagar",
+   "parent_section_id": "bescom_blr_div_malleshwaram",
+   "section_ref": "O&M Unit Prakash Nagar, Sub-division C-1",
+   "heading": "Malleshwaram Division",
+   "content": "BESCOM O&M Unit Prakash Nagar (Sub-division C-1, Malleshwaram Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Prakash Nagar, Rajaji Nagar 4th 'N'Block, Rama Chandra Pura, Pura 14th Crs, part of Rajaji Nagar 2nd Stage, Rajaji Nagar 'D'Block, part of Dayananda Nagar, Bramha Pura, part of Mariyappana Palya, Muddappa Garden, Robert'son Block. Service station number: 9449864487."
+  },
+  {
+   "id": "bescom_blr_om_s6_puttenahalli",
+   "parent_section_id": "bescom_blr_div_jayanagar",
+   "section_ref": "O&M Unit Puttenahalli, Sub-division S-6",
+   "heading": "Jayanagar Division",
+   "content": "BESCOM O&M Unit Puttenahalli (Sub-division S-6, Jayanagar Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Puttenahalli, JP Nagar 7th Phase, Bank of Baroda Colony, Nataraj L/o, Guru Raghavendra L/o, Jaraganahalli, Chunchaghatta Main Road, Sharada Nagar, Eshwari L/o, Asta Lakshmi L/o, Annaiah Reddy Layout, Munisanjeevappa L/o. Service station number: 8277892503."
+  },
+  {
+   "id": "bescom_blr_om_c1_rajajinagar_2nd_stage",
+   "parent_section_id": "bescom_blr_div_malleshwaram",
+   "section_ref": "O&M Unit Rajajinagar 2ND Stage, Sub-division C-1",
+   "heading": "Malleshwaram Division",
+   "content": "BESCOM O&M Unit Rajajinagar 2ND Stage (Sub-division C-1, Malleshwaram Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Rajaji Nagar 'D', 'E' Blk, Mariyappana Palya, 'C' Block, Gayathri Nagar, Rajaji Nagar 'E' Blk, Milk Colony, Subramanya Nagar, 'A' Blk, 'C' Blk. Service station number: 9449844691."
+  },
+  {
+   "id": "bescom_blr_om_n1_rajajinagar_3rd_block",
+   "parent_section_id": "bescom_blr_div_rajajinagar",
+   "section_ref": "O&M Unit Rajajinagar 3RD Block, Sub-division N-1",
+   "heading": "Rajajinagar Division",
+   "content": "BESCOM O&M Unit Rajajinagar 3RD Block (Sub-division N-1, Rajajinagar Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Part of Rajaji Nagar 5th Blk, Jedarahalli, Deenathyanthi, Part of SSI Area, Part of Rajaji Nagar 6th Blk, Chamundi Nagar (Slum), Part of Rajaji Nagar 3rd Blk, 4th Blk, 5th Blk, Ram Kumar Mill's, Rajaji Nagar 3rd. Service station number: 9449844700 / 23409927."
+  },
+  {
+   "id": "bescom_blr_om_n1_rajajinagar_6th_block",
+   "parent_section_id": "bescom_blr_div_rajajinagar",
+   "section_ref": "O&M Unit Rajajinagar 6TH Block, Sub-division N-1",
+   "heading": "Rajajinagar Division",
+   "content": "BESCOM O&M Unit Rajajinagar 6TH Block (Sub-division N-1, Rajajinagar Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Rajaji Nagar Indl Area Complete, Part of Rajaji Nagar 6th Blk, 5th Blk, Jedarahalli, Magadi Road, Vidyaranya Nagar, Part of Cholar Palya, Part of Prasanna and Pramodh Theatre, Part of Rajaji Nagar 6th Block, ITBT Complex, Rajaji Nagar Indl Area. Service station number: 9449844700 / 23409927."
+  },
+  {
+   "id": "bescom_blr_om_n1_rajajinagar_2nd_block",
+   "parent_section_id": "bescom_blr_div_rajajinagar",
+   "section_ref": "O&M Unit Rajajinagar 2ND Block, Sub-division N-1",
+   "heading": "Rajajinagar Division",
+   "content": "BESCOM O&M Unit Rajajinagar 2ND Block (Sub-division N-1, Rajajinagar Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Rajaji nagar 1st R and N block, Rajaji Nagar part of 2nd Blk and Part of 1st K blk, Kethamaranahalli, Rajaji Nagar part of 1st n Blk, Big Bazer, Rajaji Nagar part of 2nd Blk, Jooganahalli, KPTCL Colony, P&T Colony, Telephone Exchange, KLE Clg, MES Clg. Service station number: 9449844700 / 23424215."
+  },
+  {
+   "id": "bescom_blr_om_c7_rajanakunte",
+   "parent_section_id": "bescom_blr_div_hebbala",
+   "section_ref": "O&M Unit Rajanakunte, Sub-division C-7",
+   "heading": "Hebbala Division",
+   "content": "BESCOM O&M Unit Rajanakunte (Sub-division C-7, Hebbala Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Rajanakunte, KMF, Wriglay's Factory, Bull Breading Farm, Byatha, Ganteganahalli, Lingarajpura. Service station number: 9449864909."
+  },
+  {
+   "id": "bescom_blr_om_w7_rajarajeshwari_nagar",
+   "parent_section_id": "bescom_blr_div_rajarajeshwarinagar",
+   "section_ref": "O&M Unit Rajarajeshwari Nagar, Sub-division W-7",
+   "heading": "Rajarajeshwarinagar Division",
+   "content": "BESCOM O&M Unit Rajarajeshwari Nagar (Sub-division W-7, Rajarajeshwarinagar Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Raja Rajeshwari Nagar, RV College, BEML Layout, Sachidananda Nagar, Ali Gowdanahalli, Kenchenahalli, Ideal Homes 1st & 2nd phase, BEML 3rd, 4th, 5th stage & 1st, 2nd phase, Gattigere. Service station number: 9449844806 / 28600330."
+  },
+  {
+   "id": "bescom_blr_om_e11_ramamurthy_nagar",
+   "parent_section_id": "bescom_blr_div_indiranagar",
+   "section_ref": "O&M Unit Ramamurthy Nagar, Sub-division E-11",
+   "heading": "Indiranagar Division",
+   "content": "BESCOM O&M Unit Ramamurthy Nagar (Sub-division E-11, Indiranagar Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Ramamurthy nagar, Dasappa layout, Yearan palya, Gurumurthy reddy Layout, part of east NGEF, Rama murthy nagar police station, Hoysala nagar, NRI layout, Kalkere main road, Akshaya nagar, Thambu chetty palaya Main Rd, Shanthi layout. Service station number: 9449874263."
+  },
+  {
+   "id": "bescom_blr_om_k1_ramohalli",
+   "parent_section_id": "bescom_blr_div_kengeri",
+   "section_ref": "O&M Unit Ramohalli, Sub-division K-1",
+   "heading": "Kengeri Division",
+   "content": "BESCOM O&M Unit Ramohalli (Sub-division K-1, Kengeri Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Geru Palya 1st Stg, 2nd Stg, Vinayak Nagar, Beemanakuppe, Ramohalli, Virat Nagar, Ramohalli Colony, Maligondanahalli, Maragondanahalli, Krishna Sagar, Benglorayya circle, Hosa Byrohalli. Service station number: 9449870438 / 28438833."
+  },
+  {
+   "id": "bescom_blr_om_n1_rpc_layout",
+   "parent_section_id": "bescom_blr_div_rajajinagar",
+   "section_ref": "O&M Unit RPC Layout, Sub-division N-1",
+   "heading": "Rajajinagar Division",
+   "content": "BESCOM O&M Unit RPC Layout (Sub-division N-1, Rajajinagar Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: 1st Block to 11th Block upto Vijaya Nagar, Maruthi Bande, RPC Layout, Hampi Nagar, Manuvana, Remco L/o. Service station number: 9449844702 / 23357250."
+  },
+  {
+   "id": "bescom_blr_om_k4_rr_layout",
+   "parent_section_id": "bescom_blr_div_kengeri",
+   "section_ref": "O&M Unit RR Layout, Sub-division K-4",
+   "heading": "Kengeri Division",
+   "content": "BESCOM O&M Unit RR Layout (Sub-division K-4, Kengeri Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: RR Layout, Nagadevanahalli, Jagajyothi L/O, Vishveshwaraiah 1st blk, 2nd blk, 3rd blk, 4th blk, Gnana Bharathi 1st blk, Mariyappanapalya, Bhuvaneshwari Nagar, Bhovi Colony, Janatha Colony. Service station number: 9449866727 / 28486868."
+  },
+  {
+   "id": "bescom_blr_om_e8_rs_palya",
+   "parent_section_id": "bescom_blr_div_shivajinagar",
+   "section_ref": "O&M Unit RS Palya, Sub-division E-8",
+   "heading": "Shivajinagar Division",
+   "content": "BESCOM O&M Unit RS Palya (Sub-division E-8, Shivajinagar Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Kalyan Nagar, Kullappa circle, Akkayamma l/o, Chinnappa l/o, Kammanhalli, Kammanhalli main Road, RS Palya, Subbaiyan palya, Indian oil Junction, ITC Road, Dr Rajkumar Rd, Part of Dodda Bansawadi. Service station number: 9449869348 / 25423338."
+  },
+  {
+   "id": "bescom_blr_om_w4_rt_street",
+   "parent_section_id": "bescom_blr_div_vidhanasoudha",
+   "section_ref": "O&M Unit RT Street, Sub-division W-4",
+   "heading": "Vidhanasoudha Division",
+   "content": "BESCOM O&M Unit RT Street (Sub-division W-4, Vidhanasoudha Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: AnchePet, RT Street, Lane, Part of D, Gundappan Street, KG Road (Mysore Bank to Maharaj Complex), Bandi Mutt, BBT Street, BT Street, SV Lane, ES Lane, VS Lane. Service station number: 9449872318 / 22257010."
+  },
+  {
+   "id": "bescom_blr_om_c8_sahakar_nagar",
+   "parent_section_id": "bescom_blr_div_hebbala",
+   "section_ref": "O&M Unit Sahakar Nagar, Sub-division C-8",
+   "heading": "Hebbala Division",
+   "content": "BESCOM O&M Unit Sahakar Nagar (Sub-division C-8, Hebbala Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Sahakar Nagar A Blk, Sahakar Nagar, E Blk, G Blk, F Blk, Sahakar Nagar Main Rd, Byatarayana Pura, BB Rd, Maruthi Farm House, (B)Swathi Hotel, Byatarayanpura, Talakaveeri l/o. Service station number: 9449844623."
+  },
+  {
+   "id": "bescom_blr_om_s2_sampangiramanagar",
+   "parent_section_id": "bescom_blr_div_jayanagar",
+   "section_ref": "O&M Unit Sampangiramanagar, Sub-division S-2",
+   "heading": "Jayanagar Division",
+   "content": "BESCOM O&M Unit Sampangiramanagar (Sub-division S-2, Jayanagar Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Left Side of J, Road, Pallavi Theater, Subbaiah Circle, Mission Road, Unity Building, LalBhag Right Side Road, Nagar, Mavalli Circle, 7SGN L/o, Dodda Mavalli, SGN Hotel. Service station number: 9449866128."
+  },
+  {
+   "id": "bescom_blr_om_c4_sanjay_nagar",
+   "parent_section_id": "bescom_blr_div_hebbala",
+   "section_ref": "O&M Unit Sanjay Nagar, Sub-division C-4",
+   "heading": "Hebbala Division",
+   "content": "BESCOM O&M Unit Sanjay Nagar (Sub-division C-4, Hebbala Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Ashwath nagar, dollars colony, KEB layout, Sanjaynagar, AECS layout, Amarjyothi layout, Hoysala apartment, Foodworld Sanjaynagar etc, Bhoopsandra, Central excise layout, 60' road, etc. Service station number: 9742055401."
+  },
+  {
+   "id": "bescom_blr_om_s6_sarakki",
+   "parent_section_id": "bescom_blr_div_jayanagar",
+   "section_ref": "O&M Unit Sarakki, Sub-division S-6",
+   "heading": "Jayanagar Division",
+   "content": "BESCOM O&M Unit Sarakki (Sub-division S-6, Jayanagar Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: JP Nagar 1st Phase, JP Nagar 6th Phase, Part of Shakambari Nagar, CR Layout, Sharada Nagar, Part of RBI Layout, KR Layout, Koday's Glass Factory, Rose Garden, Sarakki, Sarakki Signal. Service station number: 9449844719."
+  },
+  {
+   "id": "bescom_blr_om_s16_sg_palya",
+   "parent_section_id": "bescom_blr_div_koramangala",
+   "section_ref": "O&M Unit SG Palya, Sub-division S-16",
+   "heading": "Koramangala Division",
+   "content": "BESCOM O&M Unit SG Palya (Sub-division S-16, Koramangala Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Suddagunte Palya (SG Playa), Tavarekere Main Road Left Side, 8th Main, 8th B Main, 16th Main BTM 1st Stage Upto Gangotri Circle Bakery, Krishnamurthy L/o, Madduramma Temple, Maruthi Layout, Old Gurappana Palya, New Gurappana Palya, Bismilla Nagar, Bhavani Nagar. Service station number: 9480811280."
+  },
+  {
+   "id": "bescom_blr_om_w2_shankarpuram",
+   "parent_section_id": "bescom_blr_div_rajarajeshwarinagar",
+   "section_ref": "O&M Unit Shankarpuram, Sub-division W-2",
+   "heading": "Rajarajeshwarinagar Division",
+   "content": "BESCOM O&M Unit Shankarpuram (Sub-division W-2, Rajarajeshwarinagar Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Vishweshwraiah Puram (VV Puram), Kempegowda Nagar (KG Nagar), Part of Bull Temple Road, Ranga Rao Road, Left Side R, V Road, Parvathipuram, Gavipuram Guttahalli, Sameerapuram, Lalbhag West Gate, Kaveri Petrol Bunk, Sajjan Rao Circle. Service station number: 9449844734 / 26674378."
+  },
+  {
+   "id": "bescom_blr_om_s2_shantinagar",
+   "parent_section_id": "bescom_blr_div_jayanagar",
+   "section_ref": "O&M Unit Shantinagar, Sub-division S-2",
+   "heading": "Jayanagar Division",
+   "content": "BESCOM O&M Unit Shantinagar (Sub-division S-2, Jayanagar Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Parts of Adugodi, Nanjappa l/o, Richmond Circle, Richmond Road, Richmond Town, Sholay Circle, DIG Qtrs, Wellington Street, Long Ford Garden, Long Ford Road, Long Ford Town, Baldwin High School. Service station number: 9449844713."
+  },
+  {
+   "id": "bescom_blr_om_c2_sheshadripuram",
+   "parent_section_id": "bescom_blr_div_malleshwaram",
+   "section_ref": "O&M Unit Sheshadripuram, Sub-division C-2",
+   "heading": "Malleshwaram Division",
+   "content": "BESCOM O&M Unit Sheshadripuram (Sub-division C-2, Malleshwaram Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Krishna Flour MilL, Sheshadripuram, Sri Puram, Ganesha Block, Shivananda Park, Vinayaka Circle, Kumara Park east, Sirur Park, Sheshadriuram. Service station number: 9449864669."
+  },
+  {
+   "id": "bescom_blr_om_n5_shettihalli",
+   "parent_section_id": "bescom_blr_div_peenya",
+   "section_ref": "O&M Unit Shettihalli, Sub-division N-5",
+   "heading": "Peenya Division",
+   "content": "BESCOM O&M Unit Shettihalli (Sub-division N-5, Peenya Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Shettihalli, Mallasandra, Chiikkasandra, AGBG L/o, Ravinra Nagar, BHEL Mini Colony, Pipeline Road, Lake View Defence Colony, Kuvempu College, Janapriya Heights, Sapthgiri Engg College, Anubhava Club. Service station number: 9449844708."
+  },
+  {
+   "id": "bescom_blr_om_s13_singasandra",
+   "parent_section_id": "bescom_blr_div_hsr",
+   "section_ref": "O&M Unit Singasandra, Sub-division S-13",
+   "heading": "HSR Division",
+   "content": "BESCOM O&M Unit Singasandra (Sub-division S-13, HSR Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Singasandra, AECS Layout 'A' Block, Kudlu Village, Green Garden Layout, Parappana Agrahara, Central Jail, BTR garden Surrounding Areas ( Naganathapura. Service station number: 8277892512."
+  },
+  {
+   "id": "bescom_blr_om_n9_soladevanahalli",
+   "parent_section_id": "bescom_blr_div_jaalahalli",
+   "section_ref": "O&M Unit Soladevanahalli, Sub-division N-9",
+   "heading": "Jaalahalli Division",
+   "content": "BESCOM O&M Unit Soladevanahalli (Sub-division N-9, Jaalahalli Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Acharya College Road, Ganapathi Nagara, Acyuth Nagara, Soladevana Halli, Krishna Clg, Vishweshwaraiah Layout, Vinayaka Nagara, Shanthi Nagara, Sasuveghatta, SBM Layout, Vivekanda Nagara, Chikkabanavara Village. Service station number: 9449844666."
+  },
+  {
+   "id": "bescom_blr_om_e3_someshwara",
+   "parent_section_id": "bescom_blr_div_indiranagar",
+   "section_ref": "O&M Unit Someshwara, Sub-division E-3",
+   "heading": "Indiranagar Division",
+   "content": "BESCOM O&M Unit Someshwara (Sub-division E-3, Indiranagar Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Ing vysya Bank, Road, Barton centre, church street, kasturba road brigade road, Residency road, Prime rose road, Halasur Road, Dickenson road, road, Garuda mall, Trinity circle. Service station number: 9449844724 / 25595247."
+  },
+  {
+   "id": "bescom_blr_om_w3_sourastrapet",
+   "parent_section_id": "bescom_blr_div_vidhanasoudha",
+   "section_ref": "O&M Unit Sourastrapet, Sub-division W-3",
+   "heading": "Vidhanasoudha Division",
+   "content": "BESCOM O&M Unit Sourastrapet (Sub-division W-3, Vidhanasoudha Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Sourastra Pet, Left side Akki Pet, Cotton Pet, Good Shed Road, Anjanappa Garden, Bhakshi Garden, Velu Murugappa Garden, Old Pension Mohalla, Jolly Mohalla, Cheluvadi Palya, Binny Mill Road, Police Qtrs. Service station number: 9449861783 / 26708361."
+  },
+  {
+   "id": "bescom_blr_om_n6_sunkadakatte",
+   "parent_section_id": "bescom_blr_div_rajajinagar",
+   "section_ref": "O&M Unit Sunkadakatte, Sub-division N-6",
+   "heading": "Rajajinagar Division",
+   "content": "BESCOM O&M Unit Sunkadakatte (Sub-division N-6, Rajajinagar Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Sunkadakatte, Hoysalanagar pipe line road, magadi main road sunkadakattte, Nagarahole, sanjeevininagr 1st and 2nd stage, Janapriya apartment, Hoysalanagar, solapuradamma badavane, Veerabasweshwar nagar, Nadkerappa ind estate, Byraweshwara. Service station number: 9449868856 / 23582210."
+  },
+  {
+   "id": "bescom_blr_om_n5_t_dasarahalli",
+   "parent_section_id": "bescom_blr_div_peenya",
+   "section_ref": "O&M Unit T Dasarahalli, Sub-division N-5",
+   "heading": "Peenya Division",
+   "content": "BESCOM O&M Unit T Dasarahalli (Sub-division N-5, Peenya Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Dasarahalli, Maheshwaramma Temple, Maheshwari Nagar, Ramesh Road, Pipe Line Road, Bhuvaneshwari Nagar, Mary School, Shanimahathma Temple, Grape Garden, Selection Corner, Vijaya Bharathi School. Service station number: 9449844708."
+  },
+  {
+   "id": "bescom_blr_om_s12_talaghattapura",
+   "parent_section_id": "bescom_blr_div_hsr",
+   "section_ref": "O&M Unit Talaghattapura, Sub-division S-12",
+   "heading": "HSR Division",
+   "content": "BESCOM O&M Unit Talaghattapura (Sub-division S-12, HSR Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Amruth Nagar, Gollahalli, Talaghattapura, Anjanapura, Vally School, Thippsandra, Ganigar Palya, BDA L/o Up to JP Nagar 8th Phase, 9th Phase Up to 11th Blk, Avalahalli, Nandi Garden, Royal Park L/o. Service station number: 9449844813."
+  },
+  {
+   "id": "bescom_blr_om_e2_tasker_town",
+   "parent_section_id": "bescom_blr_div_shivajinagar",
+   "section_ref": "O&M Unit Tasker Town, Sub-division E-2",
+   "heading": "Shivajinagar Division",
+   "content": "BESCOM O&M Unit Tasker Town (Sub-division E-2, Shivajinagar Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Tasker Town, Commercial Street, Shivaji Nagar, Part of Cunningham Road, Dispencry Road, Cubbon Road, OPH Road, Bowring Hospital, Russel Market, Part of Meenkashi Koil Street, Narayan Pillay Street, Part of St'Jhons Rod. Service station number: 9449874900 / 25320818."
+  },
+  {
+   "id": "bescom_blr_om_e7_tc_palya",
+   "parent_section_id": "bescom_blr_div_white_field",
+   "section_ref": "O&M Unit TC Palya, Sub-division E-7",
+   "heading": "White Field Division",
+   "content": "BESCOM O&M Unit TC Palya (Sub-division E-7, White Field Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Vinayak L/o, TC Palya Signal Right Side, RMS Colony, Old RTO Office, New RTO Office, Ashram Road, Medahalli Extension, Doddabasavanapura, Sigehalli, Mallappa L/o, Priyank Nagar, Kurudu Sonnehalli Main Road. Service station number: 9449874253."
+  },
+  {
+   "id": "bescom_blr_om_e9_thanisandra",
+   "parent_section_id": "bescom_blr_div_shivajinagar",
+   "section_ref": "O&M Unit Thanisandra, Sub-division E-9",
+   "heading": "Shivajinagar Division",
+   "content": "BESCOM O&M Unit Thanisandra (Sub-division E-9, Shivajinagar Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: HBR Layout 4th Block, HBR Layout 5th Block, Prakruthi nagar, Right Side Sarayi palya, Thanisandra, Ashwath Nagar, Telecom l/o, Vidya sagar, Nagawara Right side Rama Krishna Hegade Nagar, K Narayanpura, Nagenahalli, Mallahalli. Service station number: 9449844834."
+  },
+  {
+   "id": "bescom_blr_om_w8_thyagaraj_nagar",
+   "parent_section_id": "bescom_blr_div_rajarajeshwarinagar",
+   "section_ref": "O&M Unit Thyagaraj Nagar, Sub-division W-8",
+   "heading": "Rajarajeshwarinagar Division",
+   "content": "BESCOM O&M Unit Thyagaraj Nagar (Sub-division W-8, Rajarajeshwarinagar Division, Bengaluru West Circle, BMAZ (South) zone) serves these areas: Colony, Thyagaraj Nagar, Model House Street, Vidya Peeta, Vidhya Peeta Circle, (Part Of Area/ Boarder of S9)Ashok Nagar, Bhovi Colony, Tata Silk Farm, Shastri Nagar, Chennamma Tank, KR Rd West, Part of 50 rd Left side BSK to NR Colony. Service station number: 26674383."
+  },
+  {
+   "id": "bescom_blr_om_e3_ulsoor",
+   "parent_section_id": "bescom_blr_div_indiranagar",
+   "section_ref": "O&M Unit Ulsoor, Sub-division E-3",
+   "heading": "Indiranagar Division",
+   "content": "BESCOM O&M Unit Ulsoor (Sub-division E-3, Indiranagar Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Richmond road, Road, Halasur Gowthampura, Lakshmipuram, Mutt road, Saraswathipuram Linganpalya, Jogupalya main road, udani layout, Jogupalya artillary road, cambridge layout, car street, Bazaar street. Service station number: 9449874687 / 25513878."
+  },
+  {
+   "id": "bescom_blr_om_e4_varthur",
+   "parent_section_id": "bescom_blr_div_white_field",
+   "section_ref": "O&M Unit Varthur, Sub-division E-4",
+   "heading": "White Field Division",
+   "content": "BESCOM O&M Unit Varthur (Sub-division E-4, White Field Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Varthur, Sorahunase, Madhura Nagar, Valepura, Gunjur, Hosahalli, Kachamaranahalli, hagdur. Service station number: 9449874317 8050738365."
+  },
+  {
+   "id": "bescom_blr_om_w4_vasanth_nagar",
+   "parent_section_id": "bescom_blr_div_vidhanasoudha",
+   "section_ref": "O&M Unit Vasanth Nagar, Sub-division W-4",
+   "heading": "Vidhanasoudha Division",
+   "content": "BESCOM O&M Unit Vasanth Nagar (Sub-division W-4, Vidhanasoudha Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Ananda Rao Circle, Sheshadri Road, Maharani's College, Venkatappa Gallary, Windson Maner, CTO, Raj Bhavan, KGID, High Court, AGS, Vidhan Soudha, Multi Store Bldg. Service station number: 9449844737 / 22263078."
+  },
+  {
+   "id": "bescom_blr_om_s5_vasanthapura",
+   "parent_section_id": "bescom_blr_div_jayanagar",
+   "section_ref": "O&M Unit Vasanthapura, Sub-division S-5",
+   "heading": "Jayanagar Division",
+   "content": "BESCOM O&M Unit Vasanthapura (Sub-division S-5, Jayanagar Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Vasanthapura, VV Nagar, VV L/o, Desai Garden, Sharada Nagar, Kuvempu Nagar, Raghuvanahalli, Part of Doddakallasandra, Gubbalal, Bhuvaneshwari Nagar. Service station number: 8277892502."
+  },
+  {
+   "id": "bescom_blr_om_c2_vayalikaval",
+   "parent_section_id": "bescom_blr_div_malleshwaram",
+   "section_ref": "O&M Unit Vayalikaval, Sub-division C-2",
+   "heading": "Malleshwaram Division",
+   "content": "BESCOM O&M Unit Vayalikaval (Sub-division C-2, Malleshwaram Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Sadashivanagar, Ranganatha pura, Vyalikaval Lower palace orchard, Sankey road, 11th Cross15th Cross Malleshwaram, 12th Cross K, PURAM, RMV, Ramaiah hospital & college, 13th and 15th cross of Malleshwaram, RAJMAHAL VILLAS, BELLARY ROAD."
+  },
+  {
+   "id": "bescom_blr_om_e1_venkateshpura",
+   "parent_section_id": "bescom_blr_div_shivajinagar",
+   "section_ref": "O&M Unit Venkateshpura, Sub-division E-1",
+   "heading": "Shivajinagar Division",
+   "content": "BESCOM O&M Unit Venkateshpura (Sub-division E-1, Shivajinagar Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Frazer Town, Road, St'Jhons Road, Church Road, Cox Town, Charls Cambel Road, Rama Krishna Road, Part of Miller's Road, Wheeler Road, Hain's Road, Colt's Road, Sundar Murthy Road. Service station number: 9449873979 / 25484239 22863423."
+  },
+  {
+   "id": "bescom_blr_om_c9_vidyaranyapura",
+   "parent_section_id": "bescom_blr_div_jaalahalli",
+   "section_ref": "O&M Unit Vidyaranyapura, Sub-division C-9",
+   "heading": "Jaalahalli Division",
+   "content": "BESCOM O&M Unit Vidyaranyapura (Sub-division C-9, Jaalahalli Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Vidyaranyapura, AMH L/o, Defence l/o, BEL L/o 1st Blk, to 6th Blk, HMT L/o 1st Blk to 7th Blk, Durga Parameshwari l/o, Part Of MS Palya, Vinayak Nagar, Singapura Paradise, Vaishnavi L/o, Srinidhi L/o. Service station number: 9449844624."
+  },
+  {
+   "id": "bescom_blr_om_s19_vijay_bank_layout",
+   "parent_section_id": "bescom_blr_div_hsr",
+   "section_ref": "O&M Unit Vijay Bank Layout, Sub-division S-19",
+   "heading": "HSR Division",
+   "content": "BESCOM O&M Unit Vijay Bank Layout (Sub-division S-19, HSR Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Hulimavu, Nyanappanahalli, Vijay Bank L/o, Arekere, Shanthinikethana, ING Vyshya Bank Colony, HSBC, Sarvabhouma Nagar, Samrat L/o, BTS Layout, Part Of NS Palya, Royal Sheltar's. Service station number: 9449868509."
+  },
+  {
+   "id": "bescom_blr_om_c9_virupakshapura",
+   "parent_section_id": "bescom_blr_div_jaalahalli",
+   "section_ref": "O&M Unit Virupakshapura, Sub-division C-9",
+   "heading": "Jaalahalli Division",
+   "content": "BESCOM O&M Unit Virupakshapura (Sub-division C-9, Jaalahalli Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Canara Bank L/o, MV L/o, Thindlu, APC L/o, Sapthagiri L/o, Venkataswamappa L/o, Gnaneshwari l/o, Danalakshmi L/o, Siddi Vinayaka L/o, Veerupaksha Pura, Railway Station Rd, Ganesh Nagar. Service station number: 9449864923."
+  },
+  {
+   "id": "bescom_blr_om_e4_whitefield",
+   "parent_section_id": "bescom_blr_div_white_field",
+   "section_ref": "O&M Unit Whitefield, Sub-division E-4",
+   "heading": "White Field Division",
+   "content": "BESCOM O&M Unit Whitefield (Sub-division E-4, White Field Division, Bengaluru East Circle, BMAZ (North) zone) serves these areas: Sadaramangala Industrial Area, Pattanduru Agrahara, White Field, Kadugodi Industrial Area, Immedihalli, Hotel Dince, Nagenahalli, Ramagondana Halli, Nallurahalli, Borewell Road. Service station number: 9449844639."
+  },
+  {
+   "id": "bescom_blr_om_s2_wilson_garden",
+   "parent_section_id": "bescom_blr_div_jayanagar",
+   "section_ref": "O&M Unit Wilson Garden, Sub-division S-2",
+   "heading": "Jayanagar Division",
+   "content": "BESCOM O&M Unit Wilson Garden (Sub-division S-2, Jayanagar Division, Bengaluru South Circle, BMAZ (South) zone) serves these areas: Lakkasandra, Wilson Garden, Nimhan's Administrative Block, Lal Ji Nagar, Sudham Nagar, Road, Double Road, Annipura, PWD Quarters, Shamanna Garden, Siddiah Road, Wilson garden. Service station number: 8277892501."
+  },
+  {
+   "id": "bescom_blr_om_c7_yelahanka_new_town",
+   "parent_section_id": "bescom_blr_div_hebbala",
+   "section_ref": "O&M Unit Yelahanka NEW Town, Sub-division C-7",
+   "heading": "Hebbala Division",
+   "content": "BESCOM O&M Unit Yelahanka NEW Town (Sub-division C-7, Hebbala Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Yelahanka Indl Area, Yelahanka New Town 4th, 5th Phase, Chikka Bommasandra, Ambedkar Nagar, Someshewara Nagara, Allalasandra, Akashavani 707, RamaGondanahalli, Puttana Halli, BRPF, IVRI. Service station number: 9449864905."
+  },
+  {
+   "id": "bescom_blr_om_c7_yelahanka_old_town",
+   "parent_section_id": "bescom_blr_div_hebbala",
+   "section_ref": "O&M Unit Yelahanka OLD Town, Sub-division C-7",
+   "heading": "Hebbala Division",
+   "content": "BESCOM O&M Unit Yelahanka OLD Town (Sub-division C-7, Hebbala Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Yelahanka Old Town, Kamakshamma L/o, Chowdeshwari L/o, Kondappa L/o, Bazar Rd, Hosa Bidi, Kendriya Vihar, Yelahanka New Town, Santhe Circle, BDK Comlex, Surabhi l/o, Basaveshwara Nagar. Service station number: 9449844698."
+  },
+  {
+   "id": "bescom_blr_om_c6_yashwanthpura",
+   "parent_section_id": "bescom_blr_div_malleshwaram",
+   "section_ref": "O&M Unit Yashwanthpura, Sub-division C-6",
+   "heading": "Malleshwaram Division",
+   "content": "BESCOM O&M Unit Yashwanthpura (Sub-division C-6, Malleshwaram Division, Bengaluru North Circle, BMAZ (North) zone) serves these areas: Subedar Palya, HMT Main Rd, Yeshwanth Pura Pipe Line Rd, Yeshwanth Pura Bazar Street, KN Extension, Yeshwanthapura Market Area, Near RTO, Triveni Rd, 5th, 6th, 7th, 8th Crs. Service station number: 9449844694."
+  }
+ ]
+}

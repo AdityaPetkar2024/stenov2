@@ -1,0 +1,92 @@
+{
+  "card_id": "elec_new_connection_bescom_ka",
+  "version": "1.0",
+  "jurisdiction": "karnataka",
+  "department": "electricity",
+  "provider": "BESCOM",
+  "label": {
+    "en": "New connection delayed",
+    "kn": "ಹೊಸ ಸಂಪರ್ಕ ವಿಳಂಬ",
+    "hi": "नया कनेक्शन देर से"
+  },
+  "required_fields": [
+    {
+      "key": "consumer_name",
+      "readback": false
+    },
+    {
+      "key": "application_number",
+      "readback": true,
+      "digit_by_digit": true
+    },
+    {
+      "key": "taluk",
+      "readback": false
+    },
+    {
+      "key": "application_date",
+      "readback": false
+    },
+    {
+      "key": "area_type",
+      "readback": false
+    }
+  ],
+  "ready_fields": [
+    "application_number"
+  ],
+  "show_missing": [
+    "application_number",
+    "application_date",
+    "area_type"
+  ],
+  "needs_bill_photo": false,
+  "date_fields": [
+    "application_date"
+  ],
+  "authority": {
+    "name": "Assistant Executive Engineer (AEE), BESCOM Subdivision",
+    "helpline": "1912",
+    "ipgrs_taxonomy": "Energy -> BESCOM -> New Connection -> Delay in Service Connection"
+  },
+  "escalation_route": [
+    {
+      "stage": "utility",
+      "forum": "BESCOM Sub-Division Office (AEE)",
+      "days": 15,
+      "note": "Steno follow-up reminder, not a time limit in the KERC CGRF Regulations; the bill says a complainant not redressed by the licensee's official may approach the Forum (Reg 5.3)",
+      "source": "kerc_cgrf_2004_5_3"
+    },
+    {
+      "stage": "cgrf",
+      "forum": "Consumer Grievance Redressal Forum (CGRF - Form A)",
+      "days": 60,
+      "days_meaning": "Forum passes orders within 60 days of admitting the complaint",
+      "source": "kerc_cgrf_2004_7_4"
+    },
+    {
+      "stage": "ombudsman",
+      "forum": "Karnataka Electricity Ombudsman (Form B)",
+      "days": 30,
+      "days_meaning": "Appeal to the Ombudsman within 30 days of receiving the Forum's order",
+      "source": "kerc_cgrf_2004_9_3"
+    }
+  ],
+  "rights_shield": {
+    "en": "Under the Electricity (Rights of Consumers) Rules, a new connection must be given within at most seven days in metro cities, fifteen days in other municipal areas and thirty days in rural areas after a complete application.",
+    "kn": "ಗ್ರಾಹಕರ ಹಕ್ಕುಗಳ ನಿಯಮಗಳ ಪ್ರಕಾರ, ಪೂರ್ಣ ಅರ್ಜಿಯ ನಂತರ ಮಹಾನಗರದಲ್ಲಿ 7, ಇತರ ನಗರ ಪ್ರದೇಶದಲ್ಲಿ 15 ಮತ್ತು ಗ್ರಾಮೀಣ ಪ್ರದೇಶದಲ್ಲಿ 30 ದಿನಗಳೊಳಗೆ ಹೊಸ ಸಂಪರ್ಕ ನೀಡಬೇಕು.",
+    "hi": "उपभोक्ता अधिकार नियमों के तहत, पूरा आवेदन देने के बाद महानगर में 7, अन्य नगर क्षेत्रों में 15 और ग्रामीण क्षेत्रों में 30 दिन के भीतर नया कनेक्शन देना होगा।"
+  },
+  "summary": {
+    "en": "Your complaint: new connection application {application_number}, applied on {application_date}, area: {area_type}. We will ask BESCOM to release the connection.",
+    "kn": "ನಿಮ್ಮ ದೂರು: ಹೊಸ ಸಂಪರ್ಕ ಅರ್ಜಿ {application_number}, {application_date} ರಂದು ಸಲ್ಲಿಸಲಾಗಿದೆ, ಪ್ರದೇಶ: {area_type}. ಸಂಪರ್ಕ ನೀಡಲು ಬೆಸ್ಕಾಂಗೆ ಕೇಳುತ್ತೇವೆ.",
+    "hi": "आपकी शिकायत: नया कनेक्शन आवेदन {application_number}, {application_date} को दिया, क्षेत्र: {area_type}. हम बेस्कॉम से कनेक्शन देने को कहेंगे."
+  },
+  "draft": {
+    "subject_en": "Complaint: delay in releasing new electricity connection",
+    "request_en": "Request: please release the connection, or state in writing the reason for delay and the date by which it will be released.",
+    "subject_kn": "ವಿಷಯ: ಹೊಸ ವಿದ್ಯುತ್ ಸಂಪರ್ಕ ವಿಳಂಬದ ಬಗ್ಗೆ ದೂರು",
+    "request_kn": "ಮನವಿ: ಸಂಪರ್ಕ ನೀಡಿ, ಅಥವಾ ವಿಳಂಬದ ಕಾರಣ ಮತ್ತು ನೀಡುವ ದಿನಾಂಕವನ್ನು ಲಿಖಿತವಾಗಿ ತಿಳಿಸಿ."
+  },
+  "verified_at": "2026-12-11"
+}

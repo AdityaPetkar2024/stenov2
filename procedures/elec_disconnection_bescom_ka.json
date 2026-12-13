@@ -1,0 +1,96 @@
+{
+  "card_id": "elec_disconnection_bescom_ka",
+  "version": "1.0",
+  "jurisdiction": "karnataka",
+  "department": "electricity",
+  "provider": "BESCOM",
+  "label": {
+    "en": "Connection cut / fuse removed",
+    "kn": "ಸಂಪರ್ಕ ಕಡಿತ / ಫ್ಯೂಸ್ ತೆಗೆದಿದ್ದಾರೆ",
+    "hi": "कनेक्शन काटा / फ्यूज़ निकाला"
+  },
+  "required_fields": [
+    {
+      "key": "consumer_name",
+      "readback": false
+    },
+    {
+      "key": "account_id",
+      "readback": true,
+      "digit_by_digit": true
+    },
+    {
+      "key": "taluk",
+      "readback": false
+    },
+    {
+      "key": "disconnection_date",
+      "readback": false
+    },
+    {
+      "key": "notice_received",
+      "readback": false
+    },
+    {
+      "key": "bill_paid",
+      "readback": false
+    }
+  ],
+  "ready_fields": [
+    "account_id"
+  ],
+  "show_missing": [
+    "account_id",
+    "disconnection_date",
+    "notice_received"
+  ],
+  "needs_bill_photo": false,
+  "date_fields": [
+    "disconnection_date"
+  ],
+  "authority": {
+    "name": "Assistant Executive Engineer (AEE), BESCOM Subdivision",
+    "helpline": "1912",
+    "ipgrs_taxonomy": "Energy -> BESCOM -> Disconnection -> Disconnected Without Notice"
+  },
+  "escalation_route": [
+    {
+      "stage": "utility",
+      "forum": "BESCOM Sub-Division Office (AEE)",
+      "days": 15,
+      "note": "Steno follow-up reminder, not a time limit in the KERC CGRF Regulations; the bill says a complainant not redressed by the licensee's official may approach the Forum (Reg 5.3)",
+      "source": "kerc_cgrf_2004_5_3"
+    },
+    {
+      "stage": "cgrf",
+      "forum": "Consumer Grievance Redressal Forum (CGRF - Form A)",
+      "days": 60,
+      "days_meaning": "Forum passes orders within 60 days of admitting the complaint",
+      "source": "kerc_cgrf_2004_7_4"
+    },
+    {
+      "stage": "ombudsman",
+      "forum": "Karnataka Electricity Ombudsman (Form B)",
+      "days": 30,
+      "days_meaning": "Appeal to the Ombudsman within 30 days of receiving the Forum's order",
+      "source": "kerc_cgrf_2004_9_3"
+    }
+  ],
+  "rights_shield": {
+    "en": "Under Section 56 of the Electricity Act, power cannot be disconnected without 15 clear days of written notice. Paying your average bill under protest protects your connection.",
+    "kn": "ವಿದ್ಯುತ್ ಕಾಯ್ದೆ ಸೆಕ್ಷನ್ 56 ರ ಪ್ರಕಾರ, 15 ದಿನಗಳ ಲಿಖಿತ ನೋಟಿಸ್ ಇಲ್ಲದೆ ವಿದ್ಯುತ್ ಕಡಿತಗೊಳಿಸುವಂತಿಲ್ಲ.",
+    "hi": "विद्युत अधिनियम की धारा 56 के तहत, 15 दिन के लिखित नोटिस के बिना बिजली नहीं काटी जा सकती।"
+  },
+  "summary": {
+    "en": "Your complaint: BESCOM account {account_id} was disconnected[[ on {disconnection_date}]].{paid_note} Written notice received: {notice_received}. Power can be cut only for your own unpaid dues, and only after 15 clear days of written notice.",
+    "kn": "ನಿಮ್ಮ ದೂರು: ಬೆಸ್ಕಾಂ ಖಾತೆ {account_id} ಸಂಪರ್ಕವನ್ನು[[ {disconnection_date} ರಂದು]] ಕಡಿತಗೊಳಿಸಲಾಗಿದೆ.{paid_note} ಲಿಖಿತ ನೋಟಿಸ್: {notice_received}. ನಿಮ್ಮದೇ ಬಾಕಿ ಇದ್ದಾಗ ಮಾತ್ರ, 15 ದಿನಗಳ ಲಿಖಿತ ನೋಟಿಸ್ ನಂತರವೇ ಕಡಿತಗೊಳಿಸಬಹುದು.",
+    "hi": "आपकी शिकायत: बेस्कॉम खाता {account_id} का कनेक्शन[[ {disconnection_date} को]] काटा गया.{paid_note} लिखित नोटिस मिला: {notice_received}. बिजली सिर्फ़ आपके अपने बकाया पर, और 15 दिन के लिखित नोटिस के बाद ही काटी जा सकती है."
+  },
+  "draft": {
+    "subject_en": "Complaint: electricity supply disconnected (fuse removed) without valid grounds or notice",
+    "request_en": "Request: please reconnect the supply and share in writing the dues and the notice relied on for disconnection, with its date of service.",
+    "subject_kn": "ವಿಷಯ: ಸರಿಯಾದ ಕಾರಣ ಅಥವಾ ನೋಟಿಸ್ ಇಲ್ಲದೆ ಸಂಪರ್ಕ ಕಡಿತ (ಫ್ಯೂಸ್ ತೆಗೆದಿರುವುದು) ಬಗ್ಗೆ ದೂರು",
+    "request_kn": "ಮನವಿ: ಸಂಪರ್ಕ ಮರುಸ್ಥಾಪಿಸಿ ಮತ್ತು ಕಡಿತಕ್ಕೆ ಆಧರಿಸಿದ ಬಾಕಿ, ನೋಟಿಸ್ ಹಾಗೂ ಅದರ ದಿನಾಂಕವನ್ನು ಲಿಖಿತವಾಗಿ ನೀಡಿ."
+  },
+  "verified_at": "2026-12-11"
+}

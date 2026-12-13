@@ -1,0 +1,102 @@
+{
+  "card_id": "elec_billing_bescom_ka",
+  "version": "1.0",
+  "jurisdiction": "karnataka",
+  "department": "electricity",
+  "provider": "BESCOM",
+  "required_fields": [
+    {
+      "key": "consumer_name",
+      "readback": false
+    },
+    {
+      "key": "account_id",
+      "readback": true,
+      "digit_by_digit": true
+    },
+    {
+      "key": "taluk",
+      "readback": false
+    },
+    {
+      "key": "disputed_amount",
+      "readback": true
+    },
+    {
+      "key": "previous_avg_amount",
+      "readback": true
+    },
+    {
+      "key": "bill_date",
+      "readback": false
+    },
+    {
+      "key": "due_date",
+      "readback": false
+    }
+  ],
+  "authority": {
+    "name": "Assistant Executive Engineer (AEE), BESCOM Subdivision",
+    "helpline": "1912",
+    "ipgrs_taxonomy": "Energy -> BESCOM -> Billing -> Excess Billing -> Abnormal Bill Spike"
+  },
+  "escalation_route": [
+    {
+      "stage": "utility",
+      "forum": "BESCOM Sub-Division Office (AEE)",
+      "days": 15,
+      "note": "Steno follow-up reminder, not a time limit in the KERC CGRF Regulations; the bill says a complainant not redressed by the licensee's official may approach the Forum (Reg 5.3)",
+      "source": "kerc_cgrf_2004_5_3"
+    },
+    {
+      "stage": "cgrf",
+      "forum": "Consumer Grievance Redressal Forum (CGRF - Form A)",
+      "days": 60,
+      "days_meaning": "Forum passes orders within 60 days of admitting the complaint",
+      "source": "kerc_cgrf_2004_7_4"
+    },
+    {
+      "stage": "ombudsman",
+      "forum": "Karnataka Electricity Ombudsman (Form B)",
+      "days": 30,
+      "days_meaning": "Appeal to the Ombudsman within 30 days of receiving the Forum's order",
+      "source": "kerc_cgrf_2004_9_3"
+    }
+  ],
+  "rights_shield": {
+    "en": "Under Section 56 of the Electricity Act, power cannot be disconnected without 15 clear days of written notice. Paying your average bill under protest protects your connection.",
+    "kn": "ವಿದ್ಯುತ್ ಕಾಯ್ದೆ ಸೆಕ್ಷನ್ 56 ರ ಪ್ರಕಾರ, 15 ದಿನಗಳ ಲಿಖಿತ ನೋಟಿಸ್ ಇಲ್ಲದೆ ವಿದ್ಯುತ್ ಕಡಿತಗೊಳಿಸುವಂತಿಲ್ಲ.",
+    "hi": "विद्युत अधिनियम की धारा 56 के तहत, 15 दिन के लिखित नोटिस के बिना बिजली नहीं काटी जा सकती।"
+  },
+  "verified_at": "2026-12-10",
+  "label": {
+    "en": "Wrong / high bill",
+    "kn": "ತಪ್ಪು / ಹೆಚ್ಚು ಬಿಲ್",
+    "hi": "गलत / ज़्यादा बिल"
+  },
+  "ready_fields": [
+    "account_id",
+    "disputed_amount"
+  ],
+  "show_missing": [
+    "account_id",
+    "disputed_amount",
+    "previous_avg_amount"
+  ],
+  "needs_bill_photo": true,
+  "date_fields": [
+    "bill_date",
+    "due_date"
+  ],
+  "summary": {
+    "en": "Your complaint: BESCOM account {account_id}. Bill of {disputed_amount} rupees, usually about {previous_avg_amount} rupees. We will ask BESCOM to re-check the bill. You are protected: power cannot be cut without 15 days written notice.",
+    "kn": "ನಿಮ್ಮ ದೂರು: ಬೆಸ್ಕಾಂ ಖಾತೆ {account_id}. ಬಿಲ್ {disputed_amount} ರೂಪಾಯಿ, ಸಾಮಾನ್ಯವಾಗಿ ಸುಮಾರು {previous_avg_amount} ರೂಪಾಯಿ. ಬಿಲ್ ಮರುಪರಿಶೀಲಿಸಲು ಬೆಸ್ಕಾಂಗೆ ಕೇಳುತ್ತೇವೆ. 15 ದಿನಗಳ ಲಿಖಿತ ನೋಟಿಸ್ ಇಲ್ಲದೆ ವಿದ್ಯುತ್ ಕಡಿತಗೊಳಿಸುವಂತಿಲ್ಲ.",
+    "hi": "आपकी शिकायत: बेस्कॉम खाता {account_id}. बिल {disputed_amount} रुपये, आम तौर पर लगभग {previous_avg_amount} रुपये. हम बेस्कॉम से बिल दोबारा जाँचने को कहेंगे. 15 दिन के लिखित नोटिस के बिना बिजली नहीं काटी जा सकती."
+  },
+  "draft": {
+    "subject_en": "Request to review electricity bill (observed discrepancy)",
+    "request_en": "Request: please re-check the meter reading and bill, and share a revised bill or the inspection result in writing.",
+    "subject_kn": "ವಿಷಯ: ವಿದ್ಯುತ್ ಬಿಲ್ ಮರುಪರಿಶೀಲನೆಗೆ ಮನವಿ",
+    "request_kn": "ಮನವಿ: ಮೀಟರ್ ರೀಡಿಂಗ್ ಮತ್ತು ಬಿಲ್ ಮರುಪರಿಶೀಲಿಸಿ, ಪರಿಷ್ಕೃತ ಬಿಲ್ ಅಥವಾ ತಪಾಸಣೆ ಫಲಿತಾಂಶವನ್ನು ಲಿಖಿತವಾಗಿ ನೀಡಿ."
+  }
+}

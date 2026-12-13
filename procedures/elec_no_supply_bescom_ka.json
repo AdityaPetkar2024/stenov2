@@ -1,0 +1,87 @@
+{
+  "card_id": "elec_no_supply_bescom_ka",
+  "version": "1.0",
+  "jurisdiction": "karnataka",
+  "department": "electricity",
+  "provider": "BESCOM",
+  "label": {
+    "en": "No power supply",
+    "kn": "ವಿದ್ಯುತ್ ಪೂರೈಕೆ ಇಲ್ಲ",
+    "hi": "बिजली नहीं आ रही"
+  },
+  "required_fields": [
+    {
+      "key": "consumer_name",
+      "readback": false
+    },
+    {
+      "key": "account_id",
+      "readback": true,
+      "digit_by_digit": true
+    },
+    {
+      "key": "taluk",
+      "readback": false
+    },
+    {
+      "key": "outage_since",
+      "readback": false
+    }
+  ],
+  "ready_fields": [
+    "account_id"
+  ],
+  "show_missing": [
+    "account_id",
+    "outage_since"
+  ],
+  "needs_bill_photo": false,
+  "date_fields": [
+    "outage_since"
+  ],
+  "authority": {
+    "name": "Assistant Executive Engineer (AEE), BESCOM Subdivision",
+    "helpline": "1912",
+    "ipgrs_taxonomy": "Energy -> BESCOM -> Power Supply -> No Supply / Prolonged Outage"
+  },
+  "escalation_route": [
+    {
+      "stage": "utility",
+      "forum": "BESCOM Sub-Division Office (AEE)",
+      "days": 15,
+      "note": "Steno follow-up reminder, not a time limit in the KERC CGRF Regulations; the bill says a complainant not redressed by the licensee's official may approach the Forum (Reg 5.3)",
+      "source": "kerc_cgrf_2004_5_3"
+    },
+    {
+      "stage": "cgrf",
+      "forum": "Consumer Grievance Redressal Forum (CGRF - Form A)",
+      "days": 60,
+      "days_meaning": "Forum passes orders within 60 days of admitting the complaint",
+      "source": "kerc_cgrf_2004_7_4"
+    },
+    {
+      "stage": "ombudsman",
+      "forum": "Karnataka Electricity Ombudsman (Form B)",
+      "days": 30,
+      "days_meaning": "Appeal to the Ombudsman within 30 days of receiving the Forum's order",
+      "source": "kerc_cgrf_2004_9_3"
+    }
+  ],
+  "rights_shield": {
+    "en": "Under Section 57 of the Electricity Act, a licensee that fails the standards of performance is liable to pay compensation to the affected consumer, as determined by the Commission.",
+    "kn": "ವಿದ್ಯುತ್ ಕಾಯ್ದೆ ಸೆಕ್ಷನ್ 57 ರ ಪ್ರಕಾರ, ಸೇವಾ ಮಾನದಂಡಗಳನ್ನು ಪಾಲಿಸದಿದ್ದರೆ ವಿತರಣಾ ಕಂಪನಿ ಗ್ರಾಹಕರಿಗೆ ಪರಿಹಾರ ನೀಡಬೇಕು.",
+    "hi": "विद्युत अधिनियम की धारा 57 के तहत, सेवा मानकों में विफल होने पर वितरण कंपनी को उपभोक्ता को मुआवज़ा देना होगा।"
+  },
+  "summary": {
+    "en": "Your complaint: no power supply on BESCOM account {account_id} since {outage_since}. We will ask BESCOM to restore supply and record the cause.",
+    "kn": "ನಿಮ್ಮ ದೂರು: ಬೆಸ್ಕಾಂ ಖಾತೆ {account_id} ಗೆ {outage_since} ರಿಂದ ವಿದ್ಯುತ್ ಇಲ್ಲ. ವಿದ್ಯುತ್ ಮರುಸ್ಥಾಪಿಸಲು ಬೆಸ್ಕಾಂಗೆ ಕೇಳುತ್ತೇವೆ.",
+    "hi": "आपकी शिकायत: बेस्कॉम खाता {account_id} पर {outage_since} से बिजली नहीं है. हम बेस्कॉम से बिजली बहाल करने को कहेंगे."
+  },
+  "draft": {
+    "subject_en": "Complaint: no electricity supply",
+    "request_en": "Request: please restore supply, record the cause of the interruption, and confirm the restoration time in writing.",
+    "subject_kn": "ವಿಷಯ: ವಿದ್ಯುತ್ ಪೂರೈಕೆ ಇಲ್ಲದ ಬಗ್ಗೆ ದೂರು",
+    "request_kn": "ಮನವಿ: ವಿದ್ಯುತ್ ಮರುಸ್ಥಾಪಿಸಿ, ಕಾರಣ ಮತ್ತು ಮರುಸ್ಥಾಪನೆ ಸಮಯವನ್ನು ಲಿಖಿತವಾಗಿ ನೀಡಿ."
+  },
+  "verified_at": "2026-12-11"
+}

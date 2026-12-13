@@ -1,0 +1,14 @@
+fastapi>=0.115
+uvicorn[standard]
+pydantic>=2
+httpx
+python-multipart
+python-dotenv
+rank-bm25
+anthropic
+sarvamai
+supabase
+pytest
+rapidocr_onnxruntime>=1.2   # on-device bill OCR (no API key)
+fpdf2>=2.8           # letter PDFs (Kannada / Hindi shaped with HarfBuzz)
+uharfbuzz
