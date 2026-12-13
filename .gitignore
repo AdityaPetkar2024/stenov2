@@ -6,3 +6,5 @@ dist/
 apps/web/.env
 __pycache__/
 *.pyc
+CLAUDE.md
+docs/CLAUDE_v1.md
