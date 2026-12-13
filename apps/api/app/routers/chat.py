@@ -302,8 +302,14 @@ def process(case_id: str, text: Optional[str] = None, choice: Optional[Choice] =
                                 "title": _label(card, lang) if d in ("ration", "khata") else Qs.DEPARTMENTS[d][lang]})
         st.update(step="describe")
         _save_st(case_id, st)
-        # a department named together with the problem ("bijli ka bill 8000 aaya") goes straight on
-        if text and len(text.split()) > 3 and (d in ("ration", "khata") or _names_problem(text)):
+        # Any actual grievance statement ("power cut", "no ration", "ekhata rejected", "bill 8000") routes immediately;
+        # only a bare 1-word department mention ("electricity", "ration", "khata") asks what happened.
+        has_problem = (
+            _names_problem(text) if d == "electricity"
+            else (bool(answers.ration_extract(text)) or len(text.split()) >= 3) if d == "ration"
+            else (bool(answers.khata_extract(text)) or len(text.split()) >= 3)
+        )
+        if text and has_problem:
             return _describe(case_id, text, st)
         _say(case_id, Qs.say(f"ask_describe_{d}", lang), lang)
         return

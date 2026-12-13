@@ -64,19 +64,18 @@ def pick_language(text: str) -> Optional[str]:
 
 def pick_department(text: str) -> Optional[str]:
     t = (text or "").lower()
-    if re.search(r"ration|rashan|ration card|pds|ಪಡಿತರ|ರೇಷನ್|राशन|अनाज|ಅಕ್ಕಿ|rice|chawal|चावल|food grain", t):
+    if re.search(r"ration|rashan|ration card|pds|fair price|\bfps\b|\bbpl\b|antyodaya|\baay\b|thumbprint|fingerprint|"
+                 r"angutha|anguta|ಪಡಿತರ|ರೇಷನ್|ನ್ಯಾಯಬೆಲೆ|ಬೆರಳಚ್ಚು|राशन|अनाज|उचित मूल्य|अंत्योदय|अंगूठा|ಅಕ್ಕಿ|"
+                 r"rice|wheat|gehun|chawal|चावल|गेहूं|food grain", t):
         return "ration"
-    # property records (GBA / BBMP e-Khata). Plain "खाता" is left out: in Hindi it also means a bank account.
-    if re.search(r"e-?\s?kh?atha?\b|\bkhatha\b|\b[ab][- ]khata\b|\bkhata\b|ಖಾತಾ|ಖಾತೆ|ई-?\s?खाता|property tax|"
-                 r"\bbbmp\b|\bgba\b|e-?aasthi|\bepid\b|mutation|ಆಸ್ತಿ ತೆರಿಗೆ|संपत्ति कर|प्रॉपर्टी टैक्स", t):
-        return "khata"
-    if re.search(r"electric|bescom|bijli|current|karent|power|light|meter|ವಿದ್ಯುತ್|ಕರೆಂಟ್|ಬೆಸ್ಕಾಂ|ಲೈಟ್|बिजली|"
-                 r"बेस्कॉम|लाइट|करंट|fuse|ಫ್ಯೂಸ್|फ्यूज", t):
+    if re.search(r"electric|bescom|bijli|current|karent|power|light|meter|outage|transformer|voltage|"
+                 r"ವಿದ್ಯುತ್|ಕರೆಂಟ್|ಬೆಸ್ಕಾಂ|ಲೈಟ್|बिजली|बेस्कॉम|लाइट|करंट|fuse|ಫ್ಯೂಸ್|फ्यूज", t):
         return "electricity"
     # property records (GBA / BBMP e-Khata). Plain "खाता"/"ಖಾತೆ" are left out:
     # they also mean a bank or BESCOM account. Checked after electricity for the same reason.
-    if re.search(r"e-?\s?kh?atha?\b|\bkhatha\b|\b[ab][- ]khata\b|\bkhata\b|ಖಾತಾ|ಇ-ಖಾತೆ|ई-?\s?खाता|property tax|"
-                 r"\bbbmp\b|\bgba\b|e-?aasthi|\bepid\b|mutation|ಆಸ್ತಿ ತೆರಿಗೆ|संपत्ति कर|प्रॉपर्टी टैक्स", t):
+    if re.search(r"\be-?\s?kh?ath?a\b|\bkhath?a\b|\b[ab][- ]khath?a\b|ಖಾತಾ|ಇ-ಖಾತೆ|ई-?\s?खाता|ई-?\s?खता|property tax|"
+                 r"\bbbmp\b|\bgba\b|e-?aasthi|\bepid\b|mutation|ಮ್ಯುಟೇಶನ್|म्यूटेशन|sale deed|sakala|ಸಕಾಲ|सकाला|"
+                 r"\baro\b|\bsas\b|ಆಸ್ತಿ ತೆರಿಗೆ|संपत्ति कर|प्रॉपर्टी टैक्स", t):
         return "khata"
     if re.search(r"\bitr\b|income tax|tax return|aaykar|आयकर|ಆದಾಯ ತೆರಿಗೆ|इनकम टैक्स", t):
         return "itr"

@@ -74,10 +74,16 @@ export default function CitizenWorkspace() {
     refreshHistory()
   }
 
-  async function open(id: string) {
+  async function open(id: string, allowReplaceStale = false) {
     setSide(false); setErr(''); setWa(null); setLetterOpen(false)
     stopSpeaking()
     let c = await api.chat(id)
+    // Replace untouched legacy drafts that still hold old department buttons or example-heavy greetings
+    if (allowReplaceStale && c.status === 'draft' && c.messages.length === 1 &&
+        ((c.messages[0].options?.choices ?? []).some((ch) => ch.kind === 'department') ||
+         /for example:|which department|ಉದಾಹರಣೆಗೆ:|ಯಾವ ಇಲಾಖೆ|जैसे:|किस विभाग/i.test(c.messages[0].content))) {
+      return newChat()
+    }
     seen.current = new Set()
     show(c, true)
     if (c.language !== lang && !['closed', 'rejected'].includes(c.status)) {
@@ -97,7 +103,7 @@ export default function CitizenWorkspace() {
       const saved = asked || localStorage.getItem('steno.chat')
       const keep = h.find((x) => x.id === saved) ?? h.find((x) => x.status === 'draft')
       if (asked) window.history.replaceState(null, '', '/app')
-      if (keep) open(keep.id); else newChat()
+      if (keep) open(keep.id, !asked); else newChat()
     }).catch(() => setHistoryLoading(false))
   }, []) // eslint-disable-line react-hooks/exhaustive-deps
 

@@ -16,14 +16,14 @@ SUPPORTED_DEPARTMENTS = ("electricity", "ration", "khata")
 
 SAY = {
     "welcome": {
-        "en": "Namaste! I am Steno. I will help you write and file your complaint. Which language do you want to speak? Kannada, Hindi or English?",
-        "kn": "ನಮಸ್ಕಾರ! ನಾನು ಸ್ಟೆನೋ. ನಿಮ್ಮ ದೂರು ಬರೆದು ಸಲ್ಲಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತೇನೆ. ಯಾವ ಭಾಷೆಯಲ್ಲಿ ಮಾತನಾಡುತ್ತೀರಿ? ಕನ್ನಡ, ಹಿಂದಿ ಅಥವಾ ಇಂಗ್ಲಿಷ್?",
-        "hi": "नमस्ते! मैं स्टेनो हूँ. मैं आपकी शिकायत लिखने और दर्ज करने में मदद करूँगा. आप किस भाषा में बात करेंगे? कन्नड़, हिंदी या अंग्रेज़ी?",
+        "en": "Namaste! I am Steno. I will help you file and resolve your grievance. Which language would you like to speak? Kannada, Hindi or English?",
+        "kn": "ನಮಸ್ಕಾರ! ನಾನು ಸ್ಟೆನೋ. ನಿಮ್ಮ ದೂರು ಸಲ್ಲಿಸಿ ಪರಿಹಾರ ಪಡೆಯಲು ಸಹಾಯ ಮಾಡುತ್ತೇನೆ. ಯಾವ ಭಾಷೆಯಲ್ಲಿ ಮಾತನಾಡುತ್ತೀರಿ? ಕನ್ನಡ, ಹಿಂದಿ ಅಥವಾ ಇಂಗ್ಲಿಷ್?",
+        "hi": "नमस्ते! मैं स्टेनो हूँ. मैं आपकी शिकायत दर्ज करने और समाधान पाने में मदद करूँगा. आप किस भाषा में बात करेंगे? कन्नड़, हिंदी या अंग्रेज़ी?",
     },
     "welcome_dept": {
-        "en": "Namaste! I am Steno. Tell me your problem in your own words, and I will find the right office and file it for you.",
-        "kn": "ನಮಸ್ಕಾರ! ನಾನು ಸ್ಟೆನೋ. ನಿಮ್ಮ ಸಮಸ್ಯೆಯನ್ನು ನಿಮ್ಮ ಮಾತಿನಲ್ಲೇ ಹೇಳಿ. ಸರಿಯಾದ ಕಚೇರಿಯನ್ನು ಹುಡುಕಿ ನಾನೇ ದೂರು ಸಲ್ಲಿಸುತ್ತೇನೆ.",
-        "hi": "नमस्ते! मैं स्टेनो हूँ. अपनी समस्या अपने शब्दों में बताइए, मैं सही दफ़्तर ढूँढकर शिकायत दर्ज करूँगा.",
+        "en": "Namaste! I am Steno. What grievance or problem do you have? Tell me in your own words.",
+        "kn": "ನಮಸ್ಕಾರ! ನಾನು ಸ್ಟೆನೋ. ನಿಮ್ಮ ದೂರು ಅಥವಾ ಸಮಸ್ಯೆ ಏನು? ನಿಮ್ಮ ಮಾತಿನಲ್ಲೇ ಹೇಳಿ.",
+        "hi": "नमस्ते! मैं स्टेनो हूँ. आपकी क्या शिकायत या समस्या है? अपने शब्दों में बताइए.",
     },
     "photo_got": {
         "en": "I read your bill photo and noted: {what}.",
@@ -86,29 +86,29 @@ SAY = {
         "hi": "ठीक है, अब हिंदी में बात करते हैं.",
     },
     "ask_department": {
-        "en": "What is the problem? Tell me in your own words — for example: high electricity bill, ration shop gave less rice, or BBMP e-Khata mutation rejected.",
-        "kn": "ಸಮಸ್ಯೆ ಏನು? ನಿಮ್ಮ ಮಾತಿನಲ್ಲೇ ಹೇಳಿ — ಉದಾಹರಣೆಗೆ: ಕರೆಂಟ್ ಬಿಲ್ ತುಂಬಾ ಬಂದಿದೆ, ರೇಷನ್ ಕಡಿಮೆ ಕೊಟ್ಟರು, ಅಥವಾ ಬಿಬಿಎಂಪಿ ಇ-ಖಾತಾ ತಿರಸ್ಕೃತವಾಗಿದೆ.",
-        "hi": "क्या समस्या है? अपने शब्दों में बताइए — जैसे: बिजली का बिल ज़्यादा आया, राशन कम मिला, या BBMP ई-खाता म्यूटेशन रिजेक्ट हुआ.",
+        "en": "What grievance or problem do you have? Tell me in your own words.",
+        "kn": "ನಿಮ್ಮ ದೂರು ಅಥವಾ ಸಮಸ್ಯೆ ಏನು? ನಿಮ್ಮ ಮಾತಿನಲ್ಲೇ ಹೇಳಿ.",
+        "hi": "आपकी क्या शिकायत या समस्या है? अपने शब्दों में बताइए.",
     },
     "dept_unsupported": {
-        "en": "I understood this is about {dept}. Filing for it is coming soon, but you can ask me any question about electricity, ration or property e-Khata right now.",
-        "kn": "ಇದು {dept} ಬಗ್ಗೆ ಎಂದು ಅರ್ಥವಾಯಿತು. ಇದಕ್ಕೆ ದೂರು ಸಲ್ಲಿಸುವುದು ಶೀಘ್ರದಲ್ಲೇ ಬರಲಿದೆ, ಆದರೆ ವಿದ್ಯುತ್, ಪಡಿತರ ಅಥವಾ ಆಸ್ತಿ ಇ-ಖಾತಾ ದೂರು ಇದ್ದರೆ ಈಗಲೇ ಹೇಳಿ.",
-        "hi": "मैं समझ गया कि यह {dept} के बारे में है. इसकी शिकायत दर्ज करना जल्द आ रहा है; बिजली, राशन या संपत्ति ई-खाता की समस्या हो तो अभी बताइए.",
+        "en": "I understood this is about {dept}. Filing for it is coming soon — tell me any other grievance or problem you have, and I will route it.",
+        "kn": "ಇದು {dept} ಬಗ್ಗೆ ಎಂದು ಅರ್ಥವಾಯಿತು. ಇದಕ್ಕೆ ದೂರು ಸಲ್ಲಿಸುವುದು ಶೀಘ್ರದಲ್ಲೇ ಬರಲಿದೆ — ನಿಮ್ಮ ಇನ್ನಾವುದೇ ದೂರು ಅಥವಾ ಸಮಸ್ಯೆ ಇದ್ದರೆ ಹೇಳಿ.",
+        "hi": "मैं समझ गया कि यह {dept} के बारे में है. इसकी शिकायत दर्ज करना जल्द आ रहा है — कोई और शिकायत या समस्या हो तो बताइए.",
     },
     "ask_describe_electricity": {
-        "en": "Okay, electricity. Tell me your problem in your own words. For example: my bill is too high, there is no power, or my connection was cut.",
-        "kn": "ಸರಿ, ವಿದ್ಯುತ್. ನಿಮ್ಮ ಸಮಸ್ಯೆಯನ್ನು ನಿಮ್ಮದೇ ಮಾತಿನಲ್ಲಿ ಹೇಳಿ. ಉದಾಹರಣೆ: ಬಿಲ್ ತುಂಬಾ ಜಾಸ್ತಿ ಬಂದಿದೆ, ಕರೆಂಟ್ ಇಲ್ಲ, ಅಥವಾ ಸಂಪರ್ಕ ಕಡಿತ ಮಾಡಿದ್ದಾರೆ.",
-        "hi": "ठीक है, बिजली. अपनी समस्या अपने शब्दों में बताइए. जैसे: बिल बहुत ज़्यादा आया है, बिजली नहीं है, या कनेक्शन काट दिया.",
+        "en": "What grievance or problem are you facing? Tell me what happened in your own words.",
+        "kn": "ನೀವು ಎದುರಿಸುತ್ತಿರುವ ದೂರು ಅಥವಾ ಸಮಸ್ಯೆ ಏನು? ಏನಾಯಿತು ಎಂದು ನಿಮ್ಮ ಮಾತಿನಲ್ಲೇ ಹೇಳಿ.",
+        "hi": "आपकी क्या शिकायत या समस्या है? क्या हुआ, अपने शब्दों में बताइए.",
     },
     "ask_describe_ration": {
-        "en": "Okay, ration. Tell me your problem in your own words. For example: I did not get ration this month, I got less rice, or my ration card needs an update.",
-        "kn": "ಸರಿ, ಪಡಿತರ. ನಿಮ್ಮ ಸಮಸ್ಯೆಯನ್ನು ನಿಮ್ಮದೇ ಮಾತಿನಲ್ಲಿ ಹೇಳಿ. ಉದಾಹರಣೆ: ಈ ತಿಂಗಳು ರೇಷನ್ ಸಿಕ್ಕಿಲ್ಲ, ಅಕ್ಕಿ ಕಡಿಮೆ ಕೊಟ್ಟರು, ಅಥವಾ ಪಡಿತರ ಚೀಟಿ ತಿದ್ದುಪಡಿ ಆಗಿಲ್ಲ.",
-        "hi": "ठीक है, राशन. अपनी समस्या अपने शब्दों में बताइए. जैसे: इस महीने राशन नहीं मिला, चावल कम दिया, या राशन कार्ड में नाम अपडेट नहीं हुआ.",
+        "en": "What grievance or problem are you facing? Tell me what happened in your own words.",
+        "kn": "ನೀವು ಎದುರಿಸುತ್ತಿರುವ ದೂರು ಅಥವಾ ಸಮಸ್ಯೆ ಏನು? ಏನಾಯಿತು ಎಂದು ನಿಮ್ಮ ಮಾತಿನಲ್ಲೇ ಹೇಳಿ.",
+        "hi": "आपकी क्या शिकायत या समस्या है? क्या हुआ, अपने शब्दों में बताइए.",
     },
     "ask_describe_khata": {
-        "en": "Okay, property e-Khata. Tell me your problem in your own words. For example: my final e-Khata is pending, my mutation was rejected, or my name is wrong on the draft e-Khata.",
-        "kn": "ಸರಿ, ಆಸ್ತಿ ಇ-ಖಾತಾ. ನಿಮ್ಮ ಸಮಸ್ಯೆಯನ್ನು ನಿಮ್ಮದೇ ಮಾತಿನಲ್ಲಿ ಹೇಳಿ. ಉದಾಹರಣೆ: ಅಂತಿಮ ಇ-ಖಾತಾ ಬಾಕಿ ಇದೆ, ಮ್ಯುಟೇಶನ್ ತಿರಸ್ಕೃತವಾಗಿದೆ, ಅಥವಾ ಕರಡು ಇ-ಖಾತಾದಲ್ಲಿ ಹೆಸರು ತಪ್ಪಾಗಿದೆ.",
-        "hi": "ठीक है, संपत्ति ई-खाता. अपनी समस्या अपने शब्दों में बताइए. जैसे: फ़ाइनल ई-खाता पेंडिंग है, म्यूटेशन रिजेक्ट हो गया, या ड्राफ़्ट ई-खाता में नाम ग़लत है.",
+        "en": "What grievance or problem are you facing? Tell me what happened in your own words.",
+        "kn": "ನೀವು ಎದುರಿಸುತ್ತಿರುವ ದೂರು ಅಥವಾ ಸಮಸ್ಯೆ ಏನು? ಏನಾಯಿತು ಎಂದು ನಿಮ್ಮ ಮಾತಿನಲ್ಲೇ ಹೇಳಿ.",
+        "hi": "आपकी क्या शिकायत या समस्या है? क्या हुआ, अपने शब्दों में बताइए.",
     },
     "here_is_letter": {
         "en": "Here is your complaint letter. Read it, then send it on WhatsApp or file it now.",
