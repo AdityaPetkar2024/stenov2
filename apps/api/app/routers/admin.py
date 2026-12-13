@@ -385,6 +385,25 @@ def resolve(case_id: str, body: ResolveBody, user: dict = Depends(auth.require_o
     return {"decision": decision.model_dump(), "case": full_case(case_id)}
 
 
+class VoiceFillBody(BaseModel):
+    text: str
+
+
+@router.post("/cases/{case_id}/voice-fill")
+def voice_fill(case_id: str, body: VoiceFillBody, user: dict = Depends(auth.require_officer)):
+    """The officer speaks once; Steno fills every field of this issue's resolution form and the note. Nothing is
+    saved or sent: the officer reviews the filled form and presses Send, and closure_guard checks it as usual."""
+    from ..engine import officer_voice
+    c = _officer_case(case_id, user)
+    text = (body.text or "").strip()[:4000]
+    if not text:
+        raise HTTPException(422, "say what you found and what you did")
+    llm = get_llm() if get_llm().available else None
+    out = officer_voice.fill(c.get("card_id") or "elec_billing_bescom_ka", text, llm=llm)
+    get_store().add_event(case_id, "officer_voice_fill", "officer", {"filled": out["filled"], "source": out["source"]})
+    return out
+
+
 class ClockBody(BaseModel):
     days: int = 16
 

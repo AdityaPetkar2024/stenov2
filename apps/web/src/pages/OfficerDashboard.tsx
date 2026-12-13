@@ -84,7 +84,7 @@ async function downloadDoc(id: string) {
 }
 
 /** Officers can dictate a note instead of typing it (English; Sarvam if configured, else the browser's recogniser). */
-function Dictate({ onText }: { onText: (t: string) => void }) {
+function Dictate({ onText, label = 'Dictate', big = false }: { onText: (t: string) => void; label?: string; big?: boolean }) {
   const mode = useVoiceMode()
   const [on, setOn] = useState(false)
   const [err, setErr] = useState('')
@@ -103,9 +103,11 @@ function Dictate({ onText }: { onText: (t: string) => void }) {
   }
   return (
     <span className="inline-flex items-center gap-2">
-      <button type="button" onClick={toggle} data-testid="dictate" aria-pressed={on} title="Dictate"
-        className={`inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-bold ${on ? 'bg-marigold text-ink' : 'bg-paper-deep text-stamp'}`}>
-        <MicIcon size={14} /> {on ? 'Listening… tap to stop' : 'Dictate'}
+      <button type="button" onClick={toggle} data-testid={big ? 'speak-update' : 'dictate'} aria-pressed={on} title={label}
+        className={big
+          ? `inline-flex min-h-14 items-center gap-2 rounded-2xl px-5 text-base font-extrabold ${on ? 'bg-marigold text-ink' : 'bg-stamp text-white'}`
+          : `inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-bold ${on ? 'bg-marigold text-ink' : 'bg-paper-deep text-stamp'}`}>
+        <MicIcon size={big ? 22 : 14} /> {on ? 'Listening… tap to stop' : label}
       </button>
       {err && <span className="text-xs text-danger">{err}</span>}
     </span>
@@ -135,6 +137,21 @@ export default function OfficerDashboard() {
   const [note, setNote] = useState('')
   const [form, setForm] = useState<Record<string, string>>({})
   const [touched, setTouched] = useState(false)
+  const [spoken, setSpoken] = useState('')
+  const [fillMsg, setFillMsg] = useState('')
+  const [filling, setFilling] = useState(false)
+  async function voiceFill(text: string) {
+    if (!sel || !text.trim()) return
+    setFilling(true); setFillMsg('')
+    try {
+      const r = await api.voiceFill(sel, text)
+      setForm((f) => ({ ...f, ...r.values }))
+      if (r.note) setNote(r.note)
+      setTouched(true)
+      setFillMsg(r.missing.length ? `Filled ${r.filled.length} fields. Still needed: ${r.missing.join(', ')}. Say it, or fill it in.`
+        : `Filled all ${r.filled.length} fields from your voice. Check them, then send.`)
+    } catch (e) { setFillMsg((e as Error).message) } finally { setFilling(false) }
+  }
   const [actErr, setActErr] = useState('')
   const [preview, setPreview] = useState<any>(null)
   const [result, setResult] = useState<any>(null)
@@ -152,7 +169,7 @@ export default function OfficerDashboard() {
 
   useEffect(() => { const h = setTimeout(() => setFilter((f) => ({ ...f, q: qText.trim() || undefined })), 250); return () => clearTimeout(h) }, [qText])
   useEffect(() => { setSel(null); setDetail(null) }, [filter.scope, filter.department])
-  useEffect(() => { setResult(null); setPreview(null); setNote(''); setForm({}); setTouched(false); setActErr(''); setStep('resolve'); stopSpeaking() }, [sel])
+  useEffect(() => { setResult(null); setPreview(null); setNote(''); setForm({}); setTouched(false); setSpoken(''); setFillMsg(''); setActErr(''); setStep('resolve'); stopSpeaking() }, [sel])
 
   const actions: string[] = detail?.allowed_actions ?? []
   const canResolve = actions.includes('resolve')
@@ -347,6 +364,21 @@ export default function OfficerDashboard() {
                     </div>
                     {step === 'resolve' && canResolve && (
                       <div className="mt-3 grid gap-3" data-testid="resolution-form">
+                        <div className="rounded-2xl bg-paper-deep p-3" data-testid="voice-fill">
+                          <p className="text-sm font-bold text-ink">Speak once. Steno fills the whole form.</p>
+                          <p className="mt-0.5 text-xs text-ink-soft">Say the cause, what was done, when, the result and the reference number, e.g. “Transformer fuse blew. Crew replaced it. Supply restored today at 1:30 pm. Job card JC 4521.”</p>
+                          <div className="mt-2 flex flex-wrap items-center gap-2">
+                            <Dictate big label="Speak the update" onText={(t) => { const all = (spoken ? spoken + ' ' : '') + t; setSpoken(all); void voiceFill(all) }} />
+                            {filling && <span className="text-sm font-semibold text-ink-soft">Filling the form…</span>}
+                          </div>
+                          <div className="mt-2 flex gap-2">
+                            <input value={spoken} onChange={(e) => setSpoken(e.target.value)} placeholder="…or type the update here" data-testid="voice-fill-text"
+                              className="min-w-0 flex-1 rounded-xl border border-ink/20 p-2 text-sm" />
+                            <button type="button" disabled={filling || !spoken.trim()} onClick={() => void voiceFill(spoken)} data-testid="voice-fill-go"
+                              className="rounded-xl bg-sheet px-3 text-sm font-bold text-stamp ring-1 ring-rule disabled:opacity-30">Fill form</button>
+                          </div>
+                          {fillMsg && <p className="mt-2 text-sm font-semibold text-leaf" role="status" data-testid="voice-fill-msg">{fillMsg}</p>}
+                        </div>
                         {fields.filter((fl) => shown(fl, form)).map((fl) => {
                           const err = fieldErr[fl.key]
                           const cls = `mt-1 w-full rounded-xl border p-2 font-normal ${err ? 'border-danger bg-danger/5' : 'border-ink/20'}`

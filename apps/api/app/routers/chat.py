@@ -126,14 +126,39 @@ def _set_title(case_id: str) -> None:
     get_store().update_case(case_id, {"title": " · ".join(bits)[:80]})
 
 
+_LAST_Q: dict[str, str] = {}  # case -> the last law question asked in it, for follow-ups ("what if they don't?")
+_FOLLOW = re.compile(r"^\s*(and|but|so|then|what if|what about|if not|if they|aur|to phir|phir|agar|और|फिर|तो|अगर|"
+                     r"उसके|इसके|ಮತ್ತೆ|ಹಾಗಾದರೆ|ಇಲ್ಲದಿದ್ದರೆ|ಆಮೇಲೆ|ಅದಕ್ಕೆ)\b", re.I)
+_TOPIC_FREE = {"period days time limit within", "electricity", "complaint grievance", "tariff", "per month", "fee",
+               "appeal", "in writing form"}
+
+
+def _with_context(case_id: str, text: str) -> str:
+    """A short follow-up ("how many days?", "what if they don't?", "फिर क्या करूँ?") is asked together with the
+    question it follows, so the search knows the topic. A question that names its own topic is asked as it is."""
+    prev = _LAST_Q.get(case_id)
+    if not prev:
+        return text
+    from ..rag.query_rewriter import _glossary
+    terms, depts = _glossary(text)
+    topics = [t for t in terms if t not in _TOPIC_FREE]
+    short = len(text.split()) <= 7
+    if _FOLLOW.match(text) or (short and (not topics or not depts)):
+        return f"{prev} — {text}"
+    return text
+
+
 def _rag(case_id: str, text: str, lang: str, dept: Optional[str]) -> dict:
     from ..engine import app_help
     helped = app_help.answer(text, lang)
     if helped:  # a question about using Steno, not about the law
         _say(case_id, helped, lang, "intake")
         return {"can_answer": True, "answer_text": helped, "language": lang, "claims": []}
-    with traced(case_id, "rights.ask_inline", {"question": text, "department": dept}) as tr:
-        res = pipeline.ask(text, lang, dept)
+    asked = _with_context(case_id, text)
+    if asked == text:
+        _LAST_Q[case_id] = text
+    with traced(case_id, "rights.ask_inline", {"question": text, "asked_with_context": asked, "department": dept}) as tr:
+        res = pipeline.ask(asked, lang, dept)
         tr["out"] = res["trace"]
     cites = [{k: c.get(k) for k in ("chunk_id", "section_ref", "doc_title", "verbatim_quote", "source_url",
                                     "verified_at")} for c in res.get("claims", [])]

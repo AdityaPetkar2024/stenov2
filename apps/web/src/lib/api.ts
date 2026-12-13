@@ -131,6 +131,7 @@ export const api = {
   },
   adminFacets: () => req<AdminFacets>('/admin/facets'),
   adminCase: (id: string) => req<AdminCase & { route: any[]; traces: any[]; messages?: { role: string; text: string; kind?: string; created_at?: string }[] }>(`/admin/cases/${id}`),
+  voiceFill: (id: string, text: string) => req<{ values: Record<string, string>; note: string; filled: string[]; missing: string[]; source: string }>(`/admin/cases/${id}/voice-fill`, json({ text })),
   resolve: (id: string, body: { resolution_note: string; form?: Record<string, string>; dry_run?: boolean }) => req<{ decision: any; case: Case }>(`/admin/cases/${id}/resolve`, json(body)),
   demoClock: (id: string, days = 16) => req<Case>(`/admin/cases/${id}/demo-clock`, json({ days })),
   ask: (question: string, language: Lang, case_id?: string) => req<any>('/rights/ask', json({ question, language, case_id })),

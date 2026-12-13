@@ -51,3 +51,13 @@ def test_jp_nagar_never_goes_to_shivajinagar():
     assert offices.bescom_office("Jp nagar 6th phase")["subdivision"] == "S-6"
     assert offices.bescom_office("Vijayanagar, Bengaluru")["unit"] == "RPC Layout"
     assert offices.bescom_office("Bengaluru") is None
+
+
+def test_follow_up_questions_keep_the_topic():
+    from app.routers import chat
+    chat._LAST_Q["fu"] = "Can BESCOM disconnect my power without giving notice?"
+    for q in ["what if they don't?", "how many days notice?", "फिर क्या करूँ?", "ಎಷ್ಟು ದಿನ?"]:
+        assert chat._with_context("fu", q).startswith("Can BESCOM disconnect"), q
+    for q in ["How much rice do I get?", "My bill is too high, where do I complain about BESCOM?"]:
+        assert chat._with_context("fu", q) == q
+    assert chat._with_context("other-case", "how many days?") == "how many days?"
