@@ -122,7 +122,6 @@ export default function LoginPage({ initial = 'choose' }: { initial?: 'choose' |
       <header className="sticky top-0 z-10 flex items-center justify-between gap-3 border-b border-rule bg-paper/90 px-4 py-3 backdrop-blur">
         <Link to="/" className="flex flex-col leading-none" aria-label="Steno home">
           <span className="text-[28px] font-extrabold tracking-tight text-stamp">steno</span>
-          <span className="mt-0.5 text-xs font-semibold text-ink-soft">{t(lang, 'tagline')}</span>
         </Link>
         <LangSelect value={lang} onChange={(l: Lang) => { setLang(l); greeted.current = true; guide(mode === 'citizen' ? 'login.guide_phone' : 'login.guide', l) }} />
       </header>
