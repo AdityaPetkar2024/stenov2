@@ -238,6 +238,8 @@ def localize(letter: dict, fields: dict[str, str], card: dict, lang: str, has_ph
         return {**letter, "language": "en", "labels": FRAME["en"], "untranslated": []}
     s, card_id, dr = T[lang], card.get("card_id", ""), card.get("draft", {})
     name = fields.get("consumer_name") or (letter["from"][0] if letter.get("from") else "")
+    if name.isascii() and name == name.lower():
+        name = name.title()
     if name == "Complainant":
         name = {"kn": "ದೂರುದಾರ", "hi": "शिकायतकर्ता"}[lang]
     locality = fields.get("taluk") or ""

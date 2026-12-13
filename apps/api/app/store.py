@@ -201,11 +201,35 @@ class LocalStore:
         return [self._row(r) for r in rows]
 
 
+def _retry_dropped_connections() -> None:
+    """Supabase closes idle HTTP/2 connections; postgrest only retries GETs, so a write on a stale pooled connection
+    failed with 'Server disconnected' (a 500 for the citizen). A dropped connection means the request was not
+    processed, so retry every method up to twice on a connection-level error."""
+    import time as _t
+    import postgrest._sync.request_builder as rb
+    from httpx import NetworkError, RemoteProtocolError
+    if getattr(rb, "_steno_patched", False):
+        return
+    original = rb.send_with_retry
+
+    def send(req):
+        for attempt in range(3):
+            try:
+                return original(req)
+            except (NetworkError, RemoteProtocolError):
+                if attempt == 2:
+                    raise
+                _t.sleep(0.2 * (attempt + 1))
+    rb.send_with_retry = send
+    rb._steno_patched = True
+
+
 class SupabaseStore:
     kind = "supabase"
 
     def __init__(self):
         from supabase import create_client
+        _retry_dropped_connections()
         self.sb = create_client(config.SUPABASE_URL, config.SUPABASE_SERVICE_KEY)
 
     def t(self, name):

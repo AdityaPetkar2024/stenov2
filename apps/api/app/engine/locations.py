@@ -40,7 +40,7 @@ OTHER_KA_DISTRICTS = [
 # Native-script spellings -> the English name used in the office list and the letter.
 NATIVE = {
     "ಮಲ್ಲೇಶ್ವರಂ": "Malleshwaram", "ಕೋರಮಂಗಲ": "Koramangala",
-    "ಬೆಂಗಳೂರು": "Bengaluru", "बेंगलुरु": "Bengaluru", "बैंगलोर": "Bengaluru", "बेंगलूरु": "Bengaluru",
+    "ಬೆಂಗಳೂರು": "Bengaluru", "ಬೆಂಗಳೂರ": "Bengaluru", "ಕರ್ನಾಟಕ": "Karnataka", "कर्नाटक": "Karnataka", "बेंगलुरु": "Bengaluru", "बैंगलोर": "Bengaluru", "बेंगलूरु": "Bengaluru",
     "ಜಯನಗರ": "Jayanagar", "जयनगर": "Jayanagar", "ಕೋರಮಂಗಲ": "Koramangala", "कोरमंगला": "Koramangala",
     "ಇಂದಿರಾನಗರ": "Indiranagar", "इंदिरानगर": "Indiranagar", "ವೈಟ್‌ಫೀಲ್ಡ್": "Whitefield", "ವೈಟ್ ಫೀಲ್ಡ್": "Whitefield",
     "व्हाइटफील्ड": "Whitefield", "ಎಚ್‌ಎಸ್‌ಆರ್": "HSR Layout", "ಎಚ್ಎಸ್ಆರ್": "HSR Layout", "एचएसआर": "HSR Layout",
@@ -151,9 +151,10 @@ def _find(text: str, names) -> Optional[str]:
 def check(value: str, department: Optional[str] = "electricity") -> dict:
     """{'ok', 'value' (what to save), 'place', 'district', 'reason' ('unknown'|'outside_bescom'|'outside_karnataka')}"""
     raw = re.sub(r"[।॥]", " ", (value or "")).strip()
-    for native, eng in NATIVE.items():
-        if native in raw:
-            raw = raw.replace(native, eng)
+    for native, eng in sorted(NATIVE.items(), key=lambda kv: -len(kv[0])):
+        if native in raw:  # a space keeps case endings apart: "ಜಯನಗರದಲ್ಲಿ" -> "Jayanagar ದಲ್ಲಿ", not "Jayanagardalli"
+            raw = raw.replace(native, " " + eng + " ")
+    raw = re.sub(r"\s+", " ", raw).strip()
     if re.search(r"[\u0900-\u097f\u0c80-\u0cff]", raw):  # other Hindi / Kannada spellings: match by sound
         from .translit import romanise
         raw = romanise(raw)

@@ -342,10 +342,10 @@ function Bubble({ m, lang, isLast, busy, conv, onChoice, onFile, onWhatsApp, onL
         </div>
       ) : <div className="text-sm text-ink-soft">🛑 {t(lang, 'ws.refused')}</div>)}
 
-      {o.flags && o.flags.length > 0 && (
+      {o.flags && o.flags.some((f: string) => !f.startsWith('Citizen reports')) && (
         <div className="rounded-2xl bg-sheet p-3 ring-1 ring-rule">
           <div className="text-xs font-bold uppercase tracking-wide text-ink-soft">{t(lang, 'ws.flags')}</div>
-          <ul className="mt-1 list-disc pl-5 text-[15px]">{o.flags.map((f, i) => <li key={i}>{f}</li>)}</ul>
+          <ul className="mt-1 list-disc pl-5 text-[15px]">{o.flags.filter((f: string) => !f.startsWith('Citizen reports')).map((f: string, i: number) => <li key={i}>{f}</li>)}</ul>
         </div>
       )}
 

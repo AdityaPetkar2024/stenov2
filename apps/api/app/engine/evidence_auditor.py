@@ -97,7 +97,7 @@ def _audit_other(fields: dict, today: date, card_id: str) -> dict:
             days = (today - since).days
             inputs["outage_since"] = since.isoformat()
             metrics["days_without_supply"] = days
-            detail += f" since {since.isoformat()} ({days} days)"
+            detail += f" since {since.isoformat()} ({days} day{'' if days == 1 else 's'})"
         flags.append({"code": "supply_interruption", "detail": detail + ".",
                       "rule": "Electricity Act s.57 standards of performance"})
     elif card_id == "elec_disconnection_bescom_ka":
