@@ -52,8 +52,10 @@ SYSTEM = (
     "Dates as YYYY-MM-DD only if clearly stated. notice_received: yes/no only if the citizen says whether a written "
     "notice came. bill_paid: yes only if the citizen says they themselves paid their bill (not a neighbour). "
     "A lineman removing the fuse is a disconnection. meter_problem: a few English words (e.g. 'running fast'). Use null for anything not said. "
-    "issue_summary_en: one neutral English sentence in the citizen's own terms; do not mention laws, deadlines, "
-    "offices, or judge anyone."
+    "issue_summary_en: one short, formal, first-person English sentence describing the problem itself, e.g. "
+    "'My electricity supply was disconnected when my neighbour's connection was cut.'; do not mention laws, deadlines, "
+    "offices, or judge anyone. Use null when this message does not describe the problem (it only gives an address, "
+    "a name, a number, a date, a department or a yes/no)."
 )
 
 

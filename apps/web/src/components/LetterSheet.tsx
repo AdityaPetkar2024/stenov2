@@ -7,7 +7,7 @@ import ShareBar from './ShareBar'
 import { SpeakerIcon } from './ui'
 
 const EN_LABELS = { from: 'From', to: 'To', date: 'Date', ref: 'Ref', subject: 'Subject', facts: 'Facts of the case',
-  figures: 'Figures (confirmed by me and checked by Steno)', narrative: 'In my own words', relief: 'Relief requested',
+  figures: 'Key figures', narrative: 'Description of the problem', relief: 'Relief requested',
   enclosures: 'Enclosures', declaration: 'Declaration', ipgrs: 'IPGRS category', signature: '(Signature)', official_source: 'office from the official list' }
 
 /** The formal complaint letter: the English official copy and the citizen's own-language copy, stored PDF, share. */
@@ -98,7 +98,6 @@ export default function LetterSheet({ caseId, lang, onClose, initialLang }: { ca
             {L.evidence.length > 0 && <Section title={lab.enclosures}><ol className="list-decimal space-y-1 pl-6">{L.evidence.map((f, i) => <li key={i}>{f}</li>)}</ol></Section>}
             <Section title={lab.declaration}><p>{L.declaration}</p></Section>
             <div className="mt-8">{L.signature.map((x, i) => <div key={i} className={x === '' ? 'h-8' : x === lab.signature ? 'text-ink-soft' : i === 3 ? 'font-bold' : ''}>{x}</div>)}</div>
-            {L.ipgrs_category && <p className="mt-8 border-t border-rule pt-3 text-xs text-ink-soft">{lab.ipgrs}: {L.ipgrs_category}</p>}
             <p className="no-print mt-2 text-xs text-ink-soft">{data?.claim_check.passed ? `✓ ${t(lang, 'letter.figures_ok')}` : `⚠ ${t(lang, 'letter.figures_check')}`}</p>
           </article>
         )}

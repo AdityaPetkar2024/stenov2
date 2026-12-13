@@ -26,7 +26,7 @@ MONTHS = {
     11: ["nov", "november", "नवंबर", "नवम्बर", "ನವೆಂಬರ್"], 12: ["dec", "december", "दिसंबर", "दिसम्बर", "ಡಿಸೆಂಬರ್"],
 }
 
-_END = r"(?![\w\u0900-\u097F\u0C80-\u0CFF])"
+_END = r"(?![\w\u0900-\u0963\u0966-\u097F\u0C80-\u0CFF])"  # a danda (।) ends a word
 _YES = re.compile(r"^\W*(yes|yeah|yep|yup|haan|haa|han|ha|ji|ji haan|sahi|sahi hai|correct|right|ok|okay|theek|"
                   r"houdu|howdu|hudu|sari|ಹೌದು|ಹೂಂ|ಹೂ|ಸರಿ|ಸರಿಯಿದೆ|हाँ|हां|हा|जी|जी हाँ|सही|सही है|ठीक|ठीक है)" + _END, re.I)
 _NO = re.compile(r"^\W*(no|nope|nahi|nahin|nai|galat|wrong|illa|alla|ಇಲ್ಲ|ಅಲ್ಲ|ತಪ್ಪು|नहीं|नही|ना|गलत)" + _END, re.I)

@@ -10,15 +10,15 @@ from .common import fmt_amount, parse_amount
 
 FRAME = {
     "en": {"from": "From", "to": "To", "date": "Date", "ref": "Ref", "subject": "Subject", "facts": "Facts of the case",
-           "figures": "Figures (confirmed by me and checked by Steno)", "narrative": "In my own words",
+           "figures": "Key figures", "narrative": "Description of the problem",
            "relief": "Relief requested", "enclosures": "Enclosures", "declaration": "Declaration",
            "ipgrs": "IPGRS category", "signature": "(Signature)", "official_source": "office from the official list"},
     "kn": {"from": "ಇಂದ", "to": "ಗೆ", "date": "ದಿನಾಂಕ", "ref": "ಉಲ್ಲೇಖ", "subject": "ವಿಷಯ", "facts": "ಪ್ರಕರಣದ ವಿವರಗಳು",
-           "figures": "ಅಂಕಿಅಂಶಗಳು (ನಾನು ದೃಢೀಕರಿಸಿದ್ದು, ಸ್ಟೆನೋ ಪರಿಶೀಲಿಸಿದ್ದು)", "narrative": "ನನ್ನ ಮಾತುಗಳಲ್ಲಿ",
+           "figures": "ಮುಖ್ಯ ಅಂಕಿಅಂಶಗಳು", "narrative": "ಸಮಸ್ಯೆಯ ವಿವರ",
            "relief": "ಕೋರಿಕೆ", "enclosures": "ಲಗತ್ತುಗಳು", "declaration": "ಘೋಷಣೆ", "ipgrs": "IPGRS ವರ್ಗ",
            "signature": "(ಸಹಿ)", "official_source": "ಅಧಿಕೃತ ಪಟ್ಟಿಯಿಂದ ಕಚೇರಿ"},
     "hi": {"from": "प्रेषक", "to": "सेवा में", "date": "दिनांक", "ref": "संदर्भ", "subject": "विषय", "facts": "मामले का विवरण",
-           "figures": "आंकड़े (मेरे द्वारा पुष्टि किए गए, स्टेनो द्वारा जाँचे गए)", "narrative": "मेरे शब्दों में",
+           "figures": "मुख्य आंकड़े", "narrative": "समस्या का विवरण",
            "relief": "अनुरोध", "enclosures": "संलग्नक", "declaration": "घोषणा", "ipgrs": "IPGRS श्रेणी",
            "signature": "(हस्ताक्षर)", "official_source": "आधिकारिक सूची से कार्यालय"},
 }
@@ -28,8 +28,7 @@ T = {
         "salutation": "ಮಾನ್ಯರೇ,",
         "intro": "{name}{loc} ಆದ ನಾನು ಈ ಕೆಳಗಿನ ದೂರನ್ನು ತಮ್ಮ ಸೂಕ್ತ ಕ್ರಮಕ್ಕಾಗಿ ಗೌರವಪೂರ್ವಕವಾಗಿ ಸಲ್ಲಿಸುತ್ತಿದ್ದೇನೆ.",
         "intro_loc": ", {locality} ನಿವಾಸಿ",
-        "declaration": "ಮೇಲೆ ತಿಳಿಸಿದ ವಿವರಗಳು ನನ್ನ ತಿಳುವಳಿಕೆಯಂತೆ ಸತ್ಯ ಮತ್ತು ಸರಿಯಾಗಿವೆ ಎಂದು ಘೋಷಿಸುತ್ತೇನೆ. "
-                       "ಸಲ್ಲಿಸುವ ಮೊದಲು ಅಂಕಿಅಂಶಗಳನ್ನು ನನಗೆ ಓದಿ ಹೇಳಿ ದೃಢೀಕರಿಸಲಾಗಿದೆ.",
+        "declaration": "ಮೇಲೆ ತಿಳಿಸಿದ ವಿವರಗಳು ನನ್ನ ತಿಳುವಳಿಕೆಯಂತೆ ಸತ್ಯ ಮತ್ತು ಸರಿಯಾಗಿವೆ ಎಂದು ಘೋಷಿಸುತ್ತೇನೆ.",
         "yours": "ತಮ್ಮ ವಿಶ್ವಾಸಿ,", "place": "ಸ್ಥಳ", "mobile": "ಮೊಬೈಲ್",
         "acct": " (ಖಾತೆ ಸಂಖ್ಯೆ {v})",
         "applied": "ನಾನು ಹೊಸ ವಿದ್ಯುತ್ ಸಂಪರ್ಕಕ್ಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿದ್ದೇನೆ", "applied_on": "{d} ರಂದು ",
@@ -43,6 +42,9 @@ T = {
         "outage": "{d} ರಿಂದ ನನ್ನ ಆವರಣದಲ್ಲಿ{acct} ವಿದ್ಯುತ್ ಪೂರೈಕೆ ಇಲ್ಲ.",
         "disc": "{d} ರಂದು ನನ್ನ ಆವರಣದ{acct} ವಿದ್ಯುತ್ ಸಂಪರ್ಕ ಕಡಿತಗೊಳಿಸಲಾಯಿತು (ಫ್ಯೂಸ್ ತೆಗೆಯಲಾಯಿತು).",
         "notice": "ಕಡಿತಕ್ಕೆ ಮೊದಲು ಲಿಖಿತ ನೋಟಿಸ್ ಬಂದಿದೆಯೇ: {v}.", "paid": "ನನ್ನ ವಿದ್ಯುತ್ ಬಿಲ್ ಪಾವತಿಸಲಾಗಿತ್ತೇ: {v}.",
+        "notice_yes": "ಸಂಪರ್ಕ ಕಡಿತಗೊಳಿಸುವ ಮೊದಲು ನನಗೆ ಲಿಖಿತ ನೋಟಿಸ್ ನೀಡಲಾಗಿತ್ತು.",
+        "notice_no": "ಸಂಪರ್ಕ ಕಡಿತಗೊಳಿಸುವ ಮೊದಲು ನನಗೆ ಯಾವುದೇ ಲಿಖಿತ ನೋಟಿಸ್ ನೀಡಿರಲಿಲ್ಲ.",
+        "paid_yes": "ನನ್ನ ವಿದ್ಯುತ್ ಬಿಲ್ ಅನ್ನು ಪೂರ್ಣವಾಗಿ ಪಾವತಿಸಲಾಗಿತ್ತು.", "paid_no": "ನನ್ನ ವಿದ್ಯುತ್ ಬಿಲ್ ಪಾವತಿಯಾಗಿರಲಿಲ್ಲ.",
         "yes": "ಹೌದು", "no": "ಇಲ್ಲ",
         "card": "ನನ್ನ ಬಳಿ{typ} ಪಡಿತರ ಚೀಟಿ ಇದೆ{no}{fam}.", "card_no": ", ಸಂಖ್ಯೆ {v}", "card_fam": ", ಚೀಟಿಯಲ್ಲಿ {v} ಜನರಿದ್ದಾರೆ",
         "card_typ": " {v}",
@@ -60,8 +62,7 @@ T = {
         "salutation": "महोदय / महोदया,",
         "intro": "मैं, {name}{loc}, आपकी उचित कार्रवाई के लिए निम्नलिखित शिकायत सादर प्रस्तुत करता/करती हूँ।",
         "intro_loc": ", निवासी {locality}",
-        "declaration": "मैं घोषणा करता/करती हूँ कि ऊपर दिए गए तथ्य मेरी जानकारी के अनुसार सत्य और सही हैं। "
-                       "दर्ज करने से पहले आंकड़े मुझे पढ़कर सुनाए गए और मैंने उनकी पुष्टि की।",
+        "declaration": "मैं घोषणा करता/करती हूँ कि ऊपर दिए गए तथ्य मेरी जानकारी के अनुसार सत्य और सही हैं।",
         "yours": "भवदीय,", "place": "स्थान", "mobile": "मोबाइल",
         "acct": " (अकाउंट आईडी {v})",
         "applied": "मैंने नए बिजली कनेक्शन के लिए आवेदन किया", "applied_on": "{d} को ",
@@ -73,8 +74,11 @@ T = {
         "meter": "मेरे बिजली मीटर में समस्या दिखी{acct}", "meter_what": ": {v}",
         "meter_reported": "मैंने {d} को यह समस्या BESCOM को बताई थी, पर अब तक हल नहीं हुई।",
         "outage": "{d} से मेरे परिसर में{acct} बिजली की आपूर्ति नहीं है।",
-        "disc": "{d} को मेरे परिसर की{acct} बिजली काट दी गई (फ्यूज़ निकाल लिया गया)।",
+        "disc": "{d} को मेरे परिसर{acct} की बिजली काट दी गई (फ्यूज़ निकाल लिया गया)।",
         "notice": "कनेक्शन काटने से पहले लिखित नोटिस मिला: {v}।", "paid": "मेरा अपना बिजली बिल भरा हुआ था: {v}।",
+        "notice_yes": "कनेक्शन काटने से पहले मुझे लिखित नोटिस दिया गया था।",
+        "notice_no": "कनेक्शन काटने से पहले मुझे कोई लिखित नोटिस नहीं दिया गया।",
+        "paid_yes": "मेरा अपना बिजली बिल पूर्ण रूप से जमा था।", "paid_no": "मेरा अपना बिजली बिल जमा नहीं था।",
         "yes": "हाँ", "no": "नहीं",
         "card": "मेरे पास{typ} राशन कार्ड है{no}{fam}।", "card_no": ", संख्या {v}", "card_fam": ", कार्ड पर {v} सदस्य हैं",
         "card_typ": " {v}",
@@ -184,9 +188,11 @@ def facts(card_id: str, f: dict[str, str], lang: str) -> list[str]:
     if f.get("disconnection_date"):
         out.append(s["disc"].format(d=f["disconnection_date"], acct=acct))
         if f.get("notice_received"):
-            out.append(s["notice"].format(v=yn(f["notice_received"])))
+            v = (f["notice_received"] or "").strip().lower()
+            out.append(s["notice_" + v] if v in ("yes", "no") else s["notice"].format(v=yn(f["notice_received"])))
         if f.get("bill_paid"):
-            out.append(s["paid"].format(v=yn(f["bill_paid"])))
+            v = (f["bill_paid"] or "").strip().lower()
+            out.append(s["paid_" + v] if v in ("yes", "no") else s["paid"].format(v=yn(f["bill_paid"])))
     if card_id.startswith("ration"):
         typ = s["card_typ"].format(v=_value("ration_card_type", f["ration_card_type"], lang)) if f.get("ration_card_type") else ""
         no = s["card_no"].format(v=f["ration_card_number"]) if f.get("ration_card_number") else ""

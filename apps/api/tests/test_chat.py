@@ -1,3 +1,4 @@
+from datetime import date
 """V2 step-by-step chat: login roles, language -> department -> one question at a time, inline RAG, read-back
 correction, WhatsApp pack, filing, officer update pushed into the chat, ration department."""
 from fastapi.testclient import TestClient
@@ -75,9 +76,9 @@ def test_hindi_disconnection_end_to_end_with_inline_rag_and_officer_update():
     blocked = officer.post(f"/admin/cases/{cid}/resolve", json={"resolution_note": "Checked and closed."}).json()
     assert not blocked["decision"]["allowed"]
     ok = officer.post(f"/admin/cases/{cid}/resolve", json={
-        "resolution_note": "Supply reconnected on 12-12-2026; the fuse was refitted and dues verified as paid.",
+        "resolution_note": f"Supply reconnected on {date.today():%d-%m-%Y}; the fuse was refitted and dues verified as paid.",
         "form": {"reason_found": "Disconnected by mistake during arrears drive", "notice_status": "no notice served",
-                 "reconnected": "yes", "reconnected_at": "2026-12-12 11:00", "reference": "RC-5521"}}).json()
+                 "reconnected": "yes", "reconnected_at": f"{date.today():%Y-%m-%d} 00:01", "reference": "RC-5521"}}).json()
     assert ok["decision"]["allowed"], ok["decision"]
     assert ok["case"]["status"] == "resolved"
     conv = citizen.get(f"/chat/{cid}").json()

@@ -1,3 +1,6 @@
+import datetime as _dt
+TODAY_DMY = _dt.date.today().strftime("%d-%m-%Y")
+TODAY_YMD = _dt.date.today().isoformat()
 """Master prompt Phase 1: lifecycle (Test D, H), issue-specific resolution (Test E), department isolation (Test F)."""
 import pytest
 from fastapi.testclient import TestClient
@@ -50,8 +53,8 @@ def ration():
 
 
 OUTAGE_FORM = {"cause": "Transformer fuse blown", "action_taken": "Crew replaced the HT fuse at the area transformer",
-               "supply_restored": "yes", "restored_at": "2026-12-12 16:00", "reference": "TR-0912"}
-NOTE = "Transformer fuse replaced at 4 pm on 12-12-2026 and supply restored; checked at the premises."
+               "supply_restored": "yes", "restored_at": f"{TODAY_YMD} 16:00", "reference": "TR-0912"}
+NOTE = f"Transformer fuse replaced at 4 pm on {TODAY_DMY} and supply restored; checked at the premises."
 
 
 def test_department_pin_decides_not_the_dropdown():
@@ -153,6 +156,6 @@ def test_dispute_reopens_and_reject_needs_reason():
     assert cid in {c["id"] for c in bescom.get("/admin/cases", params={"scope": "new"}).json()}
     assert bescom.post(f"/admin/cases/{cid}/action", json={"action": "reject", "note": "Not valid."}).status_code == 422
     r = bescom.post(f"/admin/cases/{cid}/action", json={
-        "action": "reject", "note": "Account 7712345678 belongs to HESCOM area, not BESCOM; forwarded to HESCOM on 12-12-2026."}).json()
+        "action": "reject", "note": f"Account 7712345678 belongs to HESCOM area, not BESCOM; forwarded to HESCOM on {TODAY_DMY}."}).json()
     assert r["status"] == "rejected"
     assert bescom.post(f"/admin/cases/{cid}/action", json={"action": "take"}).status_code == 409

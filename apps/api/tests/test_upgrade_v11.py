@@ -60,7 +60,7 @@ def test_formal_letter_structure_and_number_parity():
     assert any("02-11-2026" in f and "8000" in f for f in L["facts"])
     assert "within 15 days" in " ".join(L["prayer"]) and "CGRF" in " ".join(L["prayer"])
     order = ["From:", "Date: 11 December 2026", "Ref: STENO/AB12CD34", "To:", "Subject:", "Sir / Madam,",
-             "Facts of the case:", "Figures", "Relief requested:", "Enclosures:", "Declaration:", "Yours faithfully,"]
+             "Facts of the case:", "Key figures:", "Relief requested:", "Enclosures:", "Declaration:", "Yours faithfully,"]
     pos = [t.index(x) for x in order]
     assert pos == sorted(pos), pos
 

@@ -165,9 +165,11 @@ def check(value: str, department: Optional[str] = "electricity") -> dict:
     if re.search(r"(?<!\d)56[0-2]\d{3}(?!\d)", n):  # Bengaluru Urban / Rural PIN codes
         return {"ok": True, "value": _display(raw), "place": "Bengaluru", "district": "Bengaluru Urban"}
     places = _bengaluru_places()
-    hit = _find(n, places)
+    # a locality ("JP Nagar") beats the city name ("Bangalore") said in the same sentence
+    hit = _find(n, {k: v for k, v in places.items() if v != "Bengaluru"}) or _find(n, places)
     if hit:
-        return {"ok": True, "value": _display(raw), "place": places[hit], "district": "Bengaluru Urban"}
+        return {"ok": True, "value": _clean_value(raw, n, hit, places[hit]), "place": places[hit],
+                "district": "Bengaluru Urban"}
     for district, names in BESCOM_DISTRICTS.items():
         h = _find(n, names)
         if h:
@@ -201,6 +203,28 @@ def _fuzzy(n: str, places: dict) -> Optional[str]:
                 if r > score:
                     best, score = m, r
     return best
+
+
+_DETAIL = re.compile(r"\d+(st|nd|rd|th)?|block|stage|phase|sector|cross|main|layout|road|nagar|halli|puram|pura")
+
+
+def _clean_value(raw: str, n: str, hit: str, place: str) -> str:
+    """Keep what the citizen said when it is only an address; drop filler ("main ... men rahata hun") otherwise."""
+    hit_words = set(hit.split()) | {"bangalore", "bengaluru", "blr", "in", "at", "near", "opp", "opposite"}
+    words = [w.strip(",.") for w in raw.split()]
+    filler = [w for w in words if w and w.lower() not in hit_words and not _DETAIL.fullmatch(w.lower())
+              and not re.fullmatch(r"[\d/#-]+", w)]
+    if not filler:
+        return _display(raw)
+    rest = []
+    for i, w in enumerate(words):
+        lw = w.lower()
+        if not _DETAIL.fullmatch(lw) or lw in set(hit.split()):
+            continue
+        if lw in ("main", "cross", "road") and not (i and re.fullmatch(r"\d+(st|nd|rd|th)?", words[i - 1].lower())):
+            continue  # "Main" here is the romanised "मैं" (I), not "4th Main"
+        rest.append(lw if re.match(r"\d", lw) else lw.capitalize())
+    return (place + (" " + " ".join(rest) if rest else "")).strip()
 
 
 def _display(raw: str) -> str:

@@ -83,9 +83,15 @@ def _facts(card_id: str, f: dict[str, str]) -> list[str]:
         out.append(f"On {f['disconnection_date']}, the electricity supply to my premises{acct_txt} was disconnected "
                    "(the fuse was removed).")
         if f.get("notice_received"):
-            out.append("Written notice received before disconnection: " + _yn(f["notice_received"]) + ".")
+            v = (f["notice_received"] or "").strip().lower()
+            out.append({"yes": "A written notice was served on me before the disconnection.",
+                        "no": "No written notice was served on me before the disconnection."}.get(
+                v, "Written notice received before disconnection: " + _yn(f["notice_received"]) + "."))
         if f.get("bill_paid"):
-            out.append("My own electricity bill had been paid: " + _yn(f["bill_paid"]) + ".")
+            v = (f["bill_paid"] or "").strip().lower()
+            out.append({"yes": "My own electricity bill had been paid in full.",
+                        "no": "My own electricity bill had not been paid."}.get(
+                v, "My own electricity bill had been paid: " + _yn(f["bill_paid"]) + "."))
     if card_id.startswith("ration"):
         card = f.get("ration_card_number")
         typ = _val("ration_card_type", f["ration_card_type"]) if f.get("ration_card_type") else ""
@@ -133,6 +139,8 @@ def build_letter(fields: dict[str, str], audit: dict, narrative: str, card: dict
     auth = card["authority"]
     dr = card.get("draft", {})
     name = fields.get("consumer_name") or meta.get("name") or "Complainant"
+    if name.isascii() and name == name.lower():
+        name = name.title()  # "aditya" -> "Aditya"
     locality = fields.get("taluk") or meta.get("locality") or ""
     from_lines = [name]
     if locality:
@@ -161,7 +169,8 @@ def build_letter(fields: dict[str, str], audit: dict, narrative: str, card: dict
         figures.append(f"Disputed bill amount: Rs {_val('disputed_amount', fields['disputed_amount'])}")
     if fields.get("previous_avg_amount"):
         figures.append(f"Previous average bill: Rs {_val('previous_avg_amount', fields['previous_avg_amount'])}")
-    figures += [fl["detail"] for fl in audit.get("flags", [])]
+    # restatements ("Citizen reports ...") repeat the facts above in the third person: keep only the checks
+    figures += [fl["detail"] for fl in audit.get("flags", []) if not fl["detail"].startswith("Citizen reports")]
     route = card.get("escalation_route", [])
     first = route[0] if route else {}
     nxt = route[1] if len(route) > 1 else None
@@ -193,7 +202,7 @@ def build_letter(fields: dict[str, str], audit: dict, narrative: str, card: dict
         "evidence": _evidence(card_id, fields, bool(meta.get("has_bill_photo"))),
         "prayer": [request] + ([timeline] if timeline else []),
         "declaration": "I declare that the facts stated above are true and correct to the best of my knowledge "
-                       "and belief. The figures were read back to me and confirmed before filing.",
+                       "and belief.",
         "signature": ["Yours faithfully,", "", "(Signature)", name] + ([f"Place: {locality}"] if locality else [])
                      + [f"Date: {meta.get('date') or _today()}"],
         "ipgrs_category": auth.get("ipgrs_taxonomy", ""),
@@ -210,11 +219,11 @@ def render_letter(L: dict) -> str:
         out += [f"{i}. {t}" for i, t in enumerate(L["facts"], 1)]
         out.append("")
     if L["figures"]:
-        out.append("Figures (confirmed by me and checked by Steno):")
+        out.append("Key figures:")
         out += [f"- {t}" for t in L["figures"]]
         out.append("")
     if L.get("narrative"):
-        out += ["In my own words:", L["narrative"], ""]
+        out += ["Description of the problem:", L["narrative"], ""]
     out.append("Relief requested:")
     out += L["prayer"]
     out.append("")
@@ -223,8 +232,6 @@ def render_letter(L: dict) -> str:
         out += [f"{i}. {t}" for i, t in enumerate(L["evidence"], 1)]
         out.append("")
     out += ["Declaration:", L["declaration"], "", *L["signature"]]
-    if L.get("ipgrs_category"):
-        out += ["", f"IPGRS category: {L['ipgrs_category']}"]
     return "\n".join(out)
 
 

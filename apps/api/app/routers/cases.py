@@ -98,7 +98,9 @@ def _ingest_text(case_id: str, text: str, language: str, allow_reclassify: bool 
             v = _normalise_field(k, str(v), c.get("department"))
             if v:
                 s.upsert_field(case_id, k, v, "speech")
-    if found.get("issue_summary_en"):
+    # the summary describes the problem: set it from the message that states the problem, never from a later
+    # answer (an address or a date) that would overwrite it
+    if found.get("issue_summary_en") and ("issue_summary_en" not in existing or found.get("complaint_type")):
         s.upsert_field(case_id, "issue_summary_en", found["issue_summary_en"], "speech")
     s.add_event(case_id, "citizen_spoke", "citizen", {"text": text, "extracted": list(found)})
     if decision is not None:

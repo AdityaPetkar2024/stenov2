@@ -1,3 +1,6 @@
+import datetime as _dt
+TODAY_DMY = _dt.date.today().strftime("%d-%m-%Y")
+TODAY_YMD = _dt.date.today().isoformat()
 """The four non-billing complaint types: detection, per-type fields and checks, draft parity, proof gate."""
 import pytest
 from fastapi.testclient import TestClient
@@ -9,28 +12,28 @@ c.headers['Authorization'] = 'Bearer ' + c.post('/auth/officer', json={'officer_
 
 FORMS = {
     "elec_disconnection_bescom_ka": {"reason_found": "Disconnected in error during a dues drive", "notice_status": "no notice served",
-                                     "reconnected": "yes", "reconnected_at": "2026-12-12 10:00"},
+                                     "reconnected": "yes", "reconnected_at": f"{TODAY_YMD} 10:00"},
     "elec_no_supply_bescom_ka": {"cause": "Transformer fuse blown", "action_taken": "Crew replaced the HT fuse at the area transformer",
-                                 "supply_restored": "yes", "restored_at": "2026-12-12 16:00"},
+                                 "supply_restored": "yes", "restored_at": f"{TODAY_YMD} 16:00"},
     "elec_meter_fault_bescom_ka": {"test_action": "meter replaced", "test_result": "Old meter 9% fast; new meter installed",
-                                   "test_date": "2026-12-12"},
-    "elec_new_connection_bescom_ka": {"connection_status": "connection released", "released_on": "2026-12-12",
+                                   "test_date": f"{TODAY_YMD}"},
+    "elec_new_connection_bescom_ka": {"connection_status": "connection released", "released_on": f"{TODAY_YMD}",
                                       "delay_reason": "Line extension work was pending"},
 }
 
 CASES = [
     ("en", "My power was disconnected 3 days ago without any notice. Account 4812093384.",
      "elec_disconnection_bescom_ka", {"notice_received": "no"}, "disconnection_without_notice",
-     "Supply reconnected on 12-12-2026. Disconnection notice was not served; lineman instructed.", "RC-5521"),
+     f"Supply reconnected on {TODAY_DMY}. Disconnection notice was not served; lineman instructed.", "RC-5521"),
     ("kn", "ಎರಡು ದಿನದಿಂದ ಕರೆಂಟ್ ಇಲ್ಲ, 2 ದಿನದಿಂದ. ಅಕೌಂಟ್ 7712345678",
      "elec_no_supply_bescom_ka", {}, "supply_interruption",
-     "Transformer fuse replaced on 12-12-2026 and supply restored at 4 pm.", "TR-0912"),
+     f"Transformer fuse replaced on {TODAY_DMY} and supply restored at 4 pm.", "TR-0912"),
     ("hi", "मेरा मीटर बहुत तेज़ चल रहा है, मीटर खराब है. account 5512340987",
      "elec_meter_fault_bescom_ka", {"meter_problem": "तेज़"}, "meter_fault_reported",
-     "Meter tested on 12-12-2026, found 9% fast, replaced; test report copy given.", "MT-3310"),
+     f"Meter tested on {TODAY_DMY}, found 9% fast, replaced; test report copy given.", "MT-3310"),
     ("en", "I applied for a new connection in my village, application number 2024-5531, 45 days ago, still no connection.",
      "elec_new_connection_bescom_ka", {"area_type": "rural", "application_number": "2024-5531"}, "new_connection_delay",
-     "Connection released and energised on 12-12-2026 after line extension; meter installed.", "NC-7781"),
+     f"Connection released and energised on {TODAY_DMY} after line extension; meter installed.", "NC-7781"),
 ]
 
 
