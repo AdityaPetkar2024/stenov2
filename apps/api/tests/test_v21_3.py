@@ -39,3 +39,15 @@ def test_app_help_answers_usage_questions_and_leaves_law_to_rag():
     assert app_help.answer("क्या मैं photo upload कर सकता हूँ?", "hi").startswith("हाँ")
     assert app_help.answer("ಬಿಲ್ ಫೋಟೋ ಹಾಕಬಹುದಾ?", "kn").startswith("ಹೌದು")
     assert app_help.answer("बिना नोटिस बिजली काट सकते हैं क्या?", "hi") is None
+
+
+def test_jp_nagar_never_goes_to_shivajinagar():
+    from app.engine import locations, offices
+    for said in ["JP Nagar", "jp nagar", "J. P. Nagar, Bengaluru", "जे पी नगर", "ಜೆ.ಪಿ. ನಗರ", "ಜೆಪಿ ನಗರದಲ್ಲಿ", "jaypee nagar"]:
+        loc = locations.check(said)
+        assert loc["ok"] and loc["place"] == "JP Nagar", said
+        off = offices.bescom_office(loc["value"])
+        assert off and off["subdivision"].startswith("S-"), (said, off)  # South circle, never E-1 Shivajinagar
+    assert offices.bescom_office("Jp nagar 6th phase")["subdivision"] == "S-6"
+    assert offices.bescom_office("Vijayanagar, Bengaluru")["unit"] == "RPC Layout"
+    assert offices.bescom_office("Bengaluru") is None

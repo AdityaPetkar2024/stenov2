@@ -57,30 +57,67 @@ def _food_offices() -> list[dict]:
     return out
 
 
+_GENERIC_WORDS = {"nagar", "layout", "road", "main", "cross", "block", "stage", "phase", "extension", "extn",
+                  "colony", "circle", "street", "area", "town", "city", "village", "new", "old", "east", "west",
+                  "north", "south", "sector", "industrial", "estate", "park", "market", "station", "palya", "halli",
+                  "pura", "puram", "bengaluru", "and", "the", "near", "opp", "cross", "garden", "gardens", "nagara"}
+
+
+def _generic_name(n: str) -> bool:
+    return all(w in _GENERIC_WORDS or re.fullmatch(r"\d+(st|nd|rd|th)?", w) for w in n.split())
+
+
 @lru_cache(maxsize=4096)
 def _wb(n: str) -> "re.Pattern[str]":
     return re.compile(rf"\b{re.escape(n)}\b")  # compiled once per name (thousands of area names)
 
 
+# Well-known localities whose name also appears as a small area in a far-off unit of the official list:
+# "Vijaya nagar" is listed under EPIP (Whitefield) but the Vijayanagar people mean is served by RPC Layout, whose own
+# entry reads "1st Block to 11th Block upto Vijaya Nagar".
+_PREFER_UNIT = {"vijayanagar": "RPC Layout", "vijaya nagar": "RPC Layout", "vijay nagar": "RPC Layout"}
+
+
 def bescom_office(locality: str | None) -> dict | None:
+    hit = _match_unit(locality)
+    if hit is None and locality:
+        try:  # "Jaypee nagar", "J. P. Nagar, Bengaluru", native script: use the place name Steno recognised
+            from . import locations
+            place = locations.check(locality).get("place")
+        except Exception:
+            place = None
+        if place and _norm(place) != _norm(locality):
+            hit = _match_unit(place)
+    return hit
+
+
+def _match_unit(locality: str | None) -> dict | None:
     q = _norm(locality or "")
+    pref = _PREFER_UNIT.get(re.sub(r"\b(bengaluru|karnataka)\b", "", q).strip())
+    if pref:
+        locality = pref
+        q = _norm(pref)
     if len(q) < 3:
         return None
     if re.sub(r"\b(bengaluru|bangalore|blr|city|urban|karnataka)\b", "", q).strip(" ,") == "":
         return None  # the city alone has dozens of sub-divisions: never guess one
-    best, best_score = None, 0
+    best, best_score = None, 0.0
     for u in _bescom_units():
         names = [_norm(u["unit"])] + [_norm(a) for a in u["areas_list"]]
-        score = 0
+        score, contains = 0.0, 0
         for i, n in enumerate(names):
-            if not n:
-                continue
+            if not n or _generic_name(n):
+                continue  # an area listed only as "Nagar" or "Layout" must never match every "... Nagar"
             if n == q:
                 score = max(score, 3 if i == 0 else 2)
             elif len(n) >= 5 and _wb(n).search(q):
-                score = max(score, 1.5 if i == 0 else 1)
+                # the longer the matched name, the more specific ("jp nagar 2nd phase" beats "nagar")
+                score = max(score, (1.5 if i == 0 else 1) + min(len(n), 40) / 100)
             elif len(q) >= 5 and _wb(q).search(n):
-                score = max(score, 0.8)
+                contains += 1
+                score = max(score, 0.8 + (0.05 if i == 0 else 0))
+        if contains and score < 1:
+            score += min(contains, 9) / 100  # "JP Nagar": the unit that lists the most JP Nagar phases wins
         if score > best_score:
             best, best_score = u, score
     if not best:

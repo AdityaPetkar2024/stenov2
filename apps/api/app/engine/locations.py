@@ -49,7 +49,9 @@ NATIVE = {
     "हेब्बाल": "Hebbal", "ಯಲಹಂಕ": "Yelahanka", "येलहंका": "Yelahanka", "ಬನಶಂಕರಿ": "Banashankari",
     "बनशंकरी": "Banashankari", "ವಿಜಯನಗರ": "Vijayanagar", "विजयनगर": "Vijayanagar", "ಮಾರತಹಳ್ಳಿ": "Marathahalli",
     "मराठाहल्ली": "Marathahalli", "मारतहल्ली": "Marathahalli", "ಬಿಟಿಎಂ": "BTM Layout", "बीटीएम": "BTM Layout",
-    "ಜೆಪಿ ನಗರ": "JP Nagar", "जेपी नगर": "JP Nagar", "ಬಸವನಗುಡಿ": "Basavanagudi", "बसवनगुडी": "Basavanagudi",
+    "ಜೆಪಿ ನಗರ": "JP Nagar", "जेपी नगर": "JP Nagar", "ಜೆ.ಪಿ. ನಗರ": "JP Nagar", "ಜೆ.ಪಿ.ನಗರ": "JP Nagar",
+    "ಜೆ ಪಿ ನಗರ": "JP Nagar", "ಜೆಪಿನಗರ": "JP Nagar", "जे पी नगर": "JP Nagar", "जे.पी. नगर": "JP Nagar",
+    "जे.पी.नगर": "JP Nagar", "जेपीनगर": "JP Nagar", "जयप्रकाश नगर": "JP Nagar", "ಜಯಪ್ರಕಾಶ ನಗರ": "JP Nagar", "ಬಸವನಗುಡಿ": "Basavanagudi", "बसवनगुडी": "Basavanagudi",
     "ಬೆಳ್ಳಂದೂರು": "Bellandur", "बेलंदूर": "Bellandur", "ಕೆಂಗೇರಿ": "Kengeri", "केंगेरी": "Kengeri",
     "ಪೀಣ್ಯ": "Peenya", "पीन्या": "Peenya", "ಶಿವಾಜಿನಗರ": "Shivajinagar", "शिवाजीनगर": "Shivajinagar",
     "ತುಮಕೂರು": "Tumakuru", "तुमकुर": "Tumakuru", "ಕೋಲಾರ": "Kolar", "कोलार": "Kolar", "ಮೈಸೂರು": "Mysuru",
@@ -83,6 +85,8 @@ BLR_ALIASES = {
     "nandini layout": "Nandini Layout", "dasarahalli": "Dasarahalli", "ganganagar": "Ganganagar",
     "tin factory": "Tin Factory", "ecity": "Electronic City", "e city": "Electronic City", "bsk": "Banashankari",
     "btm": "BTM Layout", "hsr": "HSR Layout", "jp nagar": "JP Nagar", "j p nagar": "JP Nagar",
+    "jaypee nagar": "JP Nagar", "jayaprakash nagar": "JP Nagar", "jaya prakash nagar": "JP Nagar",
+    "jpnagar": "JP Nagar", "vijayanagar": "Vijayanagar", "vijaynagar": "Vijayanagar", "jeepee nagar": "JP Nagar", "jaiprakash nagar": "JP Nagar",
     "rt nagar": "RT Nagar", "r t nagar": "RT Nagar", "hal": "HAL", "ulsoor": "Ulsoor", "halasuru": "Ulsoor",
 }
 OUTSIDE_KA = ["chennai", "hyderabad", "mumbai", "delhi", "pune", "kolkata", "kerala", "tamil nadu", "andhra",
@@ -167,7 +171,12 @@ def check(value: str, department: Optional[str] = "electricity") -> dict:
         return {"ok": True, "value": _display(raw), "place": "Bengaluru", "district": "Bengaluru Urban"}
     places = _bengaluru_places()
     # a locality ("JP Nagar") beats the city name ("Bangalore") said in the same sentence
-    hit = _find(n, {k: v for k, v in places.items() if v != "Bengaluru"}) or _find(n, places)
+    local = {k: v for k, v in places.items() if v != "Bengaluru"}
+    hit = _find(n, local)
+    if not hit and _find(n, places):
+        # "Vijaynagar, Bangalore": a close spelling of the locality still beats the bare city name
+        fz = _fuzzy(re.sub(r"\b(bengaluru|bangalore|blr|karnataka|city)\b", " ", n), local)
+        hit = fz or _find(n, places)
     if hit:
         return {"ok": True, "value": _clean_value(raw, n, hit, places[hit]), "place": places[hit],
                 "district": "Bengaluru Urban"}
