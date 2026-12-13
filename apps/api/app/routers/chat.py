@@ -127,6 +127,11 @@ def _set_title(case_id: str) -> None:
 
 
 def _rag(case_id: str, text: str, lang: str, dept: Optional[str]) -> dict:
+    from ..engine import app_help
+    helped = app_help.answer(text, lang)
+    if helped:  # a question about using Steno, not about the law
+        _say(case_id, helped, lang, "intake")
+        return {"can_answer": True, "answer_text": helped, "language": lang, "claims": []}
     with traced(case_id, "rights.ask_inline", {"question": text, "department": dept}) as tr:
         res = pipeline.ask(text, lang, dept)
         tr["out"] = res["trace"]

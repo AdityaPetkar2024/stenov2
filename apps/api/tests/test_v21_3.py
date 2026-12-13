@@ -32,3 +32,10 @@ def test_demo_otp_mode_accepts_only_the_fixed_code(monkeypatch):
     import pytest
     with pytest.raises(phone_otp.OtpError):
         phone_otp.verify("9000000001", "111111")
+
+
+def test_app_help_answers_usage_questions_and_leaves_law_to_rag():
+    from app.engine import app_help
+    assert app_help.answer("क्या मैं photo upload कर सकता हूँ?", "hi").startswith("हाँ")
+    assert app_help.answer("ಬಿಲ್ ಫೋಟೋ ಹಾಕಬಹುದಾ?", "kn").startswith("ಹೌದು")
+    assert app_help.answer("बिना नोटिस बिजली काट सकते हैं क्या?", "hi") is None
